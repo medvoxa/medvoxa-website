@@ -45,6 +45,7 @@ const JSON_LD = {
       logo: `${SITE_URL}/logo.png`,
       description: DESCRIPTION,
       email: "hello@medvoxa.com",
+      sameAs: ["https://www.linkedin.com/company/medvoxa/"],
     },
     {
       "@type": "WebSite",
