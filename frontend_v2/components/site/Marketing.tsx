@@ -1,4 +1,5 @@
 import Link from "next/link";
+import LiveDashboard from "@/components/site/LiveDashboard";
 
 export function Badge({ children, tone = "neutral" }: { children: React.ReactNode; tone?: "neutral" | "red" | "green" | "blue" }) {
   return <span className={`m-badge m-badge-${tone}`}><span className="m-badge-dot" />{children}</span>;
@@ -30,13 +31,7 @@ export function FeatureCard({ index, title, text, href }: { index?: string; titl
 }
 
 export function MiniDashboard() {
-  return <div className="mini-dashboard">
-    <div className="mini-head"><span className="mini-logo">MEDVOXA</span><span className="mini-live">● Live</span></div>
-    <div className="mini-title"><div><small>Revenue Overview</small><strong>$2.45M</strong></div><span>Last 30 Days⌄</span></div>
-    <div className="mini-stats"><div><b>7.6%</b><small>Denial rate</small></div><div><b>$1.82M</b><small>Collections</small></div><div><b>412K</b><small>A/R outstanding</small></div></div>
-    <div className="mini-chart"><div className="chart-label">Collections trend</div><div className="chart-line"><i /><i /><i /><i /><i /><i /><i /></div></div>
-    <div className="mini-rows"><span><b /> Claims ready <strong>1,248</strong></span><span><b /> Denials in work <strong>86</strong></span><span><b /> Payments posted <strong>392</strong></span></div>
-  </div>;
+  return <LiveDashboard />;
 }
 
 export function CTASection({ title, text, href = "/contact", label = "Request a Demo" }: { title: string; text: string; href?: string; label?: string }) {

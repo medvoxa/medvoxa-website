@@ -1,43 +1,33 @@
-import { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";
+
+const SITE_URL = "https://www.medvoxa.com";
+
+const PUBLIC_ROUTES = [
+  "/",
+  "/company",
+  "/services",
+  "/providers",
+  "/pricing",
+  "/solutions",
+  "/solutions/intelligent-claims",
+  "/solutions/rcm-automation",
+  "/specialties",
+  "/founding",
+  "/contact",
+  "/security",
+  "/careers",
+  "/careers/flexible-work",
+  "/medical-billing-services",
+  "/denial-management",
+  "/claim-scrubbing",
+  "/rcm-for-independent-practices",
+  "/hipaa-and-medical-billing",
+  "/privacy",
+  "/terms",
+] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://medvoxa.com";
-
-  return [
-    {
-      url: base,
-      lastModified: new Date().toISOString(),
-      priority: 1,
-    },
-    {
-      url: `${base}/about`,
-      lastModified: new Date().toISOString(),
-      priority: 0.8,
-    },
-    {
-      url: `${base}/services`,
-      lastModified: new Date().toISOString(),
-      priority: 0.8,
-    },
-    {
-      url: `${base}/providers`,
-      lastModified: new Date().toISOString(),
-      priority: 0.8,
-    },
-    {
-      url: `${base}/investors`,
-      lastModified: new Date().toISOString(),
-      priority: 0.8,
-    },
-    {
-      url: `${base}/careers`,
-      lastModified: new Date().toISOString(),
-      priority: 0.7,
-    },
-    {
-      url: `${base}/contact`,
-      lastModified: new Date().toISOString(),
-      priority: 0.7,
-    },
-  ];
+  return PUBLIC_ROUTES.map((route) => ({
+    url: `${SITE_URL}${route === "/" ? "" : route}`,
+  }));
 }

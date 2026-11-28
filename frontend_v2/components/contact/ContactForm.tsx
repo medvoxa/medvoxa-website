@@ -65,10 +65,10 @@ export default function ContactForm() {
 
   const inputStyle = (field: string): React.CSSProperties => ({
     width: "100%",
-    padding: "11px 14px",
+    padding: "8px 11px",
     border: `1.5px solid ${errors[field] ? "var(--red)" : "var(--border)"}`,
     borderRadius: "var(--radius-md)",
-    fontSize: 14,
+    fontSize: 13,
     fontFamily: "var(--font-body)",
     color: "var(--ink)",
     background: "#fff",
@@ -114,15 +114,15 @@ export default function ContactForm() {
         background: "#fff",
         border: "1px solid var(--border)",
         borderRadius: "var(--radius-lg)",
-        padding: "36px 32px",
+        padding: "22px 24px",
         boxShadow: "var(--shadow-sm)",
       }}
       noValidate
     >
-      <h2 style={{ fontFamily: "var(--font-display)", fontSize: 22, fontWeight: 600, color: "var(--ink)", marginBottom: 6, letterSpacing: "-0.3px" }}>
+      <h2 style={{ fontFamily: "var(--font-display)", fontSize: 19, fontWeight: 600, color: "var(--ink)", marginBottom: 4, letterSpacing: "-0.3px" }}>
         Start a conversation
       </h2>
-      <p style={{ fontSize: 14, color: "var(--ink-muted)", marginBottom: 28 }}>
+      <p style={{ fontSize: 13, color: "var(--ink-muted)", marginBottom: 14 }}>
         We respond within one business day.
       </p>
 
@@ -130,7 +130,7 @@ export default function ContactForm() {
       <input type="text" name="extra_field" style={{ display: "none" }} tabIndex={-1} autoComplete="off" />
 
       {/* Name + Email row */}
-      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16, marginBottom: 16 }} className="form-row">
+      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 12, marginBottom: 10 }} className="form-row">
         <div>
           <label className="form-label">Full Name *</label>
           <input
@@ -158,7 +158,7 @@ export default function ContactForm() {
       </div>
 
       {/* Practice name */}
-      <div style={{ marginBottom: 16 }}>
+      <div style={{ marginBottom: 10 }}>
         <label className="form-label">Practice or Organization</label>
         <input
           name="practice"
@@ -171,7 +171,7 @@ export default function ContactForm() {
       </div>
 
       {/* Subject */}
-      <div style={{ marginBottom: 16 }}>
+      <div style={{ marginBottom: 10 }}>
         <label className="form-label">Inquiry Type *</label>
         <select
           name="subject"
@@ -187,7 +187,7 @@ export default function ContactForm() {
       </div>
 
       {/* Message */}
-      <div style={{ marginBottom: 24 }}>
+      <div style={{ marginBottom: 14 }}>
         <label className="form-label">Message *</label>
         <textarea
           name="message"
@@ -215,7 +215,7 @@ export default function ContactForm() {
         disabled={status === "sending"}
         style={{
           width: "100%",
-          padding: "13px 24px",
+          padding: "10px 20px",
           background: status === "sending" ? "var(--ink-light)" : "var(--red)",
           color: "#fff",
           border: "none",
@@ -231,7 +231,7 @@ export default function ContactForm() {
       </button>
 
       <p style={{ fontSize: 12, color: "var(--ink-muted)", textAlign: "center", marginTop: 14 }}>
-        Your information is kept confidential and never shared with third parties.
+        Please do not include patient or health information in your message. See our Privacy Policy.
       </p>
 
       <style>{`

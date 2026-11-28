@@ -18,11 +18,11 @@ export default function Navbar() {
       <div className="m-container nav-inner">
         <Link href="/" className="nav-logo"><Image src="/logo.svg" alt="MEDVOXA" width={160} height={38} priority /></Link>
         <nav className="nav-links">{NAV.map(([label,href])=><Link key={href} href={href}>{label}</Link>)}</nav>
-        <div className="nav-actions"><Link href="/contact" className="nav-contact">Contact</Link><Link href="/contact" className="m-btn m-btn-red m-btn-sm">Request Demo</Link></div>
+        <div className="nav-actions"><Link href="/login" className="nav-contact">Sign in</Link><Link href="/contact" className="nav-contact">Contact</Link><Link href="/contact" className="m-btn m-btn-red m-btn-sm">Request Demo</Link></div>
         <button className="nav-toggle" aria-label="Toggle navigation" onClick={()=>setOpen(!open)}><span/><span/><span/></button>
       </div>
     </header>
-    {open && <div className="mobile-menu"><div className="mobile-menu-inner">{NAV.map(([label,href])=><Link key={href} href={href} onClick={()=>setOpen(false)}>{label}<span>↗</span></Link>)}<div className="mobile-actions"><Link href="/contact" className="m-btn m-btn-red" onClick={()=>setOpen(false)}>Request Demo</Link><Link href="/founding" className="m-btn m-btn-outline" onClick={()=>setOpen(false)}>Founding Practice</Link></div></div></div>}
+    {open && <div className="mobile-menu"><div className="mobile-menu-inner">{NAV.map(([label,href])=><Link key={href} href={href} onClick={()=>setOpen(false)}>{label}<span>↗</span></Link>)}<div className="mobile-actions"><Link href="/login" className="m-btn m-btn-outline" onClick={()=>setOpen(false)}>Sign in</Link><Link href="/contact" className="m-btn m-btn-red" onClick={()=>setOpen(false)}>Request Demo</Link><Link href="/founding" className="m-btn m-btn-outline" onClick={()=>setOpen(false)}>Founding Practice</Link></div></div></div>}
     <div className="nav-spacer" />
   </>;
 }

@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /api/
 
-Sitemap: https://medvoxa.com/sitemap.xml
+Sitemap: https://www.medvoxa.com/sitemap.xml

@@ -9,11 +9,11 @@ import {
 } from "@/components/site/Marketing";
 
 export const metadata: Metadata = {
-  title: "Careers — MEDVOXA",
+  title: "Careers",
   description:
     "Join the MEDVOXA team building structured revenue-cycle technology for healthcare.",
   alternates: {
-    canonical: "https://medvoxa.com/careers",
+    canonical: "https://www.medvoxa.com/careers",
   },
 };
 
