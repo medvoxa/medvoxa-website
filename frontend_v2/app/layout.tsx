@@ -22,16 +22,15 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "MEDVOXA",
     locale: "en_US",
-    url: SITE_URL,
     title: "MEDVOXA | Healthcare Revenue Cycle Management for Practices",
     description: DESCRIPTION,
-    images: [{ url: "/images/og-default.jpg", width: 1200, height: 630, alt: "MEDVOXA revenue cycle management" }],
+    images: [{ url: `${SITE_URL}/images/og-default.jpg`, width: 1200, height: 630, alt: "MEDVOXA revenue cycle management" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "MEDVOXA | Healthcare Revenue Cycle Management for Practices",
     description: DESCRIPTION,
-    images: ["/images/og-default.jpg"],
+    images: [`${SITE_URL}/images/og-default.jpg`],
   },
 };
 
