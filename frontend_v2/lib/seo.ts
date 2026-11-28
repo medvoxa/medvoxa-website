@@ -13,7 +13,7 @@ const DEFAULT_TITLE = "MEDVOXA — AI-Powered RCM for Providers";
 const DEFAULT_DESCRIPTION =
   "MEDVOXA offers AI-driven revenue cycle automation, real-time claim intelligence, and provider-centered workflows for modern healthcare organizations.";
 const DEFAULT_OG_IMAGE = "/images/og-default.jpg";
-const SITE_URL = "https://medvoxa.com";
+const SITE_URL = "https://www.medvoxa.com";
 
 /* -------------------------------------------------
    buildSEO — MAIN SEO BUILDER

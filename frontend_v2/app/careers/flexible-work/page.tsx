@@ -8,11 +8,11 @@ import {
 } from "@/components/site/Marketing";
 
 export const metadata: Metadata = {
-  title: "Flexible Work & Additional Income — MEDVOXA",
+  title: "Flexible Work & Additional Income",
   description:
     "MEDVOXA supports qualified professionals seeking flexible opportunities to earn additional income while respecting existing employment, confidentiality, and professional obligations.",
   alternates: {
-    canonical: "https://medvoxa.com/careers/flexible-work",
+    canonical: "https://www.medvoxa.com/careers/flexible-work",
   },
 };
 

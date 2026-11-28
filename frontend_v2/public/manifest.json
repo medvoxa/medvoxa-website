@@ -1,10 +1,10 @@
-﻿{
+{
   "name": "MEDVOXA",
   "short_name": "Medvoxa",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#5A3A2E",
+  "theme_color": "#0f2d5e",
   "icons": [
     {
       "src": "/logo.png",
