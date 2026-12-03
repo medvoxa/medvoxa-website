@@ -1,0 +1,86 @@
+{
+  "brand": "MEDVOXA",
+  "language": {
+    "label": "Language",
+    "current": "Current language",
+    "english": "English",
+    "spanish": "Español"
+  },
+  "journey": {
+    "alt": "A provider practice guided step by step by the MEDVOXA team, from intake to payment",
+    "guide": "MEDVOXA team",
+    "provider": "Your practice",
+    "stages": {
+      "intake": "Intake",
+      "review": "Review",
+      "submit": "Submission",
+      "payment": "Payment"
+    }
+  },
+  "shared": {
+    "ctaEyebrow": "Start with the revenue cycle",
+    "requestDemo": "Request a Demo",
+    "allServices": "All services",
+    "related": "RELATED",
+    "faqTitle": "Frequently asked questions",
+    "ctaTitle": "Talk to MEDVOXA about your revenue cycle.",
+    "ctaText": "Tell us about your practice and what you want to improve, and we will explain how we would work with you.",
+    "lastUpdated": "Last updated: {date}",
+    "questions": "Questions about this page?",
+    "contactUs": "Contact us",
+    "orWrite": "or write to hello@medvoxa.com."
+  },
+  "onboarding": {
+    "eyebrow": "How onboarding works",
+    "title": "A clear path from first call to live billing.",
+    "text": "Timing depends on practice size, systems and payer enrollment. We agree the plan with you at the start.",
+    "steps": [
+      {
+        "t": "Discovery and fit",
+        "d": "We learn your specialties, providers, locations, payer mix, current practice management or EHR setup, billing volume and goals, and confirm whether we are the right fit."
+      },
+      {
+        "t": "Agreements and privacy",
+        "d": "Before any protected health information is shared, we put the service agreement and a Business Associate Agreement in place."
+      },
+      {
+        "t": "Secure access and enrollment",
+        "d": "We set up secure access to the data we need and complete clearinghouse, payer, remittance (ERA) and payment (EFT) enrollment steps as required for your practice."
+      },
+      {
+        "t": "Configuration",
+        "d": "We configure providers, locations, payer rules, fee schedules, specialty coding rules, user access and escalation contacts, with your sign-off."
+      },
+      {
+        "t": "Baseline review",
+        "d": "We review open A/R and the denial backlog so we know where revenue stands today and what to work first."
+      },
+      {
+        "t": "Controlled go-live",
+        "d": "Claims start flowing under close monitoring, with experienced billers reviewing exceptions and working queues from day one."
+      },
+      {
+        "t": "Ongoing operations and reporting",
+        "d": "We run the cycle day to day, report on claims, denials, payments and A/R, and review denial root causes with you so problems get fixed upstream."
+      }
+    ]
+  },
+  "dashboard": {
+    "sample": "Sample data · illustrative",
+    "range": "Sample date range",
+    "overview": "Revenue overview",
+    "denialRate": "Denial rate",
+    "collections": "Collections",
+    "ar": "A/R outstanding",
+    "trend": "Collections trend",
+    "ready": "Claims ready",
+    "inWork": "Denials in work",
+    "posted": "Payments posted",
+    "feed": [
+      "Claim validated — ready to submit",
+      "Denial categorized — routed to a work queue",
+      "Remittance posted — reconciled to the claim",
+      "Possible underpayment — flagged for review"
+    ]
+  }
+}

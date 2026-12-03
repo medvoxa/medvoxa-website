@@ -1,2 +1,14 @@
-import Link from "next/link";
-export default function NotFound(){return <section className="m-page-hero" style={{minHeight:'55vh',display:'grid',placeItems:'center'}}><div className="m-container" style={{textAlign:'center'}}><div className="m-eyebrow" style={{justifyContent:'center'}}><span/>404 · Page not found</div><h1 className="m-h1" style={{margin:'0 auto 15px'}}>This page isn't in the <em>workflow.</em></h1><p className="m-lead" style={{margin:'0 auto'}}>The page may have moved or the address may be incorrect.</p><div className="m-actions" style={{justifyContent:'center'}}><Link href="/" className="m-btn m-btn-red">Back to MEDVOXA →</Link><Link href="/contact" className="m-btn m-btn-outline">Contact Us</Link></div></div></section>}
+// Fallback for URLs outside any locale (for example paths the middleware skips).
+// In-locale 404s use app/[locale]/not-found.tsx with the full site layout.
+export default function GlobalNotFound() {
+  return (
+    <html lang="en-US">
+      <body style={{ fontFamily: "system-ui, sans-serif", display: "grid", placeItems: "center", minHeight: "100vh", margin: 0 }}>
+        <div style={{ textAlign: "center" }}>
+          <h1 style={{ fontSize: 24, margin: "0 0 8px" }}>404 · Page not found</h1>
+          <a href="/">Back to MEDVOXA</a>
+        </div>
+      </body>
+    </html>
+  );
+}

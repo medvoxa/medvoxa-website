@@ -1,0 +1,167 @@
+{
+  "badge": "Incorporando consultorios ahora",
+  "h1a": "Facturación médica que trabaja",
+  "h1b": "para usted.",
+  "lead": "MEDVOXA combina operaciones experimentadas del ciclo de ingresos con gobernanza estructurada de reclamaciones y automatización inteligente, para ayudar a los consultorios a reducir las fricciones de facturación, mejorar la calidad de las reclamaciones y tener visibilidad de sus ingresos.",
+  "requestDemo": "Solicitar una demostración →",
+  "explore": "Explorar servicios",
+  "tag1": "Diseñado para consultorios independientes",
+  "tag2": "Grupos de especialidades",
+  "trust": [
+    "Diseñado para entornos de salud regulados",
+    "Gobernanza estructurada de reclamaciones",
+    "Incorporando consultorios ahora"
+  ],
+  "cycle": {
+    "eyebrow": "El ciclo de ingresos",
+    "title": "Desde la visita del paciente hasta el pago cobrado.",
+    "text": "Un flujo de trabajo gobernado que abarca la captura de cargos, la codificación, el envío, las denegaciones, los pagos y las cuentas por cobrar.",
+    "steps": [
+      {
+        "t": "Capturar",
+        "d": "Comience con datos de cargos completos y normalizados."
+      },
+      {
+        "t": "Validar",
+        "d": "Aplique verificaciones de codificación y de reglas de pagadores antes del envío."
+      },
+      {
+        "t": "Resolver",
+        "d": "Dirija las denegaciones y excepciones a listas de trabajo con responsables."
+      },
+      {
+        "t": "Conciliar",
+        "d": "Vincule pagos, ajustes y cuentas por cobrar con la reclamación."
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Por qué MEDVOXA",
+    "title": "La facturación no debería ser reactiva.",
+    "items": [
+      {
+        "t": "Prevenir problemas",
+        "d": "Gobierne la estructura de las reclamaciones, la codificación, los modificadores y las reglas de los pagadores antes del envío."
+      },
+      {
+        "t": "Resolver con método",
+        "d": "Convierta las denegaciones en trabajo categorizado y con plazos, con retroalimentación sobre la causa raíz."
+      },
+      {
+        "t": "Ver con claridad",
+        "d": "Sepa qué se facturó, se pagó, se denegó, está pendiente y requiere acción."
+      }
+    ]
+  },
+  "serve": {
+    "eyebrow": "A quién servimos",
+    "title": "Diseñado para consultorios que quieren su facturación bien resuelta.",
+    "text": "MEDVOXA trabaja con proveedores de salud de EE. UU. que necesitan un ciclo de ingresos confiable sin tener que construir internamente cada función de facturación.",
+    "items": [
+      {
+        "t": "Consultorios médicos independientes",
+        "d": "Un flujo de trabajo dedicado al ciclo de ingresos, sin la carga de construir internamente cada función de facturación.",
+        "l": [
+          "Facturación y seguimiento de cuentas por cobrar de principio a fin",
+          "Visión clara de lo facturado, pagado y pendiente",
+          "Menos tiempo en reprocesos de reclamaciones y llamadas a pagadores"
+        ]
+      },
+      {
+        "t": "Grupos de especialidades",
+        "d": "Facturación que entiende los servicios que se codifican, desde cardiología y ortopedia hasta salud conductual y gastroenterología.",
+        "l": [
+          "Verificaciones de codificación y modificadores según la especialidad",
+          "Reglas de los pagadores aplicadas antes del envío",
+          "Patrones de denegación rastreados hasta su causa"
+        ]
+      },
+      {
+        "t": "Grupos con varios proveedores y ubicaciones",
+        "d": "Gobernanza uniforme entre proveedores y ubicaciones, con responsabilidad sobre cada reclamación.",
+        "l": [
+          "Un flujo de trabajo gobernado en todas las sedes",
+          "Colas de trabajo con responsables claros",
+          "Registro de auditoría de cada cambio"
+        ]
+      }
+    ]
+  },
+  "what": {
+    "eyebrow": "Qué hacemos",
+    "title": "Cada etapa del ciclo de ingresos y lo que significa para su consultorio.",
+    "h1": "Servicio",
+    "h2": "Qué hacemos",
+    "h3": "Cómo ayuda a su consultorio",
+    "rows": [
+      {
+        "t": "Captura de cargos y codificación",
+        "w": "Capturamos los servicios facturables y revisamos CPT, CIE-10, modificadores, lugar de servicio y documentación antes de generar las reclamaciones.",
+        "v": "Menos errores evitables en el origen y, por lo tanto, menos reprocesos después."
+      },
+      {
+        "t": "Depuración y envío de reclamaciones",
+        "w": "Validamos las reclamaciones con las reglas específicas de cada pagador y las presentamos por vía electrónica bajo revisión controlada.",
+        "v": "Salen reclamaciones más limpias de su consultorio, con menos rechazos y demoras."
+      },
+      {
+        "t": "Gestión de denegaciones y apelaciones",
+        "w": "Categorizamos cada denegación, la trabajamos según su plazo, preparamos las apelaciones y devolvemos las causas raíz al origen.",
+        "v": "Los ingresos denegados se persiguen con método y las causas repetidas se corrigen."
+      },
+      {
+        "t": "Aplicación de pagos y conciliación",
+        "w": "Aplicamos los datos de ERA y EOB, verificamos los ajustes contractuales y comparamos el pago esperado con el recibido.",
+        "v": "Los pagos insuficientes se detectan en lugar de cancelarse en silencio."
+      },
+      {
+        "t": "Facturación a pacientes y cuentas por cobrar",
+        "w": "Emitimos estados de cuenta claros para los pacientes y hacemos un seguimiento disciplinado de los saldos de pago directo y vencidos.",
+        "v": "Los pacientes entienden lo que deben y las cuentas por cobrar abiertas se mantienen visibles."
+      },
+      {
+        "t": "Analítica e informes",
+        "w": "Informamos sobre el estado de las reclamaciones, el desempeño de los pagadores, las denegaciones, los pagos y la antigüedad de saldos.",
+        "v": "Usted ve cómo están sus ingresos y qué requiere acción."
+      }
+    ],
+    "all": "Ver todos los servicios →",
+    "demo": "Solicitar una demostración →"
+  },
+  "community": {
+    "tag": "APOYO A LA COMUNIDAD",
+    "h1": "Su carrera.",
+    "h2": "Su oportunidad.",
+    "text": "MEDVOXA apoya a profesionales calificados que buscan formas responsables de aumentar sus ingresos mediante oportunidades flexibles con nosotros. Las oportunidades están pensadas para complementar las carreras existentes, siempre que lo permitan los contratos laborales, los requisitos de confidencialidad, las normas sobre conflictos de intereses y otras obligaciones profesionales.",
+    "cta": "Explorar trabajo flexible →"
+  },
+  "tech": {
+    "eyebrow": "Tecnología que respalda el trabajo",
+    "title": "Automatización inteligente. Experiencia real.",
+    "text": "Automatice el trabajo repetitivo del ciclo de ingresos y mantenga el criterio de facturadores con experiencia donde los pagadores, la documentación y las excepciones requieren criterio humano.",
+    "items": [
+      [
+        "Gobernanza de reclamaciones",
+        "Validación estructurada"
+      ],
+      [
+        "Inteligencia de pagadores",
+        "Reglas y enrutamiento"
+      ],
+      [
+        "Automatización del trabajo",
+        "Colas de excepciones"
+      ],
+      [
+        "Trazabilidad de auditoría",
+        "Visibilidad de las decisiones"
+      ]
+    ]
+  },
+  "founding": {
+    "eyebrow": "Programa de consultorios fundadores",
+    "title": "Ayude a dar forma a la próxima generación de RCM en salud.",
+    "text": "MEDVOXA está incorporando a un grupo limitado de consultorios independientes y organizaciones de especialidades como socios fundadores y de diseño.",
+    "cta": "Solicitar acceso como fundador →"
+  }
+}

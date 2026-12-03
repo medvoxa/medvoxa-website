@@ -1,0 +1,67 @@
+{
+  "eyebrow": "Specialties",
+  "h1a": "Billing expertise shaped around",
+  "h1b": "clinical complexity.",
+  "lead": "Revenue-cycle workflows need to understand the services being billed, not just move data between systems.",
+  "cov": {
+    "eyebrow": "Specialty coverage",
+    "title": "A structured approach to specialty variation.",
+    "items": [
+      {
+        "t": "Family Medicine",
+        "d": "High-volume E/M, preventive services, chronic care and documentation consistency."
+      },
+      {
+        "t": "Cardiology",
+        "d": "Diagnostic testing, procedure coding, modifiers, global periods and payer-specific reimbursement rules."
+      },
+      {
+        "t": "Orthopedics",
+        "d": "Procedures, imaging, global surgery considerations and specialty documentation workflows."
+      },
+      {
+        "t": "Mental Health",
+        "d": "E/M, behavioral health services, payer requirements and documentation-sensitive billing."
+      },
+      {
+        "t": "Dermatology",
+        "d": "Office procedures, excisions, biopsies and pathology coordination."
+      },
+      {
+        "t": "Gastroenterology",
+        "d": "Endoscopy, screening versus diagnostic distinctions, bundling and pathology coordination."
+      },
+      {
+        "t": "Urgent Care",
+        "d": "High-volume episodic care, E/M documentation and rapid claim turnaround."
+      },
+      {
+        "t": "Neurology",
+        "d": "EEG/EMG, complex E/M, sleep studies and infusion-related billing workflows."
+      }
+    ]
+  },
+  "mix": {
+    "eyebrow": "Not a one-size-fits-all workflow",
+    "title": "Your payer mix and service mix matter.",
+    "text": "We use specialty context to determine where validation, coding review, documentation and denial workflows need additional attention.",
+    "items": [
+      {
+        "t": "Code correctly",
+        "d": "Apply the right CPT, ICD-10, modifiers and POS logic."
+      },
+      {
+        "t": "Submit appropriately",
+        "d": "Account for payer and specialty-specific requirements."
+      },
+      {
+        "t": "Resolve intelligently",
+        "d": "Connect denial patterns back to the underlying workflow."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Tell us your specialty.",
+    "text": "We'll discuss the coding, payer and operational complexity that matters most to your practice."
+  }
+}

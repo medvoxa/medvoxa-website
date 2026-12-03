@@ -1,10 +1,11 @@
 "use client";
 
 import { useState, useRef } from "react";
+import { useTranslations } from "next-intl";
 
 type Status = "idle" | "sending" | "success" | "error";
 
-const SUBJECTS = [
+const SUBJECT_VALUES = [
   "Request a Platform Demo",
   "Discuss Managed RCM Services",
   "Get a Custom Pricing Quote",
@@ -15,6 +16,8 @@ const SUBJECTS = [
 ];
 
 export default function ContactForm() {
+  const t = useTranslations("forms.contact");
+  const subjectLabels = t.raw("subjects") as string[];
   const [status, setStatus] = useState<Status>("idle");
   const [errors, setErrors] = useState<Record<string, string>>({});
   const formRef = useRef<HTMLFormElement>(null);
@@ -26,10 +29,10 @@ export default function ContactForm() {
     const subject = String(data.get("subject") || "").trim();
     const message = String(data.get("message") || "").trim();
 
-    if (!name)    errs.name    = "Name is required";
-    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) errs.email = "Valid email required";
-    if (!subject) errs.subject = "Please select an inquiry type";
-    if (!message || message.length < 20) errs.message = "Message must be at least 20 characters";
+    if (!name)    errs.name    = t("errName");
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) errs.email = t("errEmail");
+    if (!subject) errs.subject = t("errSubject");
+    if (!message || message.length < 20) errs.message = t("errMessage");
 
     return errs;
   }
@@ -87,10 +90,10 @@ export default function ContactForm() {
       }}>
         <div style={{ fontSize: 32, marginBottom: 16 }}>✓</div>
         <h3 style={{ fontFamily: "var(--font-display)", fontSize: 22, color: "var(--ink)", marginBottom: 10, fontWeight: 600 }}>
-          Message sent successfully
+          {t("okTitle")}
         </h3>
         <p style={{ fontSize: 14, color: "var(--ink-light)", lineHeight: 1.7 }}>
-          Thank you for reaching out. A member of our team will respond within one business day.
+          {t("okText")}
         </p>
         <button
           onClick={() => setStatus("idle")}
@@ -100,7 +103,7 @@ export default function ContactForm() {
             fontSize: 13, fontWeight: 500, color: "var(--ink-mid)", cursor: "pointer",
           }}
         >
-          Send another message
+          {t("again")}
         </button>
       </div>
     );
@@ -120,10 +123,10 @@ export default function ContactForm() {
       noValidate
     >
       <h2 style={{ fontFamily: "var(--font-display)", fontSize: 19, fontWeight: 600, color: "var(--ink)", marginBottom: 4, letterSpacing: "-0.3px" }}>
-        Start a conversation
+        {t("title")}
       </h2>
       <p style={{ fontSize: 13, color: "var(--ink-muted)", marginBottom: 14 }}>
-        We respond within one business day.
+        {t("respond")}
       </p>
 
       {/* Honeypot */}
@@ -132,11 +135,11 @@ export default function ContactForm() {
       {/* Name + Email row */}
       <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 12, marginBottom: 10 }} className="form-row">
         <div>
-          <label className="form-label">Full Name *</label>
+          <label className="form-label">{t("name")}</label>
           <input
             name="name"
             type="text"
-            placeholder="Dr. Jane Smith"
+            placeholder={t("namePh")}
             style={inputStyle("name")}
             onFocus={(e) => { e.target.style.borderColor = "var(--ink-mid)"; e.target.style.boxShadow = "0 0 0 3px rgba(26,23,20,0.06)"; }}
             onBlur={(e) => { e.target.style.borderColor = errors.name ? "var(--red)" : "var(--border)"; e.target.style.boxShadow = "none"; }}
@@ -144,11 +147,11 @@ export default function ContactForm() {
           {errors.name && <p style={{ fontSize: 12, color: "var(--red)", marginTop: 4 }}>{errors.name}</p>}
         </div>
         <div>
-          <label className="form-label">Email Address *</label>
+          <label className="form-label">{t("email")}</label>
           <input
             name="email"
             type="email"
-            placeholder="you@practice.com"
+            placeholder={t("emailPh")}
             style={inputStyle("email")}
             onFocus={(e) => { e.target.style.borderColor = "var(--ink-mid)"; e.target.style.boxShadow = "0 0 0 3px rgba(26,23,20,0.06)"; }}
             onBlur={(e) => { e.target.style.borderColor = errors.email ? "var(--red)" : "var(--border)"; e.target.style.boxShadow = "none"; }}
@@ -159,11 +162,11 @@ export default function ContactForm() {
 
       {/* Practice name */}
       <div style={{ marginBottom: 10 }}>
-        <label className="form-label">Practice or Organization</label>
+        <label className="form-label">{t("practice")}</label>
         <input
           name="practice"
           type="text"
-          placeholder="Westside Family Medicine"
+          placeholder={t("practicePh")}
           style={{ ...inputStyle("practice"), border: "1.5px solid var(--border)" }}
           onFocus={(e) => { e.target.style.borderColor = "var(--ink-mid)"; e.target.style.boxShadow = "0 0 0 3px rgba(26,23,20,0.06)"; }}
           onBlur={(e) => { e.target.style.borderColor = "var(--border)"; e.target.style.boxShadow = "none"; }}
@@ -172,15 +175,15 @@ export default function ContactForm() {
 
       {/* Subject */}
       <div style={{ marginBottom: 10 }}>
-        <label className="form-label">Inquiry Type *</label>
+        <label className="form-label">{t("inquiry")}</label>
         <select
           name="subject"
           style={{ ...inputStyle("subject"), cursor: "pointer" }}
           defaultValue=""
         >
-          <option value="" disabled>Select inquiry type…</option>
-          {SUBJECTS.map((s) => (
-            <option key={s} value={s}>{s}</option>
+          <option value="" disabled>{t("selectPh")}</option>
+          {SUBJECT_VALUES.map((v, i) => (
+            <option key={v} value={v}>{subjectLabels[i] ?? v}</option>
           ))}
         </select>
         {errors.subject && <p style={{ fontSize: 12, color: "var(--red)", marginTop: 4 }}>{errors.subject}</p>}
@@ -188,11 +191,11 @@ export default function ContactForm() {
 
       {/* Message */}
       <div style={{ marginBottom: 14 }}>
-        <label className="form-label">Message *</label>
+        <label className="form-label">{t("message")}</label>
         <textarea
           name="message"
           rows={5}
-          placeholder="Tell us about your practice, current billing situation, or what you'd like to discuss…"
+          placeholder={t("messagePh")}
           style={{ ...inputStyle("message"), resize: "vertical", lineHeight: 1.6 }}
           onFocus={(e) => { e.target.style.borderColor = "var(--ink-mid)"; e.target.style.boxShadow = "0 0 0 3px rgba(26,23,20,0.06)"; }}
           onBlur={(e) => { e.target.style.borderColor = errors.message ? "var(--red)" : "var(--border)"; e.target.style.boxShadow = "none"; }}
@@ -206,7 +209,7 @@ export default function ContactForm() {
           borderRadius: "var(--radius-md)", padding: "12px 16px",
           fontSize: 13, color: "#991b1b", marginBottom: 16,
         }}>
-          Something went wrong. Please try again or email us at hello@medvoxa.com
+          {t("errSend")}
         </div>
       )}
 
@@ -227,11 +230,11 @@ export default function ContactForm() {
           transition: "background 0.2s",
         }}
       >
-        {status === "sending" ? "Sending…" : "Send Message"}
+        {status === "sending" ? t("sending") : t("send")}
       </button>
 
       <p style={{ fontSize: 12, color: "var(--ink-muted)", textAlign: "center", marginTop: 14 }}>
-        Please do not include patient or health information in your message. See our Privacy Policy.
+        {t("privacy")}
       </p>
 
       <style>{`

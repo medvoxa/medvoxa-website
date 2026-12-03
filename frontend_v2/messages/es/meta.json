@@ -1,0 +1,87 @@
+{
+  "home": {
+    "title": "MEDVOXA | Gestión del ciclo de ingresos en salud para consultorios",
+    "description": "MEDVOXA ofrece gestión del ciclo de ingresos para consultorios independientes y grupos de especialidades: depuración de reclamaciones, gestión de denegaciones y conciliación de pagos."
+  },
+  "company": {
+    "title": "Empresa",
+    "description": "MEDVOXA está construyendo un modelo operativo más estructurado para la gestión del ciclo de ingresos en salud."
+  },
+  "services": {
+    "title": "Servicios — Gestión del ciclo de ingresos completo",
+    "description": "Servicios integrales del ciclo de ingresos, desde la captura de cargos hasta la conciliación de pagos, la gestión de denegaciones y las cuentas por cobrar."
+  },
+  "providers": {
+    "title": "Para proveedores",
+    "description": "Operaciones del ciclo de ingresos diseñadas para las necesidades de los consultorios médicos independientes y los proveedores de especialidades."
+  },
+  "pricing": {
+    "title": "Precios",
+    "description": "Opciones flexibles de contratación del ciclo de ingresos, diseñadas según el tamaño del consultorio, la especialidad y las necesidades operativas."
+  },
+  "solutions": {
+    "title": "Soluciones — Plataforma de RCM para consultorios de salud",
+    "description": "Gobernanza estructurada de reclamaciones, resolución de denegaciones y visibilidad de ingresos para consultorios médicos y grupos de especialidades."
+  },
+  "solutions_intelligent-claims": {
+    "title": "Reclamaciones inteligentes",
+    "description": "Inteligencia estructurada de reclamaciones para una preparación, validación y disponibilidad de envío precisas."
+  },
+  "solutions_rcm-automation": {
+    "title": "Automatización de RCM",
+    "description": "Automatización inteligente de los flujos repetitivos del ciclo de ingresos en salud, con controles para excepciones y revisión humana."
+  },
+  "specialties": {
+    "title": "Especialidades",
+    "description": "Flujos del ciclo de ingresos adaptados a cada especialidad, para consultorios médicos y organizaciones de salud."
+  },
+  "founding": {
+    "title": "Programa de consultorios fundadores",
+    "description": "Únase a MEDVOXA como consultorio fundador y ayude a dar forma al futuro de las operaciones del ciclo de ingresos en salud."
+  },
+  "contact": {
+    "title": "Contáctenos — Solicite una demostración",
+    "description": "Converse sobre los desafíos de su ciclo de ingresos, solicite una demostración de la plataforma o explore opciones de contratación con MEDVOXA."
+  },
+  "security": {
+    "title": "Seguridad",
+    "description": "El enfoque de seguridad de MEDVOXA para los flujos del ciclo de ingresos en salud y la información médica protegida."
+  },
+  "careers": {
+    "title": "Carreras",
+    "description": "Únase al equipo de MEDVOXA que construye tecnología estructurada del ciclo de ingresos para la salud."
+  },
+  "careers_flexible-work": {
+    "title": "Trabajo flexible e ingresos adicionales",
+    "description": "MEDVOXA apoya a profesionales calificados que buscan oportunidades flexibles para obtener ingresos adicionales, respetando sus obligaciones laborales, de confidencialidad y profesionales."
+  },
+  "medical-billing-services": {
+    "title": "Servicios de facturación médica para consultorios médicos",
+    "description": "Servicios de facturación médica para consultorios independientes y grupos de especialidades: revisión de codificación, envío de reclamaciones, seguimiento de denegaciones, aplicación de pagos y cuentas por cobrar."
+  },
+  "denial-management": {
+    "title": "Gestión de denegaciones y apelaciones de reclamaciones médicas",
+    "description": "Gestión estructurada de denegaciones para consultorios médicos: categorice las denegaciones, trabájelas según su plazo, apele con documentación y corrija las causas raíz."
+  },
+  "claim-scrubbing": {
+    "title": "Depuración y validación de reclamaciones",
+    "description": "La depuración de reclamaciones verifica codificación, cobertura y reglas de pagadores antes del envío, para que se rechacen o denieguen menos reclamaciones. Vea cómo MEDVOXA valida las reclamaciones."
+  },
+  "rcm-for-independent-practices": {
+    "title": "Gestión del ciclo de ingresos para consultorios independientes",
+    "description": "Gestión del ciclo de ingresos para consultorios médicos independientes y grupos de especialidades: facturación, reclamaciones, denegaciones, pagos e informes en un solo flujo gobernado."
+  },
+  "hipaa-and-medical-billing": {
+    "title": "HIPAA y facturación médica: qué esperar de un socio de facturación",
+    "description": "Cómo se aplica HIPAA a la facturación médica: acuerdos de asociado comercial, salvaguardas de la Regla de Seguridad, lo mínimo necesario y notificación de violaciones, además de preguntas para hacerle a un socio de facturación."
+  },
+  "login": {
+    "title": "Iniciar sesión",
+    "description": "Vista previa del inicio de sesión del espacio de trabajo de MEDVOXA."
+  },
+  "site": {
+    "title": "MEDVOXA | Gestión del ciclo de ingresos en salud para consultorios",
+    "description": "MEDVOXA combina gobernanza estructurada de reclamaciones y operaciones del ciclo de ingresos para consultorios independientes y grupos de especialidades.",
+    "ogAlt": "Gestión del ciclo de ingresos de MEDVOXA"
+  }
+}

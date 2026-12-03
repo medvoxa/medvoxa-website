@@ -1,0 +1,501 @@
+{
+  "medical-billing-services": {
+    "eyebrow": "Servicios de facturación médica",
+    "title": "Servicios de facturación médica creados para",
+    "accent": "consultorios independientes",
+    "description": "MEDVOXA se encarga del trabajo de facturación entre la visita del paciente y el pago cobrado, para que su equipo pueda concentrarse en los pacientes.",
+    "sections": [
+      {
+        "h": "Qué incluyen los servicios de facturación médica",
+        "p": [
+          "La facturación médica es mucho más que enviar reclamaciones. Un servicio completo cubre todo el recorrido, desde la consulta hasta el pago final, incluido el seguimiento que más se descuida cuando un consultorio está ocupado."
+        ],
+        "ul": [
+          "Captura de cargos y revisión de codificación: CPT, CIE-10, modificadores, lugar de servicio y verificación de la documentación.",
+          "Depuración de reclamaciones y envío electrónico con verificaciones específicas de cada pagador.",
+          "Gestión de denegaciones y apelaciones, con las causas raíz devueltas al inicio del proceso.",
+          "Aplicación de pagos a partir de datos de ERA y EOB, con verificaciones de ajustes contractuales y de pagos insuficientes.",
+          "Facturación a pacientes y seguimiento de cuentas por cobrar de pago directo y de saldos vencidos.",
+          "Informes sobre reclamaciones, denegaciones, pagos y antigüedad de saldos."
+        ],
+        "links": [
+          [
+            "Detalles de los servicios",
+            "/services"
+          ],
+          [
+            "Gestión de denegaciones",
+            "/denial-management"
+          ],
+          [
+            "Depuración de reclamaciones",
+            "/claim-scrubbing"
+          ]
+        ]
+      },
+      {
+        "h": "Por qué los consultorios subcontratan la facturación médica",
+        "p": [
+          "Las reglas de facturación cambian según el pagador y se modifican con frecuencia, y los servicios de cada especialidad tienen sus propios requisitos de codificación y documentación. A muchos consultorios independientes les resulta difícil mantener esa experiencia internamente, sobre todo en el seguimiento de las reclamaciones denegadas e impagas.",
+          "Un socio de facturación aporta al consultorio un equipo dedicado y un flujo de trabajo definido, de modo que las reclamaciones se preparan de manera uniforme, cada excepción tiene un responsable y el consultorio puede ver cómo están sus ingresos."
+        ]
+      },
+      {
+        "h": "Qué buscar en una empresa de facturación médica",
+        "ul": [
+          "Experiencia en la especialidad que coincida con los servicios que facturan sus proveedores.",
+          "Un Acuerdo de Asociado Comercial (BAA) firmado y salvaguardas de datos claras antes de compartir cualquier información médica protegida (PHI).",
+          "Responsables identificados para las denegaciones, las apelaciones y las cuentas por cobrar vencidas, y no solo para el envío de reclamaciones.",
+          "Informes periódicos que se puedan leer sin tener formación en facturación.",
+          "Una explicación clara de cómo se fijan los precios y qué incluyen.",
+          "Un proceso de incorporación definido, con responsabilidades acordadas por ambas partes."
+        ]
+      },
+      {
+        "h": "Cómo trabaja MEDVOXA con los consultorios",
+        "p": [
+          "MEDVOXA combina operaciones experimentadas del ciclo de ingresos con gobernanza estructurada de reclamaciones, de modo que cada reclamación pasa por verificaciones definidas y cada excepción se dirige a una lista de trabajo con responsable. Atendemos a consultorios médicos independientes y grupos de especialidades en Estados Unidos.",
+          "Nuestro proceso de incorporación, desde el descubrimiento y los acuerdos hasta la puesta en marcha y los informes, se describe en nuestra página de inicio."
+        ],
+        "links": [
+          [
+            "Vea cómo funciona la incorporación",
+            "/#onboarding"
+          ],
+          [
+            "Enfoque de precios",
+            "/pricing"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "¿Cuánto cuestan los servicios de facturación médica?",
+        "El precio depende del tamaño del consultorio, la especialidad, la combinación de pagadores, el volumen de reclamaciones y los servicios que necesite. Nuestra página de precios explica las opciones de contratación y preparamos una propuesta después de conversar sobre su consultorio."
+      ],
+      [
+        "¿A qué consultorios atiende MEDVOXA?",
+        "A consultorios médicos independientes, grupos de especialidades y organizaciones con varios proveedores en Estados Unidos."
+      ],
+      [
+        "¿Se encargan de las reclamaciones denegadas?",
+        "Sí. La gestión de denegaciones y apelaciones forma parte del servicio, e incluye categorizar las denegaciones, trabajarlas según sus plazos y rastrear las causas que se repiten."
+      ],
+      [
+        "¿Es seguro enviar información médica protegida a través de su sitio web?",
+        "No. No envíe PHI a través del sitio web ni por correo electrónico común. Los clientes intercambian datos por los canales seguros que se configuran durante la incorporación."
+      ]
+    ],
+    "related": [
+      [
+        "Gestión de denegaciones",
+        "Categorice, apele y evite las denegaciones repetidas.",
+        "/denial-management"
+      ],
+      [
+        "Depuración de reclamaciones",
+        "Detecte errores antes de que las reclamaciones lleguen al pagador.",
+        "/claim-scrubbing"
+      ],
+      [
+        "RCM para consultorios independientes",
+        "Un socio del ciclo de ingresos para consultorios más pequeños.",
+        "/rcm-for-independent-practices"
+      ]
+    ]
+  },
+  "denial-management": {
+    "eyebrow": "Gestión de denegaciones",
+    "title": "Gestión de denegaciones de reclamaciones médicas que encuentra la",
+    "accent": "causa raíz",
+    "description": "Una reclamación denegada es un ingreso sin cobrar con fecha límite. Un proceso estructurado trabaja cada denegación y evita que vuelvan a ocurrir.",
+    "sections": [
+      {
+        "h": "Qué es la gestión de denegaciones",
+        "p": [
+          "La gestión de denegaciones consiste en identificar las reclamaciones denegadas, entender por qué el pagador las denegó, corregirlas o apelarlas a tiempo y usar lo aprendido para evitar que se repitan.",
+          "Una denegación es distinta de un rechazo. Una reclamación rechazada no supera las verificaciones iniciales y el pagador nunca la procesa, mientras que una reclamación denegada sí fue procesada y el pagador decidió no pagar la totalidad o una parte."
+        ]
+      },
+      {
+        "h": "Motivos frecuentes de denegación",
+        "ul": [
+          "Problemas de elegibilidad o cobertura, como una cobertura inactiva o un pagador incorrecto en el expediente.",
+          "Información del paciente, del proveedor o de la reclamación faltante o incorrecta.",
+          "Errores de codificación y de modificadores, o discrepancias entre diagnósticos y procedimientos.",
+          "Dudas sobre la necesidad médica y documentación faltante.",
+          "Autorización previa o referencia ausente o no válida.",
+          "Vencimiento de los plazos de presentación oportuna.",
+          "Reclamaciones duplicadas y verificaciones de agrupación de códigos."
+        ],
+        "links": [
+          [
+            "Prevenga errores antes del envío",
+            "/claim-scrubbing"
+          ]
+        ]
+      },
+      {
+        "h": "Cómo funciona un proceso estructurado de denegaciones",
+        "p": [
+          "El aviso de remesa informa el motivo de cada ajuste mediante códigos de motivo de ajuste de reclamaciones (CARC) y códigos de observación del aviso de remesa (RARC). Un proceso estructurado convierte esa información en trabajo:"
+        ],
+        "ul": [
+          "Categorizar cada denegación según su causa para que los patrones sean visibles.",
+          "Priorizar por plazo y por monto, porque los plazos de apelación y de presentación oportuna varían según el pagador.",
+          "Corregir y volver a enviar cuando el error es nuestro o del consultorio, y apelar con documentación de respaldo cuando la denegación es incorrecta.",
+          "Seguir cada denegación hasta su resultado final, con un responsable claro.",
+          "Devolver las causas raíz a registro, codificación y captura de cargos para que dejen de repetirse."
+        ]
+      },
+      {
+        "h": "La prevención es lo primero",
+        "p": [
+          "La denegación más barata es la que nunca ocurre. Verificar las reclamaciones con las reglas de codificación, cobertura y pagadores antes del envío reduce los reprocesos posteriores, y los datos de denegaciones que usted reúne muestran qué verificaciones agregar después."
+        ]
+      },
+      {
+        "h": "Cómo gestiona MEDVOXA las denegaciones",
+        "p": [
+          "MEDVOXA dirige las denegaciones y excepciones a listas de trabajo con responsables, controla los plazos, prepara apelaciones con documentación de respaldo e informa sobre los patrones de denegación por pagador y causa. Facturadores con experiencia toman las decisiones que requieren criterio sobre pagadores y documentación."
+        ],
+        "links": [
+          [
+            "Todos los servicios",
+            "/services"
+          ],
+          [
+            "Conciliación de pagos y cuentas por cobrar",
+            "/services"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "¿Cuál es la diferencia entre un rechazo y una denegación?",
+        "Un rechazo significa que la reclamación no superó las verificaciones iniciales y no fue procesada, por lo que normalmente se puede corregir y volver a enviar. Una denegación significa que el pagador procesó la reclamación y decidió no pagarla, por lo que puede requerir corrección, reenvío o una apelación."
+      ],
+      [
+        "¿De cuánto tiempo dispongo para apelar una denegación?",
+        "Depende del pagador y del plan. Cada pagador fija sus propios plazos de apelación y de presentación oportuna, por eso las denegaciones deben trabajarse según su fecha límite."
+      ],
+      [
+        "¿Se pueden prevenir las denegaciones?",
+        "Muchas sí. Las verificaciones iniciales de elegibilidad, codificación y requisitos de los pagadores eliminan una gran parte de los errores evitables, y la revisión de causas raíz se ocupa del resto."
+      ]
+    ],
+    "related": [
+      [
+        "Depuración de reclamaciones",
+        "Valide las reclamaciones antes de que salgan del consultorio.",
+        "/claim-scrubbing"
+      ],
+      [
+        "Servicios de facturación médica",
+        "Facturación integral para consultorios médicos.",
+        "/medical-billing-services"
+      ],
+      [
+        "Servicios",
+        "Conozca cada etapa del ciclo de ingresos que gestionamos.",
+        "/services"
+      ]
+    ]
+  },
+  "claim-scrubbing": {
+    "eyebrow": "Depuración de reclamaciones",
+    "title": "Depuración y validación de reclamaciones antes de",
+    "accent": "enviarlas",
+    "description": "Los errores detectados antes del envío cuestan minutos. Los mismos errores detectados después de un rechazo o una denegación cuestan semanas.",
+    "sections": [
+      {
+        "h": "Qué es la depuración de reclamaciones",
+        "p": [
+          "La depuración de reclamaciones es un conjunto de verificaciones basadas en reglas que se aplican a una reclamación antes de enviarla al pagador. El objetivo es detectar a tiempo los errores y la información faltante, cuando corregirlos es rápido y barato."
+        ]
+      },
+      {
+        "h": "Qué se verifica",
+        "ul": [
+          "Información del paciente, del suscriptor y de la cobertura.",
+          "Identificadores del proveedor y de facturación, como el NPI y la taxonomía.",
+          "Validez de los códigos CPT y CIE-10, y si los diagnósticos respaldan los procedimientos facturados.",
+          "Modificadores y lugar de servicio.",
+          "Las verificaciones de la Iniciativa Nacional de Codificación Correcta (NCCI) y los límites de unidades médicamente improbables (MUE), cuando corresponden.",
+          "Requisitos y reglas de presentación específicos de cada pagador.",
+          "Formato y campos obligatorios de la reclamación profesional electrónica (837P)."
+        ]
+      },
+      {
+        "h": "Rechazos frente a denegaciones",
+        "p": [
+          "Las reclamaciones limpias que superan las verificaciones iniciales pasan a la adjudicación del pagador. Las reclamaciones con errores de formato o de datos se rechazan antes de procesarse, mientras que las que incumplen las reglas del pagador después del procesamiento se deniegan. La depuración busca reducir ambos casos corrigiendo los problemas antes de que la reclamación salga del consultorio."
+        ],
+        "links": [
+          [
+            "Cómo se gestionan las denegaciones",
+            "/denial-management"
+          ]
+        ]
+      },
+      {
+        "h": "Reglas más revisión humana",
+        "p": [
+          "Las reglas son muy buenas para verificaciones uniformes y repetibles. Algunos asuntos requieren criterio, como las dudas sobre documentación, las políticas poco habituales de los pagadores o los servicios complejos de ciertas especialidades. MEDVOXA dirige esas excepciones a facturadores con experiencia en lugar de enviarlas a ciegas."
+        ]
+      },
+      {
+        "h": "Cómo valida MEDVOXA las reclamaciones",
+        "p": [
+          "MEDVOXA aplica una validación estructurada y según el pagador en codificación, cobertura, estructura y modificadores, libera las reclamaciones limpias mediante un envío electrónico controlado y envía las excepciones a colas de revisión visibles con un responsable claro."
+        ],
+        "links": [
+          [
+            "Reclamaciones inteligentes",
+            "/solutions/intelligent-claims"
+          ],
+          [
+            "Todos los servicios",
+            "/services"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "¿La depuración de reclamaciones garantiza el pago?",
+        "No. Reduce los errores evitables, pero los pagadores siguen decidiendo la cobertura y el pago conforme a sus propias políticas."
+      ],
+      [
+        "¿La depuración de reclamaciones es lo mismo que la codificación médica?",
+        "No. La codificación asigna los códigos que describen el servicio. La depuración verifica la reclamación terminada con las reglas de codificación, la cobertura y los requisitos de los pagadores."
+      ],
+      [
+        "¿Quién revisa las reclamaciones que no superan las verificaciones?",
+        "Las excepciones pasan a facturadores con experiencia, que corrigen la reclamación o se comunican con el consultorio cuando falta información."
+      ]
+    ],
+    "related": [
+      [
+        "Gestión de denegaciones",
+        "Trabaje y prevenga las reclamaciones denegadas.",
+        "/denial-management"
+      ],
+      [
+        "Reclamaciones inteligentes",
+        "Preparación y validación estructuradas de reclamaciones.",
+        "/solutions/intelligent-claims"
+      ],
+      [
+        "Servicios de facturación médica",
+        "El flujo de facturación completo.",
+        "/medical-billing-services"
+      ]
+    ]
+  },
+  "rcm-for-independent-practices": {
+    "eyebrow": "Para consultorios independientes",
+    "title": "Gestión del ciclo de ingresos para",
+    "accent": "consultorios independientes",
+    "description": "Su consultorio debe dedicarse a la medicina. MEDVOXA se encarga del ciclo de ingresos que la respalda, con responsables claros y resultados visibles.",
+    "sections": [
+      {
+        "h": "Los desafíos del ciclo de ingresos que enfrentan los consultorios independientes",
+        "ul": [
+          "Equipos administrativos pequeños repartidos entre la recepción, la facturación y las llamadas de pacientes.",
+          "Reglas de los pagadores que varían según el plan y cambian con el tiempo.",
+          "Seguimiento de reclamaciones denegadas e impagas que se pierde cuando la agenda está llena.",
+          "Poca visibilidad de lo que se ha facturado, pagado, denegado y sigue abierto."
+        ]
+      },
+      {
+        "h": "Qué aporta un socio del ciclo de ingresos",
+        "p": [
+          "Un socio del ciclo de ingresos asume la responsabilidad del trabajo entre la visita y el pago, con un proceso definido en lugar de arreglos improvisados. Para un consultorio independiente, eso significa contar con una función de facturación dedicada sin la carga de construir internamente cada una de sus partes."
+        ]
+      },
+      {
+        "h": "Las etapas que cubre MEDVOXA",
+        "ul": [
+          "Captura de cargos y revisión de codificación.",
+          "Depuración de reclamaciones y envío electrónico.",
+          "Gestión de denegaciones y apelaciones.",
+          "Aplicación de pagos y conciliación.",
+          "Facturación a pacientes y seguimiento de cuentas por cobrar.",
+          "Analítica e informes."
+        ],
+        "links": [
+          [
+            "Detalles de los servicios",
+            "/services"
+          ],
+          [
+            "Servicios de facturación médica",
+            "/medical-billing-services"
+          ]
+        ]
+      },
+      {
+        "h": "Facturación adaptada a la especialidad",
+        "p": [
+          "Cardiología, ortopedia, gastroenterología, salud conductual y otras especialidades facturan servicios distintos con reglas distintas. Organizamos el flujo de trabajo en torno a los servicios que sus proveedores realmente facturan."
+        ],
+        "links": [
+          [
+            "Especialidades que atendemos",
+            "/specialties"
+          ]
+        ]
+      },
+      {
+        "h": "Cómo comenzar",
+        "p": [
+          "Comenzamos con una conversación sobre sus especialidades, sistemas y objetivos, formalizamos los acuerdos y luego configuramos y ponemos en marcha el servicio de forma controlada. Los pasos se detallan en nuestra página de inicio."
+        ],
+        "links": [
+          [
+            "Cómo funciona la incorporación",
+            "/#onboarding"
+          ],
+          [
+            "Programa de consultorios fundadores",
+            "/founding"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "¿MEDVOXA es solo para grupos grandes?",
+        "No. Estamos creados para consultorios independientes y grupos de especialidades, incluidas las organizaciones más pequeñas."
+      ],
+      [
+        "¿Seguiremos teniendo visibilidad de nuestros ingresos?",
+        "Sí. Los informes sobre reclamaciones, denegaciones, pagos y cuentas por cobrar forman parte del servicio."
+      ],
+      [
+        "¿Cómo empezamos?",
+        "Solicite una demostración o comuníquese con nosotros. Conversaremos sobre su consultorio y le explicaremos los siguientes pasos."
+      ]
+    ],
+    "related": [
+      [
+        "Servicios de facturación médica",
+        "Qué incluye la facturación integral.",
+        "/medical-billing-services"
+      ],
+      [
+        "Precios",
+        "Cómo se definen las contrataciones.",
+        "/pricing"
+      ],
+      [
+        "Seguridad",
+        "Cómo abordamos los datos de salud.",
+        "/security"
+      ]
+    ]
+  },
+  "hipaa-and-medical-billing": {
+    "eyebrow": "Guía",
+    "title": "HIPAA y facturación médica:",
+    "accent": "qué deben esperar los consultorios",
+    "description": "Un resumen en lenguaje sencillo sobre cómo se aplica HIPAA cuando un consultorio trabaja con un socio externo de facturación.",
+    "sections": [
+      {
+        "h": "Por qué HIPAA se aplica a la facturación",
+        "p": [
+          "La facturación utiliza información médica protegida (PHI), que incluye identificadores de pacientes, diagnósticos y servicios. Una empresa de facturación que crea, recibe, mantiene o transmite PHI en nombre de una entidad cubierta, como un consultorio médico, es un asociado comercial conforme a HIPAA y tiene obligaciones propias."
+        ]
+      },
+      {
+        "h": "El Acuerdo de Asociado Comercial",
+        "p": [
+          "HIPAA exige un Acuerdo de Asociado Comercial (BAA) por escrito entre el consultorio y el socio de facturación antes de compartir PHI. Un BAA establece cómo puede usarse y divulgarse la PHI, las salvaguardas que el socio debe mantener, cómo se notifican las violaciones de seguridad y qué ocurre con los subcontratistas y con la PHI cuando termina la relación."
+        ]
+      },
+      {
+        "h": "Salvaguardas de la Regla de Seguridad",
+        "p": [
+          "La Regla de Seguridad de HIPAA exige salvaguardas administrativas, físicas y técnicas para la PHI electrónica. En la práctica, los consultorios deben preguntar sobre:"
+        ],
+        "ul": [
+          "Controles de acceso y cuentas de usuario individuales, con acceso limitado según el rol.",
+          "Registros de auditoría que muestren quién accedió a qué o lo modificó.",
+          "Cifrado y protecciones para los datos en tránsito y en reposo.",
+          "Capacitación del personal y un análisis de riesgos de seguridad documentado.",
+          "Procedimientos de respuesta a incidentes y de notificación de violaciones de seguridad."
+        ]
+      },
+      {
+        "h": "Lo mínimo necesario",
+        "p": [
+          "HIPAA espera, por lo general, que los usos y las divulgaciones de la PHI se limiten a lo mínimo necesario para la finalidad. Un socio de facturación debe solicitar y conservar solo la información que necesita para hacer el trabajo."
+        ]
+      },
+      {
+        "h": "Notificación de violaciones de seguridad",
+        "p": [
+          "Si se vulnera PHI no protegida, el asociado comercial debe notificar a la entidad cubierta, y esta debe notificar a las personas afectadas sin demora injustificada y a más tardar 60 días después del descubrimiento, con avisos adicionales en algunos casos. Su BAA debe establecer en cuánto tiempo se lo comunicará su socio."
+        ]
+      },
+      {
+        "h": "Preguntas para hacerle a un socio de facturación",
+        "ul": [
+          "¿Firmarán un BAA antes de que compartamos cualquier PHI?",
+          "¿Quién puede acceder a nuestros datos y cómo se registra ese acceso?",
+          "¿Dónde se almacenan los datos y cómo se protegen?",
+          "¿Qué subcontratistas tienen acceso a la PHI y están sujetos a BAA?",
+          "¿Cómo manejan un incidente y en cuánto tiempo nos lo comunicarán?",
+          "¿Qué ocurre con nuestros datos si terminamos la relación?"
+        ]
+      },
+      {
+        "h": "Una nota sobre la \"certificación HIPAA\"",
+        "p": [
+          "No existe una certificación oficial del gobierno en materia de HIPAA para las empresas de facturación, por lo que conviene desconfiar de cualquier proveedor que afirme tenerla. Busque, en cambio, pruebas concretas de salvaguardas, políticas y acuerdos.",
+          "Esta página ofrece información general y no constituye asesoría legal. Las obligaciones de HIPAA dependen de cada organización y de sus circunstancias. No envíe PHI a través de este sitio web. Conozca más sobre nuestro enfoque en la página de Seguridad."
+        ],
+        "links": [
+          [
+            "Enfoque de seguridad de MEDVOXA",
+            "/security"
+          ],
+          [
+            "Política de privacidad (en inglés)",
+            "/privacy"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "¿Una empresa de facturación debe firmar un BAA?",
+        "Sí. Una empresa de facturación que maneja PHI para una entidad cubierta es un asociado comercial, y HIPAA exige un acuerdo por escrito antes de compartir PHI."
+      ],
+      [
+        "¿Existe una certificación HIPAA para software o empresas de facturación?",
+        "No existe una certificación HIPAA oficial. Evalúe a un proveedor por sus salvaguardas, sus políticas y su disposición a firmar un BAA."
+      ]
+    ],
+    "related": [
+      [
+        "Seguridad",
+        "Cómo aborda MEDVOXA los datos de salud.",
+        "/security"
+      ],
+      [
+        "Servicios de facturación médica",
+        "Qué incluye la facturación integral.",
+        "/medical-billing-services"
+      ],
+      [
+        "Política de privacidad (en inglés)",
+        "Cómo trata la información este sitio web.",
+        "/privacy"
+      ]
+    ]
+  }
+}

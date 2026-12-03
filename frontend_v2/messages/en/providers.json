@@ -1,0 +1,42 @@
+{
+  "eyebrow": "For providers",
+  "h1a": "Your practice should run medicine.",
+  "h1b": "Your revenue cycle should run too.",
+  "lead": "MEDVOXA gives independent practices a structured operating layer for billing, claims, denials, payments and A/R — without adding another opaque process.",
+  "real": {
+    "eyebrow": "Built around practice realities",
+    "title": "Less chasing. More visibility.",
+    "items": [
+      {
+        "t": "One claim lifecycle",
+        "d": "Track a claim from charge capture through payment with consistent states and ownership."
+      },
+      {
+        "t": "Specialty-aware operations",
+        "d": "Account for coding complexity, payer variation and documentation requirements."
+      },
+      {
+        "t": "Actionable reporting",
+        "d": "See where revenue is moving, where it is stuck and what requires attention."
+      }
+    ]
+  },
+  "grow": {
+    "eyebrow": "For growing practices",
+    "title": "A revenue operation that scales with you.",
+    "items": [
+      {
+        "t": "Independent practices",
+        "d": "A dedicated revenue-cycle workflow without the overhead of building every billing function internally."
+      },
+      {
+        "t": "Multi-specialty groups",
+        "d": "Consistent governance across providers, locations and specialty-specific billing requirements."
+      }
+    ]
+  },
+  "cta": {
+    "title": "See what MEDVOXA would look like for your practice.",
+    "text": "Bring your current workflow and billing challenges. We'll start there."
+  }
+}

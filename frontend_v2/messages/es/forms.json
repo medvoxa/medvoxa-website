@@ -1,0 +1,49 @@
+{
+  "contact": {
+    "name": "Nombre completo *",
+    "email": "Correo electrónico *",
+    "practice": "Consultorio u organización",
+    "inquiry": "Tipo de consulta *",
+    "message": "Mensaje *",
+    "namePh": "Dra. Ana Pérez",
+    "emailPh": "usted@consultorio.com",
+    "practicePh": "Clínica Familiar del Oeste",
+    "selectPh": "Seleccione el tipo de consulta…",
+    "messagePh": "Cuéntenos sobre su consultorio, su situación actual de facturación o lo que desea conversar…",
+    "title": "Inicie una conversación",
+    "respond": "Respondemos en un día hábil.",
+    "send": "Enviar mensaje",
+    "sending": "Enviando…",
+    "privacy": "Por favor, no incluya información de pacientes ni de salud en su mensaje. Consulte nuestra Política de privacidad (en inglés).",
+    "errName": "El nombre es obligatorio",
+    "errEmail": "Ingrese un correo electrónico válido",
+    "errSubject": "Seleccione un tipo de consulta",
+    "errMessage": "El mensaje debe tener al menos 20 caracteres",
+    "errSend": "Algo salió mal. Inténtelo de nuevo o escríbanos a hello@medvoxa.com",
+    "okTitle": "Mensaje enviado correctamente",
+    "okText": "Gracias por comunicarse con nosotros. Un integrante de nuestro equipo responderá en un día hábil.",
+    "again": "Enviar otro mensaje",
+    "subjects": [
+      "Solicitar una demostración de la plataforma",
+      "Conversar sobre servicios administrados de RCM",
+      "Obtener una cotización personalizada",
+      "Consulta sobre recuperación de cuentas por cobrar",
+      "Pregunta técnica o de integración",
+      "Alianza o recomendación",
+      "Otro"
+    ]
+  },
+  "founding": {
+    "practice": "Nombre del consultorio",
+    "specialty": "Especialidad principal",
+    "locations": "Número de ubicaciones",
+    "email": "Correo electrónico de trabajo",
+    "notes": "Describa brevemente sus desafíos actuales de facturación",
+    "error": "No se pudo enviar la solicitud. Inténtelo de nuevo o contáctenos directamente en hello@medvoxa.com.",
+    "submit": "Enviar solicitud",
+    "submitting": "Enviando...",
+    "okTitle": "Solicitud enviada correctamente.",
+    "okText": "Gracias por su interés en el Programa de Consultorios Fundadores de MEDVOXA. Un integrante de nuestro equipo revisará su solicitud y responderá en un día hábil.",
+    "again": "Enviar otra solicitud"
+  }
+}

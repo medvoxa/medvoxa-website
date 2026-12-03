@@ -1,0 +1,86 @@
+{
+  "brand": "MEDVOXA",
+  "language": {
+    "label": "Idioma",
+    "current": "Idioma actual",
+    "english": "English",
+    "spanish": "Español"
+  },
+  "journey": {
+    "alt": "Un consultorio acompañado paso a paso por el equipo de MEDVOXA, desde la admisión hasta el pago",
+    "guide": "Equipo MEDVOXA",
+    "provider": "Su consultorio",
+    "stages": {
+      "intake": "Admisión",
+      "review": "Revisión",
+      "submit": "Envío",
+      "payment": "Pago"
+    }
+  },
+  "shared": {
+    "ctaEyebrow": "Comience por el ciclo de ingresos",
+    "requestDemo": "Solicitar una demostración",
+    "allServices": "Todos los servicios",
+    "related": "RELACIONADO",
+    "faqTitle": "Preguntas frecuentes",
+    "ctaTitle": "Hable con MEDVOXA sobre su ciclo de ingresos.",
+    "ctaText": "Cuéntenos sobre su consultorio y qué desea mejorar, y le explicaremos cómo trabajaríamos con usted.",
+    "lastUpdated": "Última actualización: {date}",
+    "questions": "¿Preguntas sobre esta página?",
+    "contactUs": "Contáctenos",
+    "orWrite": "o escriba a hello@medvoxa.com."
+  },
+  "onboarding": {
+    "eyebrow": "Cómo funciona la incorporación",
+    "title": "Un camino claro desde la primera llamada hasta la facturación en vivo.",
+    "text": "Los plazos dependen del tamaño del consultorio, los sistemas y la inscripción con los pagadores. Acordamos el plan con usted desde el inicio.",
+    "steps": [
+      {
+        "t": "Descubrimiento y compatibilidad",
+        "d": "Conocemos sus especialidades, proveedores, ubicaciones, combinación de pagadores, sistema actual de gestión del consultorio o HCE, volumen de facturación y objetivos, y confirmamos si somos la opción adecuada."
+      },
+      {
+        "t": "Acuerdos y privacidad",
+        "d": "Antes de compartir cualquier información médica protegida, formalizamos el acuerdo de servicio y un Acuerdo de Asociado Comercial (BAA)."
+      },
+      {
+        "t": "Acceso seguro e inscripción",
+        "d": "Configuramos el acceso seguro a los datos necesarios y completamos los trámites de inscripción con la cámara de compensación, los pagadores, las remesas (ERA) y los pagos (EFT) que su consultorio requiera."
+      },
+      {
+        "t": "Configuración",
+        "d": "Configuramos proveedores, ubicaciones, reglas de pagadores, tarifarios, reglas de codificación por especialidad, accesos de usuarios y contactos de escalamiento, con su aprobación."
+      },
+      {
+        "t": "Revisión inicial",
+        "d": "Revisamos las cuentas por cobrar abiertas y el rezago de denegaciones para saber cómo están los ingresos hoy y qué atender primero."
+      },
+      {
+        "t": "Puesta en marcha controlada",
+        "d": "Las reclamaciones comienzan a fluir con supervisión cercana, y facturadores con experiencia revisan las excepciones y trabajan las colas desde el primer día."
+      },
+      {
+        "t": "Operación continua e informes",
+        "d": "Operamos el ciclo día a día, informamos sobre reclamaciones, denegaciones, pagos y cuentas por cobrar, y revisamos con usted las causas de las denegaciones para corregir los problemas desde el origen."
+      }
+    ]
+  },
+  "dashboard": {
+    "sample": "Datos de muestra · ilustrativos",
+    "range": "Rango de fechas de muestra",
+    "overview": "Resumen de ingresos",
+    "denialRate": "Tasa de denegación",
+    "collections": "Cobros",
+    "ar": "Cuentas por cobrar pendientes",
+    "trend": "Tendencia de cobros",
+    "ready": "Reclamaciones listas",
+    "inWork": "Denegaciones en trabajo",
+    "posted": "Pagos aplicados",
+    "feed": [
+      "Reclamación validada — lista para enviar",
+      "Denegación categorizada — enviada a una cola de trabajo",
+      "Remesa aplicada — conciliada con la reclamación",
+      "Posible pago insuficiente — marcado para revisión"
+    ]
+  }
+}

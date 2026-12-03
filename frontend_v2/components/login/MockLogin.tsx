@@ -4,29 +4,21 @@
 // Copied from the app sign-in screen so the brand matches; keep in sync manually.
 
 import { FormEvent, KeyboardEvent, useEffect, useRef, useState } from "react";
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 
-const PROMISES = [
-  "Stop denials before the claim is sent.",
-  "See every payment and every denial in one place.",
-  "Trace every change on every claim.",
-];
-
-const CHIPS: { cls: string; work: string; done: string; delay: string }[] = [
-  { cls: "mvl-c1", work: "Checking claim…", done: "Clean, ready to send", delay: "0s" },
-  { cls: "mvl-c2", work: "Sending to payer…", done: "Accepted by the payer", delay: "-2.2s" },
-  { cls: "mvl-c3", work: "Reading remittance…", done: "Payment posted", delay: "-4.4s" },
-  { cls: "mvl-c4", work: "Scanning denial risk…", done: "Denial stopped before sending", delay: "-6.6s" },
-];
-
-const STEPS = [
-  { n: "1", t: "Capture", s: "Superbill read" },
-  { n: "2", t: "Check", s: "Rules applied" },
-  { n: "3", t: "Submit", s: "Clean claims only" },
-  { n: "4", t: "Get paid", s: "Payments posted" },
+const CHIP_META: { cls: string; delay: string }[] = [
+  { cls: "mvl-c1", delay: "0s" },
+  { cls: "mvl-c2", delay: "-2.2s" },
+  { cls: "mvl-c3", delay: "-4.4s" },
+  { cls: "mvl-c4", delay: "-6.6s" },
 ];
 
 export default function LoginPage() {
+  const t = useTranslations("login");
+  const PROMISES = t.raw("promises") as string[];
+  const CHIPS = (t.raw("chips") as string[][]).map((c, i) => ({ ...CHIP_META[i], work: c[0], done: c[1] }));
+  const STEPS = (t.raw("steps") as string[][]).map((x, i) => ({ n: String(i + 1), t: x[0], s: x[1] }));
   const rootRef = useRef<HTMLDivElement>(null);
   const emailRef = useRef<HTMLInputElement>(null);
   const [email, setEmail] = useState("");
@@ -37,18 +29,19 @@ export default function LoginPage() {
   const [error, setError] = useState("");
   const [shake, setShake] = useState(0);
   const [caps, setCaps] = useState(false);
-  const [greeting, setGreeting] = useState("Welcome back");
+  const [greeting, setGreeting] = useState("");
   const [promise, setPromise] = useState(0);
 
   useEffect(() => {
     const h = new Date().getHours();
-    setGreeting(h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening");
+    setGreeting(t(h < 12 ? "morning" : h < 18 ? "afternoon" : "evening"));
     if (window.matchMedia("(pointer: fine)").matches) emailRef.current?.focus();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const id = window.setInterval(() => setPromise((i) => (i + 1) % PROMISES.length), 4200);
+    const id = window.setInterval(() => setPromise((i) => (i + 1) % 3), 4200);
     return () => window.clearInterval(id);
   }, []);
 
@@ -85,7 +78,7 @@ export default function LoginPage() {
     if (busy || !email.trim() || !password) return;
     // Preview only: nothing is sent anywhere and nothing is stored.
     setPassword("");
-    setError("Sign-in is not available on this website. Practices sign in through the secure MEDVOXA app link provided during onboarding.");
+    setError(t("error"));
     setShake((n) => n + 1);
   }
 
@@ -122,9 +115,9 @@ export default function LoginPage() {
 
       <header className="mvl-head">
         <h1>
-          Send claims that
+          {t("h1a")}
           <br />
-          <span>get paid the first time.</span>
+          <span>{t("h1b")}</span>
         </h1>
         <p className="mvl-promise" aria-live="off">
           {PROMISES.map((p, i) => (
@@ -135,32 +128,32 @@ export default function LoginPage() {
 
       <form onSubmit={submit} className="mvl-card" noValidate>
         <div key={shake} className={shake ? "mvl-shake" : ""}>
-          <h2>{greeting}</h2>
-          <p className="mvl-sub">Sign in to continue to your workspace.</p>
+          <h2>{greeting || t("welcome")}</h2>
+          <p className="mvl-sub">{t("sub")}</p>
 
-          <label htmlFor="email">Email</label>
+          <label htmlFor="email">{t("email")}</label>
           <div className="mvl-f">
             <span className="mvl-fi"><IconMail /></span>
             <input
               ref={emailRef} id="email" name="email" type="email" inputMode="email" autoComplete="username" required
-              value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@practice.com"
+              value={email} onChange={(e) => setEmail(e.target.value)} placeholder={t("emailPh")}
               aria-invalid={error ? true : undefined}
             />
           </div>
 
-          <label htmlFor="password">Password</label>
+          <label htmlFor="password">{t("password")}</label>
           <div className="mvl-f">
             <span className="mvl-fi"><IconLock /></span>
             <input
               id="password" name="password" type={show ? "text" : "password"} autoComplete="current-password" required
               value={password} onChange={(e) => setPassword(e.target.value)} onKeyDown={trackCaps} onKeyUp={trackCaps}
-              onBlur={() => setCaps(false)} placeholder="Your password" aria-invalid={error ? true : undefined}
+              onBlur={() => setCaps(false)} placeholder={t("passwordPh")} aria-invalid={error ? true : undefined}
             />
-            <button type="button" className="mvl-eye" onClick={() => setShow((v) => !v)} aria-label={show ? "Hide password" : "Show password"} aria-pressed={show}>
+            <button type="button" className="mvl-eye" onClick={() => setShow((v) => !v)} aria-label={show ? t("hide") : t("show")} aria-pressed={show}>
               {show ? <IconEyeOff /> : <IconEye />}
             </button>
           </div>
-          {caps && <div className="mvl-hint" role="status">Caps Lock is on.</div>}
+          {caps && <div className="mvl-hint" role="status">{t("caps")}</div>}
 
           {error && (
             <div role="alert" className="mvl-err">
@@ -171,14 +164,14 @@ export default function LoginPage() {
 
           <button type="submit" className={`mvl-btn${done ? " ok" : ""}`} disabled={busy || done || !email.trim() || !password}>
             <span className="mvl-bar" aria-hidden="true" />
-            {done ? (<><IconCheck />Signed in</>) : busy ? (<><span className="mvl-btn-spin" aria-hidden="true" />Signing in…</>) : "Sign in"}
+            {done ? (<><IconCheck />{t("signedIn")}</>) : busy ? (<><span className="mvl-btn-spin" aria-hidden="true" />{t("signingIn")}</>) : t("signIn")}
           </button>
 
-          <p className="mvl-help">Access is provided to onboarded practices. <Link href="/contact" style={{ color: "#2563eb", fontWeight: 600 }}>Request a demo</Link></p>
+          <p className="mvl-help">{t("help")} <Link href="/contact" style={{ color: "#2563eb", fontWeight: 600 }}>{t("demo")}</Link></p>
         </div>
       </form>
 
-      <ol className="mvl-steps" aria-label="How a claim moves through MEDVOXA">
+      <ol className="mvl-steps" aria-label={t("stepsLabel")}>
         <span className="mvl-run" aria-hidden="true" />
         {STEPS.map((s, i) => (
           <li key={s.t} className="mvl-st">
@@ -189,8 +182,8 @@ export default function LoginPage() {
         ))}
       </ol>
 
-      <Link href="/" className="mvl-back">← Back to medvoxa.com</Link>
-      <div className="mvl-foot">© {new Date().getFullYear()} MEDVOXA. All rights reserved.</div>
+      <Link href="/" className="mvl-back">{t("back")}</Link>
+      <div className="mvl-foot">© {new Date().getFullYear()} MEDVOXA. {t("rights")}</div>
     </div>
   );
 }

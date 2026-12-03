@@ -1,0 +1,49 @@
+{
+  "contact": {
+    "name": "Full Name *",
+    "email": "Email Address *",
+    "practice": "Practice or Organization",
+    "inquiry": "Inquiry Type *",
+    "message": "Message *",
+    "namePh": "Dr. Jane Smith",
+    "emailPh": "you@practice.com",
+    "practicePh": "Westside Family Medicine",
+    "selectPh": "Select inquiry type…",
+    "messagePh": "Tell us about your practice, current billing situation, or what you'd like to discuss…",
+    "title": "Start a conversation",
+    "respond": "We respond within one business day.",
+    "send": "Send Message",
+    "sending": "Sending…",
+    "privacy": "Please do not include patient or health information in your message. See our Privacy Policy.",
+    "errName": "Name is required",
+    "errEmail": "Valid email required",
+    "errSubject": "Please select an inquiry type",
+    "errMessage": "Message must be at least 20 characters",
+    "errSend": "Something went wrong. Please try again or email us at hello@medvoxa.com",
+    "okTitle": "Message sent successfully",
+    "okText": "Thank you for reaching out. A member of our team will respond within one business day.",
+    "again": "Send another message",
+    "subjects": [
+      "Request a Platform Demo",
+      "Discuss Managed RCM Services",
+      "Get a Custom Pricing Quote",
+      "A/R Recovery Inquiry",
+      "Technical / Integration Question",
+      "Partnership or Referral",
+      "Other"
+    ]
+  },
+  "founding": {
+    "practice": "Practice Name",
+    "specialty": "Primary Specialty",
+    "locations": "Number of Locations",
+    "email": "Work Email",
+    "notes": "Briefly describe your current billing challenges",
+    "error": "Submission failed. Please try again or contact us directly at hello@medvoxa.com.",
+    "submit": "Submit Application",
+    "submitting": "Submitting...",
+    "okTitle": "Application submitted successfully.",
+    "okText": "Thank you for your interest in the MEDVOXA Founding Practice Program. A member of our team will review your application and respond within one business day.",
+    "again": "Submit another application"
+  }
+}

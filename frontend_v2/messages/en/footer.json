@@ -1,0 +1,33 @@
+{
+  "blurb": "Structured revenue cycle management for independent practices and specialty groups.",
+  "status": "Now onboarding practices",
+  "rights": "All rights reserved.",
+  "cpt": "CPT® is a registered trademark of the American Medical Association.",
+  "groups": {
+    "services": "Services",
+    "solutions": "Solutions",
+    "company": "Company",
+    "resources": "Resources"
+  },
+  "links": {
+    "rcmServices": "RCM Services",
+    "medicalBilling": "Medical Billing",
+    "denialManagement": "Denial Management",
+    "claimScrubbing": "Claim Scrubbing",
+    "forPractices": "For Practices",
+    "forSpecialty": "For Specialty Groups",
+    "rcmAutomation": "RCM Automation",
+    "intelligentClaims": "Intelligent Claims",
+    "about": "About MEDVOXA",
+    "providers": "Providers",
+    "pricing": "Pricing",
+    "careers": "Careers",
+    "contact": "Contact",
+    "security": "Security",
+    "specialties": "Specialties",
+    "hipaa": "HIPAA & Billing",
+    "founding": "Founding Program",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  }
+}

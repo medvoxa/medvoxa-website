@@ -1,0 +1,33 @@
+{
+  "blurb": "Gestión estructurada del ciclo de ingresos para consultorios independientes y grupos de especialidades.",
+  "status": "Incorporando consultorios ahora",
+  "rights": "Todos los derechos reservados.",
+  "cpt": "CPT® es una marca registrada de la American Medical Association.",
+  "groups": {
+    "services": "Servicios",
+    "solutions": "Soluciones",
+    "company": "Empresa",
+    "resources": "Recursos"
+  },
+  "links": {
+    "rcmServices": "Servicios de RCM",
+    "medicalBilling": "Facturación médica",
+    "denialManagement": "Gestión de denegaciones",
+    "claimScrubbing": "Depuración de reclamaciones",
+    "forPractices": "Para consultorios",
+    "forSpecialty": "Para grupos de especialidades",
+    "rcmAutomation": "Automatización de RCM",
+    "intelligentClaims": "Reclamaciones inteligentes",
+    "about": "Acerca de MEDVOXA",
+    "providers": "Proveedores",
+    "pricing": "Precios",
+    "careers": "Carreras",
+    "contact": "Contacto",
+    "security": "Seguridad",
+    "specialties": "Especialidades",
+    "hipaa": "HIPAA y facturación",
+    "founding": "Programa fundador",
+    "privacy": "Política de privacidad (en inglés)",
+    "terms": "Términos del servicio (en inglés)"
+  }
+}

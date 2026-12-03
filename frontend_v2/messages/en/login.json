@@ -1,0 +1,66 @@
+{
+  "promises": [
+    "Stop denials before the claim is sent.",
+    "See every payment and every denial in one place.",
+    "Trace every change on every claim."
+  ],
+  "chips": [
+    [
+      "Checking claim…",
+      "Clean, ready to send"
+    ],
+    [
+      "Sending to payer…",
+      "Accepted by the payer"
+    ],
+    [
+      "Reading remittance…",
+      "Payment posted"
+    ],
+    [
+      "Scanning denial risk…",
+      "Denial stopped before sending"
+    ]
+  ],
+  "steps": [
+    [
+      "Capture",
+      "Superbill read"
+    ],
+    [
+      "Check",
+      "Rules applied"
+    ],
+    [
+      "Submit",
+      "Clean claims only"
+    ],
+    [
+      "Get paid",
+      "Payments posted"
+    ]
+  ],
+  "welcome": "Welcome back",
+  "morning": "Good morning",
+  "afternoon": "Good afternoon",
+  "evening": "Good evening",
+  "h1a": "Send claims that",
+  "h1b": "get paid the first time.",
+  "sub": "Sign in to continue to your workspace.",
+  "email": "Email",
+  "emailPh": "you@practice.com",
+  "password": "Password",
+  "passwordPh": "Your password",
+  "show": "Show password",
+  "hide": "Hide password",
+  "caps": "Caps Lock is on.",
+  "error": "Sign-in is not available on this website. Practices sign in through the secure MEDVOXA app link provided during onboarding.",
+  "signIn": "Sign in",
+  "signedIn": "Signed in",
+  "signingIn": "Signing in…",
+  "help": "Access is provided to onboarded practices.",
+  "demo": "Request a demo",
+  "stepsLabel": "How a claim moves through MEDVOXA",
+  "back": "← Back to medvoxa.com",
+  "rights": "All rights reserved."
+}

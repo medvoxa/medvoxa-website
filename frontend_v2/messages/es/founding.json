@@ -1,0 +1,58 @@
+{
+  "eyebrow": "Programa de consultorios fundadores",
+  "h1a": "Ayude a dar forma al futuro del",
+  "h1b": "RCM en salud.",
+  "lead": "MEDVOXA invita a un número limitado de consultorios independientes y proveedores de especialidades a participar como socios fundadores y de diseño en la etapa inicial.",
+  "why": {
+    "eyebrow": "Por qué participar",
+    "title": "Acceso anticipado con retroalimentación directa.",
+    "items": [
+      {
+        "t": "Condiciones económicas preferenciales",
+        "d": "Ventajas comerciales para los primeros socios a medida que se desarrolla el programa."
+      },
+      {
+        "t": "Influencia en el producto",
+        "d": "Comentarios directos sobre flujos de trabajo, informes y prioridades de automatización."
+      },
+      {
+        "t": "Incorporación personalizada",
+        "d": "Implementación práctica y alineación operativa."
+      },
+      {
+        "t": "Alineación estratégica",
+        "d": "Ayude a dar forma a una plataforma basada en las necesidades reales de los consultorios."
+      }
+    ],
+    "direct": "¿Prefiere una conversación directa?",
+    "contact": "Contacte a nuestro equipo →"
+  },
+  "app": {
+    "tag": "SOLICITUD",
+    "title": "Solicitud de consultorio fundador",
+    "text": "Cuéntenos sobre su consultorio y su entorno actual de facturación."
+  },
+  "ideal": {
+    "eyebrow": "Consultorios fundadores ideales",
+    "title": "Pensado para consultorios que quieren mejorar el sistema.",
+    "items": [
+      {
+        "t": "Grupos médicos independientes",
+        "d": "Consultorios que buscan una operación de ingresos con mayor responsabilidad."
+      },
+      {
+        "t": "Consultorios centrados en una especialidad",
+        "d": "Organizaciones donde importan la complejidad de los pagadores y de la codificación."
+      },
+      {
+        "t": "Organizaciones en etapa de crecimiento",
+        "d": "Equipos que amplían ubicaciones, proveedores y volumen de ingresos."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Grupo fundador limitado.",
+    "text": "Estamos seleccionando un número limitado de socios fundadores. Comience con la solicitud o hable con el equipo.",
+    "label": "Hablar con nuestro equipo"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "eyebrow": "Acerca de MEDVOXA",
+  "h1a": "La gestión del ciclo de ingresos debe ser un",
+  "h1b": "sistema, no una carrera contrarreloj.",
+  "lead": "MEDVOXA está construyendo una forma más responsable de operar la facturación médica, que combina experiencia en el ciclo de ingresos, gobernanza estructurada de reclamaciones y automatización inteligente.",
+  "phil": {
+    "eyebrow": "Nuestra filosofía",
+    "title": "Corregir el sistema, no solo el síntoma.",
+    "text": "Los problemas de facturación rara vez comienzan en la denegación. Con frecuencia empiezan con una admisión inconsistente, documentación incompleta, variaciones en la codificación, controles débiles de las reclamaciones o un seguimiento desconectado. MEDVOXA está diseñado en torno al ciclo de vida completo.",
+    "items": [
+      {
+        "t": "Primero la gobernanza",
+        "d": "Establezca controles claros antes de que una reclamación se convierta en un problema posterior."
+      },
+      {
+        "t": "Trabajo con responsables",
+        "d": "Haga que cada excepción sea visible, tenga responsable y esté vinculada a una siguiente acción."
+      }
+    ]
+  },
+  "build": {
+    "eyebrow": "Lo que estamos construyendo",
+    "title": "Una capa operativa moderna para los ingresos de la salud.",
+    "items": [
+      {
+        "t": "Flujos de trabajo estructurados",
+        "d": "Estados de reclamación uniformes y traspasos operativos consistentes."
+      },
+      {
+        "t": "Automatización inteligente",
+        "d": "Automatice el trabajo repetitivo y mantenga visibles las excepciones."
+      },
+      {
+        "t": "Visibilidad de los ingresos",
+        "d": "Reúna reclamaciones, denegaciones, pagos y cuentas por cobrar en una sola vista."
+      }
+    ]
+  },
+  "model": {
+    "eyebrow": "El modelo MEDVOXA",
+    "title": "Tecnología donde hay repetición. Experiencia donde importa el criterio.",
+    "text": "Nuestro enfoque SaaS+ busca combinar la automatización estructurada con operaciones experimentadas del ciclo de ingresos, en lugar de forzar cada decisión dentro de una caja negra.",
+    "tag": "PRINCIPIOS OPERATIVOS",
+    "items": [
+      [
+        "Gobernar antes del envío",
+        "Valide la estructura y los requisitos de los pagadores desde el origen."
+      ],
+      [
+        "Resolver por causa raíz",
+        "Use los resultados de las denegaciones para mejorar el proceso."
+      ],
+      [
+        "Informar lo que importa",
+        "Mantenga conectada la visibilidad operativa y financiera."
+      ]
+    ]
+  },
+  "cta": {
+    "title": "Construya con nosotros una mejor operación de ingresos.",
+    "text": "Hable con el equipo de MEDVOXA sobre su consultorio, su flujo de trabajo y lo que desea mejorar."
+  }
+}

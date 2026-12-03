@@ -1,0 +1,67 @@
+{
+  "eyebrow": "Especialidades",
+  "h1a": "Experiencia en facturación adaptada a la",
+  "h1b": "complejidad clínica.",
+  "lead": "Los flujos del ciclo de ingresos deben entender los servicios que se facturan, y no solo mover datos entre sistemas.",
+  "cov": {
+    "eyebrow": "Cobertura por especialidad",
+    "title": "Un enfoque estructurado para la variación entre especialidades.",
+    "items": [
+      {
+        "t": "Medicina familiar",
+        "d": "Consultas E/M de alto volumen, servicios preventivos, atención crónica y consistencia de la documentación."
+      },
+      {
+        "t": "Cardiología",
+        "d": "Pruebas diagnósticas, codificación de procedimientos, modificadores, períodos globales y reglas de reembolso específicas de cada pagador."
+      },
+      {
+        "t": "Ortopedia",
+        "d": "Procedimientos, imágenes, consideraciones de cirugía global y flujos de documentación propios de la especialidad."
+      },
+      {
+        "t": "Salud mental",
+        "d": "E/M, servicios de salud conductual, requisitos de los pagadores y facturación sensible a la documentación."
+      },
+      {
+        "t": "Dermatología",
+        "d": "Procedimientos en consultorio, escisiones, biopsias y coordinación con patología."
+      },
+      {
+        "t": "Gastroenterología",
+        "d": "Endoscopia, diferencias entre tamizaje y diagnóstico, agrupación de códigos y coordinación con patología."
+      },
+      {
+        "t": "Atención de urgencia",
+        "d": "Atención episódica de alto volumen, documentación E/M y rápida tramitación de reclamaciones."
+      },
+      {
+        "t": "Neurología",
+        "d": "EEG/EMG, E/M complejo, estudios del sueño y flujos de facturación relacionados con infusiones."
+      }
+    ]
+  },
+  "mix": {
+    "eyebrow": "No es un flujo de trabajo único para todos",
+    "title": "Su combinación de pagadores y de servicios importa.",
+    "text": "Usamos el contexto de la especialidad para determinar dónde la validación, la revisión de codificación, la documentación y los flujos de denegaciones necesitan atención adicional.",
+    "items": [
+      {
+        "t": "Codificar correctamente",
+        "d": "Aplique la lógica correcta de CPT, CIE-10, modificadores y lugar de servicio."
+      },
+      {
+        "t": "Enviar de forma adecuada",
+        "d": "Contemple los requisitos de cada pagador y de cada especialidad."
+      },
+      {
+        "t": "Resolver con inteligencia",
+        "d": "Vincule los patrones de denegación con el flujo de trabajo que los origina."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Cuéntenos su especialidad.",
+    "text": "Conversaremos sobre la complejidad de codificación, de pagadores y operativa que más importa en su consultorio."
+  }
+}

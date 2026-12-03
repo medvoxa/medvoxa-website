@@ -1,0 +1,162 @@
+{
+  "eyebrow": "Careers",
+  "h1a": "Build infrastructure for a",
+  "h1b": "better revenue cycle.",
+  "lead": "MEDVOXA is a focused team working at the intersection of healthcare operations, software and intelligent automation.",
+  "team": {
+    "tag": "TEAM MODEL",
+    "title": "Small team. High ownership.",
+    "text": "We value clear thinking, operational discipline and the ability to turn ambiguous healthcare problems into reliable systems."
+  },
+  "roles": {
+    "eyebrow": "Where we need expertise",
+    "title": "Roles across the system.",
+    "items": [
+      {
+        "t": "Revenue Cycle & Billing",
+        "d": "Bring practical experience in claims, denials, A/R, payment posting and healthcare operations."
+      },
+      {
+        "t": "Coding & Clinical Operations",
+        "d": "Help translate specialty and documentation complexity into governed workflows."
+      },
+      {
+        "t": "Product & Engineering",
+        "d": "Build reliable systems for data, workflows, integrations and operational intelligence."
+      },
+      {
+        "t": "Operations & Leadership",
+        "d": "Shape processes, partnerships and the operating model behind the platform."
+      }
+    ]
+  },
+  "flex": {
+    "tag": "COMMUNITY SUPPORT",
+    "h1": "Flexible work.",
+    "h2": "Additional opportunity.",
+    "text": "MEDVOXA supports qualified professionals who are looking for responsible ways to expand their income through flexible opportunities with us. These opportunities are designed to work alongside existing careers where permitted by employment agreements, confidentiality requirements, conflict-of-interest rules and other professional obligations.",
+    "cta": "Explore Flexible Work →"
+  },
+  "stage": {
+    "eyebrow": "Current stage",
+    "title": "We are building, testing and learning with real operational needs.",
+    "text": "Our team is intentionally focused while the platform moves through active development and practice onboarding.",
+    "cta": "Introduce Yourself →"
+  },
+  "cta": {
+    "title": "Interested in MEDVOXA?",
+    "text": "If your experience fits the problem we're solving, start a conversation with the team.",
+    "label": "Contact MEDVOXA"
+  },
+  "flexPage": {
+    "eyebrow": "Community Support",
+    "h1a": "Build your career. Expand your",
+    "h1b": "income.",
+    "lead": "Many working professionals are looking for responsible ways to increase their income without walking away from the careers they have already built. MEDVOXA supports qualified professionals who want flexible opportunities to work with us, where permitted by their existing obligations.",
+    "explore": "Explore Opportunities →",
+    "view": "View Careers",
+    "aside": {
+      "tag": "OUR APPROACH",
+      "title": "More opportunity, without unnecessary barriers.",
+      "text": "We believe skilled professionals should have access to responsible flexible work opportunities when those opportunities can coexist with their existing careers and obligations."
+    },
+    "trust": [
+      "Flexible professional work",
+      "Additional earning opportunity",
+      "Confidentiality first",
+      "Respect for existing obligations"
+    ],
+    "why": {
+      "eyebrow": "Why we support it",
+      "title": "A second income should not require starting over.",
+      "text": "MEDVOXA wants to create practical opportunities for qualified professionals who have valuable skills, limited spare capacity and a need for greater financial flexibility.",
+      "items": [
+        {
+          "t": "Flexible by design",
+          "d": "Where a role permits it, work can be structured around your existing professional commitments and availability."
+        },
+        {
+          "t": "Additional income",
+          "d": "Take on suitable MEDVOXA work as another professional income opportunity without assuming you need to leave your existing career."
+        },
+        {
+          "t": "Professional responsibility",
+          "d": "Every participant remains responsible for complying with applicable laws, employment agreements, confidentiality requirements and professional standards."
+        }
+      ]
+    },
+    "who": {
+      "eyebrow": "Who can participate",
+      "title": "Bring the expertise you already have.",
+      "text": "Opportunities will depend on MEDVOXA's current needs, qualifications, availability and role requirements.",
+      "items": [
+        {
+          "t": "Revenue Cycle & Billing",
+          "d": "Flexible opportunities for professionals with experience in medical billing, claims, denials, payment posting, A/R and revenue-cycle operations."
+        },
+        {
+          "t": "Medical Coding",
+          "d": "Use your coding expertise on qualified work that fits your availability and professional scope."
+        },
+        {
+          "t": "Healthcare Operations",
+          "d": "Support operational workflows, quality review, documentation processes and other healthcare revenue-cycle activities."
+        },
+        {
+          "t": "Technology & Operations",
+          "d": "Contribute expertise across software, data, automation, administration and operational support where opportunities are available."
+        }
+      ]
+    },
+    "how": {
+      "eyebrow": "How it works",
+      "title": "Flexible work, with clear expectations.",
+      "steps": [
+        {
+          "t": "Tell us about yourself",
+          "d": "Share your professional background, skills and the type of work you are looking for."
+        },
+        {
+          "t": "Find a suitable opportunity",
+          "d": "We match your experience and availability with work that MEDVOXA actually needs."
+        },
+        {
+          "t": "Agree on the engagement",
+          "d": "Scope, expectations, schedule and compensation are established before work begins."
+        },
+        {
+          "t": "Deliver professionally",
+          "d": "Complete assigned work according to MEDVOXA quality, security and operational standards."
+        }
+      ]
+    },
+    "std": {
+      "eyebrow": "Our standards",
+      "title": "Flexibility does not mean fewer responsibilities.",
+      "text": "MEDVOXA expects every professional engagement to protect patients, clients, employers and the professional working with us.",
+      "items": [
+        {
+          "t": "Employment agreements",
+          "d": "You are responsible for confirming that additional work is permitted under your existing employment agreement and workplace policies."
+        },
+        {
+          "t": "Confidentiality & conflicts",
+          "d": "Do not bring another employer's confidential information, proprietary material or protected data into MEDVOXA work, and disclose potential conflicts."
+        },
+        {
+          "t": "Healthcare privacy",
+          "d": "All work involving healthcare information must follow applicable privacy, security and data-handling requirements."
+        },
+        {
+          "t": "Professional quality",
+          "d": "Flexible work still carries the same expectation for accuracy, reliability, accountability and professional conduct."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Interested in flexible work with MEDVOXA?",
+      "text": "Tell us about your experience, availability and the type of work you can contribute. We will review your background against current opportunities.",
+      "label": "Start a Conversation"
+    }
+  }
+}

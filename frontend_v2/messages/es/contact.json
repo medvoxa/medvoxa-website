@@ -1,0 +1,27 @@
+{
+  "eyebrow": "Póngase en contacto",
+  "h1a": "Hablemos de",
+  "h1b": "su facturación.",
+  "lead": "Ya sea que enfrente denegaciones, cobros lentos o flujos de facturación desconectados, comenzaremos con una conversación franca sobre su consultorio.",
+  "next": "Qué sigue",
+  "steps": [
+    "Respondemos en un día hábil",
+    "Una breve llamada para entender su facturación actual",
+    "Una conversación a medida según su consultorio y su combinación de pagadores"
+  ],
+  "email": "¿Prefiere el correo electrónico?",
+  "cards": [
+    {
+      "t": "Demostración de la plataforma",
+      "d": "Vea la gobernanza estructurada de reclamaciones y la visibilidad del flujo de trabajo en contexto."
+    },
+    {
+      "t": "Evaluación de facturación",
+      "d": "Analice dónde su ciclo de ingresos actual genera fricción."
+    },
+    {
+      "t": "Precios personalizados",
+      "d": "Explore una contratación adaptada a su tamaño, especialidad y combinación de pagadores."
+    }
+  ]
+}

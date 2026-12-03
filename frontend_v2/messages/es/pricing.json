@@ -1,0 +1,53 @@
+{
+  "eyebrow": "Precios",
+  "h1a": "Precios diseñados en torno a",
+  "h1b": "su ciclo de ingresos.",
+  "lead": "La facturación médica no es igual para todos. MEDVOXA define los precios según el tamaño del consultorio, la especialidad, la combinación de pagadores, el volumen y los servicios que necesita.",
+  "opt": {
+    "eyebrow": "Opciones de contratación",
+    "title": "Elija el modelo operativo que mejor se adapte.",
+    "plans": [
+      {
+        "tag": "BASE",
+        "t": "RCM esencial",
+        "d": "Para consultorios que buscan una operación de facturación confiable de principio a fin.",
+        "f": "Captura de cargos · Reclamaciones · Denegaciones · Pagos · Cuentas por cobrar"
+      },
+      {
+        "tag": "CRECIMIENTO",
+        "t": "RCM + plataforma",
+        "d": "Para consultorios listos para sumar gobernanza estructurada y automatización inteligente del flujo de trabajo.",
+        "f": "RCM esencial · Gobernanza · Informes · Automatización"
+      },
+      {
+        "tag": "A MEDIDA",
+        "t": "Personalizado",
+        "d": "Para grupos más grandes, requisitos de especialidad o flujos con muchas integraciones.",
+        "f": "Alcance · Volumen · Combinación de pagadores · Necesidades de integración"
+      }
+    ]
+  },
+  "det": {
+    "eyebrow": "Qué determina el precio",
+    "title": "Cobramos por el trabajo, no por un paquete genérico.",
+    "items": [
+      {
+        "t": "Tamaño del consultorio",
+        "d": "Cantidad de proveedores, ubicaciones y volumen mensual de reclamaciones."
+      },
+      {
+        "t": "Especialidad y complejidad",
+        "d": "Complejidad de la codificación, procedimientos y requisitos de documentación."
+      },
+      {
+        "t": "Combinación de pagadores",
+        "d": "La variación operativa que generan sus principales relaciones con pagadores."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Obtenga una cotización para su consultorio.",
+    "text": "Comparta el perfil de su consultorio y sus necesidades de facturación. Construiremos la conversación en torno a su flujo de trabajo real.",
+    "label": "Solicitar precios"
+  }
+}

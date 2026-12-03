@@ -1,0 +1,172 @@
+{
+  "eyebrow": "Soluciones de la plataforma",
+  "h1a": "Arquitectura estructurada del ciclo de ingresos",
+  "h1b": "para consultorios modernos.",
+  "lead": "MEDVOXA divide el ciclo de ingresos en capas operativas gobernadas, con responsabilidades claras, decisiones rastreables y resultados medibles.",
+  "layersEyebrow": "Seis capas gobernadas",
+  "layersTitle": "Un ciclo de vida continuo de la reclamación.",
+  "layer": "Capa",
+  "layers": [
+    {
+      "t": "Admisión y normalización de cargos",
+      "d": "Lleve los datos clínicos y de cargos a una estructura uniforme antes de las decisiones posteriores."
+    },
+    {
+      "t": "Gobernanza de reclamaciones según el pagador",
+      "d": "Aplique validaciones de codificación, cobertura, estructura, modificadores y requisitos de los pagadores."
+    },
+    {
+      "t": "Envío electrónico controlado",
+      "d": "Libere reclamaciones limpias y dirija las excepciones a colas de revisión visibles."
+    },
+    {
+      "t": "Intercepción de denegaciones y apelaciones",
+      "d": "Categorice las denegaciones, gestione los plazos y devuelva las causas raíz a los controles previos."
+    },
+    {
+      "t": "Pagos y conciliación",
+      "d": "Vincule las remesas, los ajustes contractuales, la responsabilidad del paciente y las excepciones."
+    },
+    {
+      "t": "Inteligencia de ingresos",
+      "d": "Haga visibles los patrones operativos de reclamaciones, pagadores, denegaciones, pagos y cuentas por cobrar."
+    }
+  ],
+  "trail": {
+    "eyebrow": "Diseñado para operaciones con responsables",
+    "title": "Cada decisión debe dejar un registro.",
+    "text": "Los flujos de trabajo estructurados facilitan entender qué ocurrió, por qué ocurrió y qué debe ocurrir después.",
+    "items": [
+      [
+        "Estado de la reclamación",
+        "Estado claro del ciclo de vida"
+      ],
+      [
+        "Resultado de la regla",
+        "Visibilidad de la validación"
+      ],
+      [
+        "Responsable del trabajo",
+        "Responsabilidad sobre la acción"
+      ],
+      [
+        "Resultado",
+        "Pago o resolución"
+      ]
+    ]
+  },
+  "card": {
+    "tag": "GOBERNANZA DE RECLAMACIONES",
+    "title": "Lista para enviar",
+    "passed": "Verificaciones aprobadas",
+    "errors": "Errores bloqueantes",
+    "result": "Resultado de gobernanza · ESTRUCTURALMENTE VÁLIDA"
+  },
+  "explore": {
+    "eyebrow": "Explore la plataforma",
+    "title": "Profundice donde lo necesite su flujo de trabajo.",
+    "claims": {
+      "t": "Reclamaciones inteligentes",
+      "d": "Preparación y validación estructuradas de reclamaciones, diseñadas para reducir las fricciones posteriores evitables."
+    },
+    "auto": {
+      "t": "Automatización de RCM",
+      "d": "Automatice el trabajo repetitivo del ciclo de ingresos y mantenga visibles las excepciones y el criterio profesional."
+    }
+  },
+  "cta": {
+    "title": "Adaptemos la plataforma a su flujo de trabajo.",
+    "text": "Empecemos por su proceso de facturación actual, su combinación de pagadores y sus prioridades operativas."
+  },
+  "claimsPage": {
+    "eyebrow": "Reclamaciones inteligentes",
+    "h1a": "Las mejores reclamaciones comienzan",
+    "h1b": "antes del envío.",
+    "lead": "MEDVOXA reúne la codificación, la estructura de la reclamación, la validación según el pagador y los controles del flujo de trabajo, para que los problemas evitables salgan a la luz antes de convertirse en problemas posteriores.",
+    "core": {
+      "eyebrow": "Capacidades principales",
+      "title": "Inteligencia con propósito operativo.",
+      "items": [
+        {
+          "t": "Apoyo en codificación",
+          "d": "Respalde las decisiones sobre CPT, CIE-10, modificadores y lugar de servicio con datos estructurados."
+        },
+        {
+          "t": "Validación de reclamaciones",
+          "d": "Verifique que estén completas, que sean coherentes y que cumplan los requisitos específicos de cada pagador antes de liberarlas."
+        },
+        {
+          "t": "Enrutamiento de excepciones",
+          "d": "Retenga las reclamaciones dudosas en colas visibles en lugar de permitir fallas silenciosas."
+        }
+      ]
+    },
+    "ready": {
+      "eyebrow": "Preparación de la reclamación",
+      "title": "Una respuesta clara antes de que la reclamación salga.",
+      "steps": [
+        {
+          "t": "Normalizar",
+          "d": "Lleve cargos y diagnósticos a una estructura uniforme."
+        },
+        {
+          "t": "Validar",
+          "d": "Aplique verificaciones deterministas y según el pagador."
+        },
+        {
+          "t": "Revisar",
+          "d": "Dirija las excepciones con un motivo y la siguiente acción."
+        },
+        {
+          "t": "Liberar",
+          "d": "Envíe solo cuando se cumplan las verificaciones requeridas."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Haga de la calidad de las reclamaciones un proceso, no una esperanza.",
+      "text": "Vea cómo los flujos de reclamaciones inteligentes pueden integrarse en su ciclo de ingresos actual."
+    }
+  },
+  "autoPage": {
+    "eyebrow": "Automatización de RCM",
+    "h1a": "Automatice el trabajo.",
+    "h1b": "Conserve el control.",
+    "lead": "MEDVOXA automatiza los flujos repetitivos del ciclo de ingresos y mantiene visibles las excepciones, la gobernanza y el criterio experimentado para quienes responden por los resultados.",
+    "layer": {
+      "eyebrow": "Capa de automatización",
+      "title": "Tecnología donde hay repetición. Criterio donde importa.",
+      "items": [
+        {
+          "t": "Apoyo inteligente en codificación",
+          "d": "Asista los flujos de codificación y cargos con contexto clínico y de pagadores estructurado."
+        },
+        {
+          "t": "Preparación automatizada de reclamaciones",
+          "d": "Reduzca el armado manual con datos normalizados, validación y liberación controlada."
+        },
+        {
+          "t": "Orquestación del flujo de trabajo",
+          "d": "Dirija reclamaciones, denegaciones y excepciones de pago a la cola operativa correcta."
+        }
+      ]
+    },
+    "human": {
+      "eyebrow": "Con intervención humana",
+      "title": "La automatización debe facilitar la responsabilidad.",
+      "text": "El trabajo repetitivo puede avanzar de forma automática. Las excepciones deben volverse más claras, no desaparecer.",
+      "automated": {
+        "t": "Automatizado",
+        "d": "Normalización, validación, enrutamiento y tareas repetitivas de seguimiento de estado."
+      },
+      "reviewed": {
+        "t": "Revisado",
+        "d": "Excepciones clínicas, de documentación y de pagadores poco habituales."
+      }
+    },
+    "cta": {
+      "title": "Explore un flujo de RCM basado en la automatización.",
+      "text": "Comience por las partes de su ciclo de ingresos que consumen más tiempo operativo repetitivo."
+    }
+  }
+}

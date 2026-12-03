@@ -1,0 +1,162 @@
+{
+  "eyebrow": "Carreras",
+  "h1a": "Construya la infraestructura de un",
+  "h1b": "mejor ciclo de ingresos.",
+  "lead": "MEDVOXA es un equipo enfocado que trabaja en la intersección entre las operaciones de salud, el software y la automatización inteligente.",
+  "team": {
+    "tag": "MODELO DE EQUIPO",
+    "title": "Equipo pequeño. Gran responsabilidad.",
+    "text": "Valoramos el pensamiento claro, la disciplina operativa y la capacidad de convertir problemas ambiguos de la salud en sistemas confiables."
+  },
+  "roles": {
+    "eyebrow": "Dónde necesitamos experiencia",
+    "title": "Funciones en todo el sistema.",
+    "items": [
+      {
+        "t": "Ciclo de ingresos y facturación",
+        "d": "Aporte experiencia práctica en reclamaciones, denegaciones, cuentas por cobrar, aplicación de pagos y operaciones de salud."
+      },
+      {
+        "t": "Codificación y operaciones clínicas",
+        "d": "Ayude a traducir la complejidad de las especialidades y de la documentación en flujos de trabajo gobernados."
+      },
+      {
+        "t": "Producto e ingeniería",
+        "d": "Construya sistemas confiables para datos, flujos de trabajo, integraciones e inteligencia operativa."
+      },
+      {
+        "t": "Operaciones y liderazgo",
+        "d": "Dé forma a los procesos, las alianzas y el modelo operativo que sustentan la plataforma."
+      }
+    ]
+  },
+  "flex": {
+    "tag": "APOYO A LA COMUNIDAD",
+    "h1": "Trabajo flexible.",
+    "h2": "Oportunidad adicional.",
+    "text": "MEDVOXA apoya a profesionales calificados que buscan formas responsables de aumentar sus ingresos mediante oportunidades flexibles con nosotros. Estas oportunidades están pensadas para complementar las carreras existentes, siempre que lo permitan los contratos laborales, los requisitos de confidencialidad, las normas sobre conflictos de intereses y otras obligaciones profesionales.",
+    "cta": "Explorar trabajo flexible →"
+  },
+  "stage": {
+    "eyebrow": "Etapa actual",
+    "title": "Estamos construyendo, probando y aprendiendo con necesidades operativas reales.",
+    "text": "Nuestro equipo es deliberadamente reducido mientras la plataforma avanza en su desarrollo activo y en la incorporación de consultorios.",
+    "cta": "Preséntese →"
+  },
+  "cta": {
+    "title": "¿Le interesa MEDVOXA?",
+    "text": "Si su experiencia se ajusta al problema que estamos resolviendo, inicie una conversación con el equipo.",
+    "label": "Contactar a MEDVOXA"
+  },
+  "flexPage": {
+    "eyebrow": "Apoyo a la comunidad",
+    "h1a": "Construya su carrera. Amplíe sus",
+    "h1b": "ingresos.",
+    "lead": "Muchos profesionales en activo buscan formas responsables de aumentar sus ingresos sin abandonar las carreras que ya han construido. MEDVOXA apoya a profesionales calificados que desean oportunidades flexibles para trabajar con nosotros, siempre que sus obligaciones actuales lo permitan.",
+    "explore": "Explorar oportunidades →",
+    "view": "Ver carreras",
+    "aside": {
+      "tag": "NUESTRO ENFOQUE",
+      "title": "Más oportunidades, sin barreras innecesarias.",
+      "text": "Creemos que los profesionales capacitados deben tener acceso a oportunidades de trabajo flexible y responsable cuando estas pueden convivir con sus carreras y obligaciones actuales."
+    },
+    "trust": [
+      "Trabajo profesional flexible",
+      "Oportunidad de ingresos adicionales",
+      "La confidencialidad es lo primero",
+      "Respeto por las obligaciones existentes"
+    ],
+    "why": {
+      "eyebrow": "Por qué lo apoyamos",
+      "title": "Un segundo ingreso no debería exigir empezar de cero.",
+      "text": "MEDVOXA quiere crear oportunidades prácticas para profesionales calificados que tienen habilidades valiosas, poca disponibilidad adicional y necesidad de mayor flexibilidad financiera.",
+      "items": [
+        {
+          "t": "Flexible por diseño",
+          "d": "Cuando el puesto lo permite, el trabajo puede organizarse en torno a sus compromisos profesionales y su disponibilidad."
+        },
+        {
+          "t": "Ingresos adicionales",
+          "d": "Asuma trabajo adecuado de MEDVOXA como otra fuente de ingresos profesionales, sin necesidad de dejar su carrera actual."
+        },
+        {
+          "t": "Responsabilidad profesional",
+          "d": "Cada participante sigue siendo responsable de cumplir las leyes aplicables, los contratos laborales, los requisitos de confidencialidad y las normas profesionales."
+        }
+      ]
+    },
+    "who": {
+      "eyebrow": "Quién puede participar",
+      "title": "Aporte la experiencia que ya tiene.",
+      "text": "Las oportunidades dependerán de las necesidades actuales de MEDVOXA, de las calificaciones, de la disponibilidad y de los requisitos del puesto.",
+      "items": [
+        {
+          "t": "Ciclo de ingresos y facturación",
+          "d": "Oportunidades flexibles para profesionales con experiencia en facturación médica, reclamaciones, denegaciones, aplicación de pagos, cuentas por cobrar y operaciones del ciclo de ingresos."
+        },
+        {
+          "t": "Codificación médica",
+          "d": "Aplique su experiencia en codificación a trabajo calificado que se ajuste a su disponibilidad y a su ámbito profesional."
+        },
+        {
+          "t": "Operaciones de salud",
+          "d": "Apoye flujos operativos, revisión de calidad, procesos de documentación y otras actividades del ciclo de ingresos de la salud."
+        },
+        {
+          "t": "Tecnología y operaciones",
+          "d": "Aporte su experiencia en software, datos, automatización, administración y apoyo operativo cuando haya oportunidades disponibles."
+        }
+      ]
+    },
+    "how": {
+      "eyebrow": "Cómo funciona",
+      "title": "Trabajo flexible, con expectativas claras.",
+      "steps": [
+        {
+          "t": "Cuéntenos sobre usted",
+          "d": "Comparta su trayectoria profesional, sus habilidades y el tipo de trabajo que busca."
+        },
+        {
+          "t": "Encuentre una oportunidad adecuada",
+          "d": "Relacionamos su experiencia y su disponibilidad con el trabajo que MEDVOXA realmente necesita."
+        },
+        {
+          "t": "Acuerde la colaboración",
+          "d": "El alcance, las expectativas, el horario y la compensación se establecen antes de comenzar el trabajo."
+        },
+        {
+          "t": "Entregue con profesionalismo",
+          "d": "Complete el trabajo asignado conforme a los estándares de calidad, seguridad y operación de MEDVOXA."
+        }
+      ]
+    },
+    "std": {
+      "eyebrow": "Nuestros estándares",
+      "title": "Flexibilidad no significa menos responsabilidades.",
+      "text": "MEDVOXA espera que toda colaboración profesional proteja a los pacientes, a los clientes, a los empleadores y al profesional que trabaja con nosotros.",
+      "items": [
+        {
+          "t": "Contratos laborales",
+          "d": "Usted es responsable de confirmar que el trabajo adicional está permitido por su contrato laboral actual y por las políticas de su lugar de trabajo."
+        },
+        {
+          "t": "Confidencialidad y conflictos",
+          "d": "No incorpore al trabajo con MEDVOXA información confidencial, material de propiedad exclusiva ni datos protegidos de otro empleador, y declare los posibles conflictos."
+        },
+        {
+          "t": "Privacidad en salud",
+          "d": "Todo trabajo que involucre información de salud debe cumplir los requisitos aplicables de privacidad, seguridad y manejo de datos."
+        },
+        {
+          "t": "Calidad profesional",
+          "d": "El trabajo flexible mantiene la misma exigencia de precisión, confiabilidad, responsabilidad y conducta profesional."
+        }
+      ]
+    },
+    "cta": {
+      "title": "¿Le interesa el trabajo flexible con MEDVOXA?",
+      "text": "Cuéntenos sobre su experiencia, su disponibilidad y el tipo de trabajo que puede aportar. Revisaremos su trayectoria frente a las oportunidades actuales.",
+      "label": "Iniciar una conversación"
+    }
+  }
+}

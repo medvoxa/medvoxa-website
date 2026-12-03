@@ -1,0 +1,501 @@
+{
+  "medical-billing-services": {
+    "eyebrow": "Medical billing services",
+    "title": "Medical billing services built for",
+    "accent": "independent practices",
+    "description": "MEDVOXA handles the billing work between the patient visit and the collected payment, so your team can focus on patients.",
+    "sections": [
+      {
+        "h": "What medical billing services include",
+        "p": [
+          "Medical billing is more than sending claims. A complete service covers the whole path from the encounter to the final payment, including the follow-up that most often gets dropped when a practice is busy."
+        ],
+        "ul": [
+          "Charge capture and coding review: CPT, ICD-10, modifiers, place of service and documentation checks.",
+          "Claim scrubbing and electronic submission with payer-specific edits.",
+          "Denial management and appeals, with root causes fed back to the front end.",
+          "Payment posting from ERA and EOB data, with contractual and underpayment checks.",
+          "Patient billing and A/R follow-up on self-pay and aged balances.",
+          "Reporting on claims, denials, payments and aging."
+        ],
+        "links": [
+          [
+            "Full service details",
+            "/services"
+          ],
+          [
+            "Denial management",
+            "/denial-management"
+          ],
+          [
+            "Claim scrubbing",
+            "/claim-scrubbing"
+          ]
+        ]
+      },
+      {
+        "h": "Why practices outsource medical billing",
+        "p": [
+          "Billing rules differ by payer and change often, and specialty services carry their own coding and documentation requirements. Many independent practices find it hard to keep that expertise in-house, especially for follow-up work on denied and unpaid claims.",
+          "A billing partner gives the practice a dedicated team and a defined workflow, so claims are prepared consistently, exceptions have an owner, and the practice can see where revenue stands."
+        ]
+      },
+      {
+        "h": "What to look for in a medical billing company",
+        "ul": [
+          "Specialty experience that matches the services your providers bill.",
+          "A signed Business Associate Agreement and clear data safeguards before any PHI is shared.",
+          "Named ownership of denials, appeals and aged A/R, not just claim submission.",
+          "Regular reporting you can read without a billing background.",
+          "A clear explanation of how pricing is set and what it includes.",
+          "A defined onboarding process with agreed responsibilities on both sides."
+        ]
+      },
+      {
+        "h": "How MEDVOXA works with practices",
+        "p": [
+          "MEDVOXA combines experienced revenue-cycle operations with structured claim governance, so each claim passes defined checks and every exception is routed to an accountable worklist. We serve independent physician practices and specialty groups in the United States.",
+          "Our onboarding path, from discovery and agreements through go-live and reporting, is described on our homepage."
+        ],
+        "links": [
+          [
+            "See how onboarding works",
+            "/#onboarding"
+          ],
+          [
+            "Pricing approach",
+            "/pricing"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "What do medical billing services cost?",
+        "Pricing depends on practice size, specialty, payer mix, claim volume and the services you need. Our pricing page explains the engagement options, and we scope a proposal after a conversation about your practice."
+      ],
+      [
+        "Which practices does MEDVOXA serve?",
+        "Independent physician practices, specialty groups and multi-provider organizations in the United States."
+      ],
+      [
+        "Do you handle denied claims?",
+        "Yes. Denial management and appeals are part of the service, including categorizing denials, working them by deadline and tracing repeat causes."
+      ],
+      [
+        "Is protected health information safe to send through your website?",
+        "No. Do not send PHI through the website or by ordinary email. Customers exchange data through the secure channels set up during onboarding."
+      ]
+    ],
+    "related": [
+      [
+        "Denial management",
+        "Categorize, appeal and prevent repeat denials.",
+        "/denial-management"
+      ],
+      [
+        "Claim scrubbing",
+        "Catch errors before claims reach the payer.",
+        "/claim-scrubbing"
+      ],
+      [
+        "RCM for independent practices",
+        "A revenue cycle partner for smaller practices.",
+        "/rcm-for-independent-practices"
+      ]
+    ]
+  },
+  "denial-management": {
+    "eyebrow": "Denial management",
+    "title": "Medical claim denial management that finds the",
+    "accent": "root cause",
+    "description": "A denied claim is unpaid revenue with a deadline. A structured process works each denial and stops the same ones from coming back.",
+    "sections": [
+      {
+        "h": "What denial management is",
+        "p": [
+          "Denial management is the work of identifying denied claims, understanding why the payer denied them, correcting or appealing them in time, and using what you learn to prevent repeat denials.",
+          "A denial is different from a rejection. A rejected claim fails front-end edits and is never processed by the payer, while a denied claim was processed and the payer declined to pay all or part of it."
+        ]
+      },
+      {
+        "h": "Common reasons claims are denied",
+        "ul": [
+          "Eligibility or coverage problems, including inactive coverage or the wrong payer on file.",
+          "Missing or incorrect patient, provider or claim information.",
+          "Coding and modifier errors, or diagnosis and procedure mismatches.",
+          "Medical necessity questions and missing documentation.",
+          "Missing or invalid prior authorization or referral.",
+          "Timely filing limits missed.",
+          "Duplicate claims and bundling edits."
+        ],
+        "links": [
+          [
+            "Prevent errors before submission",
+            "/claim-scrubbing"
+          ]
+        ]
+      },
+      {
+        "h": "How a structured denial process works",
+        "p": [
+          "Remittance advice reports the reason for each adjustment using claim adjustment reason codes (CARC) and remittance advice remark codes (RARC). A structured process turns that information into work:"
+        ],
+        "ul": [
+          "Categorize every denial by cause so patterns are visible.",
+          "Prioritize by deadline and dollar value, because appeal windows and timely filing limits vary by payer.",
+          "Correct and resubmit when the error is ours or the practice's, and appeal with supporting documentation when the denial is wrong.",
+          "Track each denial to a final outcome with a clear owner.",
+          "Feed root causes back to registration, coding and charge capture so they stop recurring."
+        ]
+      },
+      {
+        "h": "Prevention comes first",
+        "p": [
+          "The cheapest denial is the one that never happens. Checking claims against coding, coverage and payer rules before submission reduces rework later, and the denial data you collect shows which checks to add next."
+        ]
+      },
+      {
+        "h": "How MEDVOXA handles denials",
+        "p": [
+          "MEDVOXA routes denials and exceptions into accountable worklists, tracks deadlines, prepares appeals with supporting documentation and reports on denial patterns by payer and cause. Experienced billers make the calls that need payer and documentation judgment."
+        ],
+        "links": [
+          [
+            "All services",
+            "/services"
+          ],
+          [
+            "Payment reconciliation and A/R",
+            "/services"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "What is the difference between a rejection and a denial?",
+        "A rejection means the claim failed front-end edits and was not processed, so it can usually be corrected and resubmitted. A denial means the payer processed the claim and declined payment, so it may need correction, resubmission or an appeal."
+      ],
+      [
+        "How long do I have to appeal a denial?",
+        "It depends on the payer and the plan. Appeal and timely filing deadlines are set by each payer, which is why denials need to be worked by deadline."
+      ],
+      [
+        "Can denials be prevented?",
+        "Many can. Front-end checks on eligibility, coding and payer requirements remove a large share of avoidable errors, and root-cause review addresses the rest."
+      ]
+    ],
+    "related": [
+      [
+        "Claim scrubbing",
+        "Validate claims before they leave the practice.",
+        "/claim-scrubbing"
+      ],
+      [
+        "Medical billing services",
+        "End-to-end billing for physician practices.",
+        "/medical-billing-services"
+      ],
+      [
+        "Services",
+        "See every stage of the revenue cycle we handle.",
+        "/services"
+      ]
+    ]
+  },
+  "claim-scrubbing": {
+    "eyebrow": "Claim scrubbing",
+    "title": "Claim scrubbing and validation before the claim is",
+    "accent": "sent",
+    "description": "Errors found before submission cost minutes. The same errors found after a rejection or denial cost weeks.",
+    "sections": [
+      {
+        "h": "What claim scrubbing is",
+        "p": [
+          "Claim scrubbing is a set of rule-based checks applied to a claim before it goes to the payer. The goal is to catch errors and missing information early, while they are quick and cheap to fix."
+        ]
+      },
+      {
+        "h": "What gets checked",
+        "ul": [
+          "Patient, subscriber and coverage information.",
+          "Provider and billing identifiers such as NPI and taxonomy.",
+          "CPT and ICD-10 code validity, and whether diagnoses support the procedures billed.",
+          "Modifiers and place of service.",
+          "National Correct Coding Initiative (NCCI) edits and medically unlikely edit (MUE) limits where they apply.",
+          "Payer-specific requirements and filing rules.",
+          "Claim format and required fields for the electronic professional claim (837P)."
+        ]
+      },
+      {
+        "h": "Rejections versus denials",
+        "p": [
+          "Clean claims that pass front-end edits move on to payer adjudication. Claims with format or data errors are rejected before processing, while claims that fail payer rules after processing are denied. Scrubbing aims to reduce both by fixing problems before the claim leaves the practice."
+        ],
+        "links": [
+          [
+            "How denials are managed",
+            "/denial-management"
+          ]
+        ]
+      },
+      {
+        "h": "Rules plus human review",
+        "p": [
+          "Rules are good at consistent, repeatable checks. Some issues need judgment, such as documentation questions, unusual payer policies or complex specialty services. MEDVOXA routes those exceptions to experienced billers instead of sending them blindly."
+        ]
+      },
+      {
+        "h": "How MEDVOXA validates claims",
+        "p": [
+          "MEDVOXA applies structured, payer-aware validation across coding, coverage, structure and modifiers, releases clean claims through controlled electronic submission, and sends exceptions into visible review queues with a clear owner."
+        ],
+        "links": [
+          [
+            "Intelligent claims",
+            "/solutions/intelligent-claims"
+          ],
+          [
+            "All services",
+            "/services"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "Does claim scrubbing guarantee payment?",
+        "No. It reduces avoidable errors, but payers still decide coverage and payment under their own policies."
+      ],
+      [
+        "Is claim scrubbing the same as medical coding?",
+        "No. Coding assigns the codes that describe the service. Scrubbing checks the finished claim against coding rules, coverage and payer requirements."
+      ],
+      [
+        "Who reviews claims that fail the checks?",
+        "Exceptions go to experienced billers who correct the claim or contact the practice when information is missing."
+      ]
+    ],
+    "related": [
+      [
+        "Denial management",
+        "Work and prevent denied claims.",
+        "/denial-management"
+      ],
+      [
+        "Intelligent claims",
+        "Structured claim preparation and validation.",
+        "/solutions/intelligent-claims"
+      ],
+      [
+        "Medical billing services",
+        "The full billing workflow.",
+        "/medical-billing-services"
+      ]
+    ]
+  },
+  "rcm-for-independent-practices": {
+    "eyebrow": "For independent practices",
+    "title": "Revenue cycle management for",
+    "accent": "independent practices",
+    "description": "Your practice should run medicine. MEDVOXA runs the revenue cycle behind it with clear ownership and visible results.",
+    "sections": [
+      {
+        "h": "The revenue cycle challenges independent practices face",
+        "ul": [
+          "Small administrative teams stretched across front desk, billing and patient calls.",
+          "Payer rules that differ by plan and change over time.",
+          "Follow-up on denied and unpaid claims that slips when the schedule is full.",
+          "Little visibility into what has been billed, paid, denied and still open."
+        ]
+      },
+      {
+        "h": "What a revenue cycle partner provides",
+        "p": [
+          "A revenue cycle partner takes responsibility for the work between the visit and the payment, with a defined process instead of ad hoc fixes. For an independent practice, that means a dedicated billing function without the overhead of building every part of it in-house."
+        ]
+      },
+      {
+        "h": "The stages MEDVOXA covers",
+        "ul": [
+          "Charge capture and coding review.",
+          "Claim scrubbing and electronic submission.",
+          "Denial management and appeals.",
+          "Payment posting and reconciliation.",
+          "Patient billing and A/R follow-up.",
+          "Analytics and reporting."
+        ],
+        "links": [
+          [
+            "Service details",
+            "/services"
+          ],
+          [
+            "Medical billing services",
+            "/medical-billing-services"
+          ]
+        ]
+      },
+      {
+        "h": "Specialty-aware billing",
+        "p": [
+          "Cardiology, orthopedics, gastroenterology, behavioral health and other specialties each bill different services under different rules. We organize the workflow around the services your providers actually bill."
+        ],
+        "links": [
+          [
+            "Specialties we support",
+            "/specialties"
+          ]
+        ]
+      },
+      {
+        "h": "Getting started",
+        "p": [
+          "We begin with a conversation about your specialties, systems and goals, put the agreements in place, and then configure and go live in a controlled way. The steps are laid out on our homepage."
+        ],
+        "links": [
+          [
+            "How onboarding works",
+            "/#onboarding"
+          ],
+          [
+            "Founding practice program",
+            "/founding"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "Is MEDVOXA only for large groups?",
+        "No. We are built for independent practices and specialty groups, including smaller organizations."
+      ],
+      [
+        "Will we keep visibility into our revenue?",
+        "Yes. Reporting on claims, denials, payments and A/R is part of the service."
+      ],
+      [
+        "How do we get started?",
+        "Request a demo or contact us. We will discuss your practice and explain the next steps."
+      ]
+    ],
+    "related": [
+      [
+        "Medical billing services",
+        "What end-to-end billing includes.",
+        "/medical-billing-services"
+      ],
+      [
+        "Pricing",
+        "How engagements are scoped.",
+        "/pricing"
+      ],
+      [
+        "Security",
+        "How we approach healthcare data.",
+        "/security"
+      ]
+    ]
+  },
+  "hipaa-and-medical-billing": {
+    "eyebrow": "Guide",
+    "title": "HIPAA and medical billing:",
+    "accent": "what practices should expect",
+    "description": "A plain-language overview of how HIPAA applies when a practice works with an outside billing partner.",
+    "sections": [
+      {
+        "h": "Why HIPAA applies to billing",
+        "p": [
+          "Billing uses protected health information (PHI), including patient identifiers, diagnoses and services. A billing company that creates, receives, maintains or transmits PHI on behalf of a covered entity, such as a physician practice, is a business associate under HIPAA and has its own obligations."
+        ]
+      },
+      {
+        "h": "The business associate agreement",
+        "p": [
+          "HIPAA requires a written Business Associate Agreement (BAA) between the practice and the billing partner before PHI is shared. A BAA sets out how PHI may be used and disclosed, the safeguards the partner must maintain, how breaches are reported, and what happens to subcontractors and to PHI when the relationship ends."
+        ]
+      },
+      {
+        "h": "Security Rule safeguards",
+        "p": [
+          "The HIPAA Security Rule expects administrative, physical and technical safeguards for electronic PHI. In practice, practices should ask about:"
+        ],
+        "ul": [
+          "Access controls and unique user accounts, with access limited by role.",
+          "Audit logs showing who accessed or changed what.",
+          "Encryption and protections for data in transit and at rest.",
+          "Workforce training and a documented security risk analysis.",
+          "Incident response and breach reporting procedures."
+        ]
+      },
+      {
+        "h": "Minimum necessary",
+        "p": [
+          "HIPAA generally expects uses and disclosures of PHI to be limited to the minimum necessary for the purpose. A billing partner should request and keep only the information it needs to do the work."
+        ]
+      },
+      {
+        "h": "Breach notification",
+        "p": [
+          "If unsecured PHI is breached, a business associate must notify the covered entity, and the covered entity must notify affected individuals without unreasonable delay and no later than 60 days after discovery, with additional notices in some cases. Your BAA should state how quickly your partner will tell you."
+        ]
+      },
+      {
+        "h": "Questions to ask a billing partner",
+        "ul": [
+          "Will you sign a BAA before we share any PHI?",
+          "Who can access our data, and how is access logged?",
+          "Where is data stored and how is it protected?",
+          "Which subcontractors touch PHI, and are they bound by BAAs?",
+          "How do you handle an incident, and how soon will we hear about it?",
+          "What happens to our data if we end the relationship?"
+        ]
+      },
+      {
+        "h": "A note on \"HIPAA certified\"",
+        "p": [
+          "There is no official government HIPAA certification for billing companies, so be cautious of any vendor that claims one. Look for concrete evidence of safeguards, policies and agreements instead.",
+          "This page is general information, not legal advice. HIPAA obligations depend on each organization and its circumstances. Do not send PHI through this website. Learn more about our approach on the Security page."
+        ],
+        "links": [
+          [
+            "MEDVOXA security approach",
+            "/security"
+          ],
+          [
+            "Privacy Policy",
+            "/privacy"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "Does a billing company need to sign a BAA?",
+        "Yes. A billing company that handles PHI for a covered entity is a business associate, and HIPAA requires a written agreement before PHI is shared."
+      ],
+      [
+        "Is there a HIPAA certification for billing software or companies?",
+        "No official HIPAA certification exists. Evaluate a vendor by its safeguards, policies and willingness to sign a BAA."
+      ]
+    ],
+    "related": [
+      [
+        "Security",
+        "How MEDVOXA approaches healthcare data.",
+        "/security"
+      ],
+      [
+        "Medical billing services",
+        "What end-to-end billing includes.",
+        "/medical-billing-services"
+      ],
+      [
+        "Privacy Policy",
+        "How this website handles information.",
+        "/privacy"
+      ]
+    ]
+  }
+}

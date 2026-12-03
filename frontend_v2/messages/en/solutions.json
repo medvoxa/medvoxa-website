@@ -1,0 +1,172 @@
+{
+  "eyebrow": "Platform solutions",
+  "h1a": "Structured revenue cycle architecture",
+  "h1b": "for modern practices.",
+  "lead": "MEDVOXA separates the revenue cycle into governed operational layers with clear responsibilities, traceable decisions and measurable outcomes.",
+  "layersEyebrow": "Six governed layers",
+  "layersTitle": "One continuous claim lifecycle.",
+  "layer": "Layer",
+  "layers": [
+    {
+      "t": "Intake & Charge Normalization",
+      "d": "Bring clinical and charge data into a consistent structure before downstream decisions."
+    },
+    {
+      "t": "Payer-Aware Claim Governance",
+      "d": "Apply validation for coding, coverage, structure, modifiers and payer requirements."
+    },
+    {
+      "t": "Controlled Electronic Submission",
+      "d": "Release clean claims while routing exceptions into visible review queues."
+    },
+    {
+      "t": "Denial Interception & Appeals",
+      "d": "Categorize denials, manage deadlines and return root causes to upstream controls."
+    },
+    {
+      "t": "Payment & Reconciliation",
+      "d": "Connect remittance, contractual adjustments, patient responsibility and exceptions."
+    },
+    {
+      "t": "Revenue Intelligence",
+      "d": "Expose operational patterns across claims, payers, denials, payments and A/R."
+    }
+  ],
+  "trail": {
+    "eyebrow": "Built for accountable operations",
+    "title": "Every decision should leave a trail.",
+    "text": "Structured workflows make it easier to understand what happened, why it happened and what should happen next.",
+    "items": [
+      [
+        "Claim state",
+        "Clear lifecycle status"
+      ],
+      [
+        "Rule result",
+        "Validation visibility"
+      ],
+      [
+        "Work owner",
+        "Action accountability"
+      ],
+      [
+        "Outcome",
+        "Payment or resolution"
+      ]
+    ]
+  },
+  "card": {
+    "tag": "CLAIM GOVERNANCE",
+    "title": "Ready for submission",
+    "passed": "Checks passed",
+    "errors": "Blocking errors",
+    "result": "Governance result · STRUCTURALLY VALID"
+  },
+  "explore": {
+    "eyebrow": "Explore the platform",
+    "title": "Go deeper where the workflow needs it.",
+    "claims": {
+      "t": "Intelligent Claims",
+      "d": "Structured claim preparation and validation designed to reduce preventable downstream friction."
+    },
+    "auto": {
+      "t": "RCM Automation",
+      "d": "Automate repeatable revenue-cycle work while keeping exceptions and judgment visible."
+    }
+  },
+  "cta": {
+    "title": "Let's map the platform to your workflow.",
+    "text": "Start with your current billing process, payer mix and operational priorities."
+  },
+  "claimsPage": {
+    "eyebrow": "Intelligent claims",
+    "h1a": "Better claims begin",
+    "h1b": "before submission.",
+    "lead": "MEDVOXA brings coding, claim structure, payer-aware validation and workflow controls together so preventable issues are surfaced before they become downstream problems.",
+    "core": {
+      "eyebrow": "Core capabilities",
+      "title": "Intelligence with an operational purpose.",
+      "items": [
+        {
+          "t": "Coding support",
+          "d": "Support CPT, ICD-10, modifier and place-of-service decisions with structured inputs."
+        },
+        {
+          "t": "Claim validation",
+          "d": "Check completeness, consistency and payer-specific requirements before release."
+        },
+        {
+          "t": "Exception routing",
+          "d": "Hold questionable claims in visible queues rather than allowing silent failures."
+        }
+      ]
+    },
+    "ready": {
+      "eyebrow": "Claim readiness",
+      "title": "A clear answer before the claim leaves.",
+      "steps": [
+        {
+          "t": "Normalize",
+          "d": "Bring charges and diagnoses into a consistent structure."
+        },
+        {
+          "t": "Validate",
+          "d": "Apply deterministic and payer-aware checks."
+        },
+        {
+          "t": "Review",
+          "d": "Route exceptions with a reason and next action."
+        },
+        {
+          "t": "Release",
+          "d": "Submit only when required checks are satisfied."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Make claim quality a process, not a hope.",
+      "text": "See how intelligent claim workflows can fit into your existing revenue cycle."
+    }
+  },
+  "autoPage": {
+    "eyebrow": "RCM automation",
+    "h1a": "Automate the work.",
+    "h1b": "Keep control.",
+    "lead": "MEDVOXA automates repeatable revenue-cycle workflows while keeping exceptions, governance and experienced judgment visible to the people responsible for outcomes.",
+    "layer": {
+      "eyebrow": "Automation layer",
+      "title": "Technology where repetition exists. Judgment where it matters.",
+      "items": [
+        {
+          "t": "Intelligent coding support",
+          "d": "Assist coding and charge workflows with structured clinical and payer context."
+        },
+        {
+          "t": "Automated claim preparation",
+          "d": "Reduce manual assembly through normalized data, validation and controlled release."
+        },
+        {
+          "t": "Workflow orchestration",
+          "d": "Move claims, denials and payment exceptions to the right operational queue."
+        }
+      ]
+    },
+    "human": {
+      "eyebrow": "Human-in-the-loop",
+      "title": "Automation should make accountability easier.",
+      "text": "Repeatable work can move automatically. Exceptions should become clearer, not disappear.",
+      "automated": {
+        "t": "Automated",
+        "d": "Normalization, validation, routing and repetitive status work."
+      },
+      "reviewed": {
+        "t": "Reviewed",
+        "d": "Clinical, documentation and unusual payer exceptions."
+      }
+    },
+    "cta": {
+      "title": "Explore an automation-first RCM workflow.",
+      "text": "Start with the parts of your revenue cycle that consume the most repetitive operational time."
+    }
+  }
+}

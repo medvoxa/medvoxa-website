@@ -1,0 +1,63 @@
+{
+  "eyebrow": "About MEDVOXA",
+  "h1a": "Revenue cycle management should be a",
+  "h1b": "system, not a scramble.",
+  "lead": "MEDVOXA is building a more accountable way to operate healthcare billing — combining revenue-cycle expertise, structured claim governance and intelligent automation.",
+  "phil": {
+    "eyebrow": "Our philosophy",
+    "title": "Fix the system, not just the symptom.",
+    "text": "Billing problems rarely start at the denial. They often begin with inconsistent intake, incomplete documentation, coding variation, weak claim controls or disconnected follow-up. MEDVOXA is designed around the complete lifecycle.",
+    "items": [
+      {
+        "t": "Governance first",
+        "d": "Create clear controls before a claim becomes a downstream problem."
+      },
+      {
+        "t": "Accountable work",
+        "d": "Make every exception visible, owned and tied to a next action."
+      }
+    ]
+  },
+  "build": {
+    "eyebrow": "What we are building",
+    "title": "A modern operating layer for healthcare revenue.",
+    "items": [
+      {
+        "t": "Structured workflows",
+        "d": "Consistent claim states and operational hand-offs."
+      },
+      {
+        "t": "Intelligent automation",
+        "d": "Automate repeatable work while keeping exceptions visible."
+      },
+      {
+        "t": "Revenue visibility",
+        "d": "Connect claims, denials, payments and A/R into one view."
+      }
+    ]
+  },
+  "model": {
+    "eyebrow": "The MEDVOXA model",
+    "title": "Technology where repetition exists. Expertise where judgment matters.",
+    "text": "Our SaaS+ approach is intended to combine structured automation with experienced revenue-cycle operations rather than forcing every decision into a black box.",
+    "tag": "OPERATING PRINCIPLES",
+    "items": [
+      [
+        "Govern before submission",
+        "Validate structure and payer requirements upstream."
+      ],
+      [
+        "Resolve by root cause",
+        "Use denial outcomes to improve the process."
+      ],
+      [
+        "Report what matters",
+        "Keep operational and financial visibility connected."
+      ]
+    ]
+  },
+  "cta": {
+    "title": "Build a better revenue operation with us.",
+    "text": "Talk with the MEDVOXA team about your practice, your workflow and where you want to improve."
+  }
+}

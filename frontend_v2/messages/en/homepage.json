@@ -1,0 +1,167 @@
+{
+  "badge": "Now Onboarding Practices",
+  "h1a": "Healthcare billing that works",
+  "h1b": "for you.",
+  "lead": "MEDVOXA combines experienced revenue-cycle operations with structured claim governance and intelligent automation — helping practices reduce billing friction, improve claim quality, and gain visibility into revenue.",
+  "requestDemo": "Request a Demo →",
+  "explore": "Explore Services",
+  "tag1": "Built for independent practices",
+  "tag2": "Specialty groups",
+  "trust": [
+    "Built for regulated healthcare environments",
+    "Structured claim governance",
+    "Now onboarding practices"
+  ],
+  "cycle": {
+    "eyebrow": "The revenue cycle",
+    "title": "From patient visit to collected payment.",
+    "text": "One governed workflow across charge capture, coding, submission, denials, payment and A/R.",
+    "steps": [
+      {
+        "t": "Capture",
+        "d": "Start with complete, normalized charge data."
+      },
+      {
+        "t": "Validate",
+        "d": "Apply coding and payer-aware checks before submission."
+      },
+      {
+        "t": "Resolve",
+        "d": "Route denials and exceptions into accountable worklists."
+      },
+      {
+        "t": "Reconcile",
+        "d": "Connect payments, adjustments and A/R back to the claim."
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Why MEDVOXA",
+    "title": "Billing shouldn't be reactive.",
+    "items": [
+      {
+        "t": "Prevent problems",
+        "d": "Govern claim structure, coding, modifiers and payer rules before submission."
+      },
+      {
+        "t": "Resolve systematically",
+        "d": "Turn denials into categorized, time-bound work with root-cause feedback."
+      },
+      {
+        "t": "See clearly",
+        "d": "Know what was billed, paid, denied, pending and requiring action."
+      }
+    ]
+  },
+  "serve": {
+    "eyebrow": "Who we serve",
+    "title": "Built for practices that want billing handled properly.",
+    "text": "MEDVOXA works with U.S. healthcare providers that need a dependable revenue cycle without building every billing function in-house.",
+    "items": [
+      {
+        "t": "Independent physician practices",
+        "d": "A dedicated revenue-cycle workflow without the overhead of building every billing function internally.",
+        "l": [
+          "Billing and A/R follow-up handled end to end",
+          "Clear view of what is billed, paid and pending",
+          "Less time on claim rework and payer calls"
+        ]
+      },
+      {
+        "t": "Specialty groups",
+        "d": "Billing that understands the services being coded, from cardiology and orthopedics to behavioral health and gastroenterology.",
+        "l": [
+          "Specialty-aware coding and modifier checks",
+          "Payer rules applied before submission",
+          "Denial patterns traced to their cause"
+        ]
+      },
+      {
+        "t": "Multi-provider and multi-location groups",
+        "d": "Consistent governance across providers and locations, with accountability for every claim.",
+        "l": [
+          "One governed workflow across sites",
+          "Work queues with clear owners",
+          "Audit trail for every change"
+        ]
+      }
+    ]
+  },
+  "what": {
+    "eyebrow": "What we do",
+    "title": "Every stage of the revenue cycle, and what it means for your practice.",
+    "h1": "Service",
+    "h2": "What we do",
+    "h3": "How it helps your practice",
+    "rows": [
+      {
+        "t": "Charge capture & coding",
+        "w": "Capture billable services and review CPT, ICD-10, modifiers, place of service and documentation before claims are built.",
+        "v": "Fewer preventable errors at the source, so less rework later."
+      },
+      {
+        "t": "Claim scrubbing & submission",
+        "w": "Validate claims against payer-specific edits and file them electronically under controlled review.",
+        "v": "Cleaner claims leave your practice, so fewer rejections and delays."
+      },
+      {
+        "t": "Denial management & appeals",
+        "w": "Categorize every denial, work it by deadline, prepare appeals and feed root causes back upstream.",
+        "v": "Denied revenue is pursued systematically, and repeat causes get fixed."
+      },
+      {
+        "t": "Payment posting & reconciliation",
+        "w": "Post ERA and EOB data, check contractual adjustments and compare expected with actual payment.",
+        "v": "Underpayments are noticed instead of silently written off."
+      },
+      {
+        "t": "Patient billing & A/R",
+        "w": "Run clear patient statements and disciplined follow-up on self-pay and aged balances.",
+        "v": "Patients understand what they owe, and open A/R stays visible."
+      },
+      {
+        "t": "Analytics & reporting",
+        "w": "Report on claim status, payer performance, denials, payments and aging.",
+        "v": "You see where revenue stands and what needs action."
+      }
+    ],
+    "all": "See all services →",
+    "demo": "Request a Demo →"
+  },
+  "community": {
+    "tag": "COMMUNITY SUPPORT",
+    "h1": "Your career.",
+    "h2": "Your opportunity.",
+    "text": "MEDVOXA supports qualified professionals looking for responsible ways to expand their income through flexible opportunities with us. Opportunities are designed to work alongside existing careers where permitted by employment agreements, confidentiality requirements, conflict-of-interest rules and other professional obligations.",
+    "cta": "Explore Flexible Work →"
+  },
+  "tech": {
+    "eyebrow": "Technology that supports the work",
+    "title": "Intelligent automation. Real-world expertise.",
+    "text": "Automate repeatable revenue-cycle work while keeping experienced billing judgment in the loop where payer, documentation and exceptions require human insight.",
+    "items": [
+      [
+        "Claim governance",
+        "Structured validation"
+      ],
+      [
+        "Payer intelligence",
+        "Rules and routing"
+      ],
+      [
+        "Work automation",
+        "Exception queues"
+      ],
+      [
+        "Audit traceability",
+        "Decision visibility"
+      ]
+    ]
+  },
+  "founding": {
+    "eyebrow": "Founding practice program",
+    "title": "Help shape the next generation of healthcare RCM.",
+    "text": "MEDVOXA is onboarding a limited group of independent practices and specialty organizations as design and founding partners.",
+    "cta": "Apply for Founding Access →"
+  }
+}

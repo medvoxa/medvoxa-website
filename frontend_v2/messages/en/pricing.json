@@ -1,0 +1,53 @@
+{
+  "eyebrow": "Pricing",
+  "h1a": "Pricing built around",
+  "h1b": "your revenue cycle.",
+  "lead": "Healthcare billing is not one-size-fits-all. MEDVOXA scopes pricing around practice size, specialty, payer mix, volume and the services you need.",
+  "opt": {
+    "eyebrow": "Engagement options",
+    "title": "Choose the operating model that fits.",
+    "plans": [
+      {
+        "tag": "FOUNDATION",
+        "t": "Core RCM",
+        "d": "For practices looking for dependable end-to-end billing operations.",
+        "f": "Charge capture · Claims · Denials · Payments · A/R"
+      },
+      {
+        "tag": "GROWTH",
+        "t": "RCM + Platform",
+        "d": "For practices ready to add structured governance and intelligent workflow automation.",
+        "f": "Core RCM · Governance · Reporting · Automation"
+      },
+      {
+        "tag": "TAILORED",
+        "t": "Custom",
+        "d": "For larger groups, specialty requirements or integration-heavy workflows.",
+        "f": "Scope · Volume · Payer mix · Integration needs"
+      }
+    ]
+  },
+  "det": {
+    "eyebrow": "What determines pricing",
+    "title": "We price the work, not a generic package.",
+    "items": [
+      {
+        "t": "Practice size",
+        "d": "Provider count, locations and monthly claim volume."
+      },
+      {
+        "t": "Specialty & complexity",
+        "d": "Coding complexity, procedures and documentation requirements."
+      },
+      {
+        "t": "Payer mix",
+        "d": "The operational variation created by your major payer relationships."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Get a practice-specific quote.",
+    "text": "Share your practice profile and billing needs. We'll build the conversation around your actual workflow.",
+    "label": "Request Pricing"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "eyebrow": "Para proveedores",
+  "h1a": "Su consultorio debe dedicarse a la medicina.",
+  "h1b": "Su ciclo de ingresos también debe funcionar solo.",
+  "lead": "MEDVOXA ofrece a los consultorios independientes una capa operativa estructurada para la facturación, las reclamaciones, las denegaciones, los pagos y las cuentas por cobrar, sin sumar otro proceso opaco.",
+  "real": {
+    "eyebrow": "Diseñado según la realidad de los consultorios",
+    "title": "Menos perseguir. Más visibilidad.",
+    "items": [
+      {
+        "t": "Un único ciclo de vida de la reclamación",
+        "d": "Siga una reclamación desde la captura del cargo hasta el pago, con estados y responsables uniformes."
+      },
+      {
+        "t": "Operaciones adaptadas a la especialidad",
+        "d": "Contemple la complejidad de la codificación, las diferencias entre pagadores y los requisitos de documentación."
+      },
+      {
+        "t": "Informes que permiten actuar",
+        "d": "Vea hacia dónde avanzan los ingresos, dónde se detienen y qué requiere atención."
+      }
+    ]
+  },
+  "grow": {
+    "eyebrow": "Para consultorios en crecimiento",
+    "title": "Una operación de ingresos que crece con usted.",
+    "items": [
+      {
+        "t": "Consultorios independientes",
+        "d": "Un flujo de trabajo dedicado al ciclo de ingresos, sin la carga de construir internamente cada función de facturación."
+      },
+      {
+        "t": "Grupos multiespecialidad",
+        "d": "Gobernanza uniforme entre proveedores, ubicaciones y requisitos de facturación propios de cada especialidad."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Vea cómo sería MEDVOXA en su consultorio.",
+    "text": "Traiga su flujo de trabajo actual y sus desafíos de facturación. Empezaremos por ahí."
+  }
+}

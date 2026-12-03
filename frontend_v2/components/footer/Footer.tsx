@@ -1,8 +1,41 @@
-import Link from "next/link";
+import NextLink from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+
 const GROUPS = {
-  Services:[["RCM Services","/services"],["Medical Billing","/medical-billing-services"],["Denial Management","/denial-management"],["Claim Scrubbing","/claim-scrubbing"]],
-  Solutions:[["For Practices","/rcm-for-independent-practices"],["For Specialty Groups","/solutions"],["RCM Automation","/solutions/rcm-automation"],["Intelligent Claims","/solutions/intelligent-claims"]],
-  Company:[["About MEDVOXA","/company"],["Providers","/providers"],["Pricing","/pricing"],["Careers","/careers"],["Contact","/contact"]],
-  Resources:[["Security","/security"],["Specialties","/specialties"],["HIPAA & Billing","/hipaa-and-medical-billing"],["Founding Program","/founding"],["Privacy","/privacy"],["Terms","/terms"]],
-};
-export default function Footer(){return <footer className="site-footer"><div className="m-container footer-main"><div className="footer-brand"><img src="/logo-dark.svg" alt="MEDVOXA"/><p>Structured revenue cycle management for independent practices and specialty groups.</p><div className="footer-status"><span/>Now onboarding practices</div><a href="mailto:hello@medvoxa.com">hello@medvoxa.com</a></div><div className="footer-groups">{Object.entries(GROUPS).map(([name,links])=><div key={name}><h4>{name}</h4>{links.map(([label,href])=><Link key={label} href={href}>{label}</Link>)}</div>)}</div></div><div className="m-container footer-bottom"><span>© {new Date().getFullYear()} MEDVOXA. All rights reserved.</span><span>CPT® is a registered trademark of the American Medical Association.</span></div></footer>}
+  services: [["rcmServices", "/services"], ["medicalBilling", "/medical-billing-services"], ["denialManagement", "/denial-management"], ["claimScrubbing", "/claim-scrubbing"]],
+  solutions: [["forPractices", "/rcm-for-independent-practices"], ["forSpecialty", "/solutions"], ["rcmAutomation", "/solutions/rcm-automation"], ["intelligentClaims", "/solutions/intelligent-claims"]],
+  company: [["about", "/company"], ["providers", "/providers"], ["pricing", "/pricing"], ["careers", "/careers"], ["contact", "/contact"]],
+  resources: [["security", "/security"], ["specialties", "/specialties"], ["hipaa", "/hipaa-and-medical-billing"], ["founding", "/founding"], ["privacy", "/privacy"], ["terms", "/terms"]],
+} as const;
+const ENGLISH_ONLY = ["/privacy", "/terms"];
+
+export default function Footer() {
+  const t = useTranslations("footer");
+  return (
+    <footer className="site-footer">
+      <div className="m-container footer-main">
+        <div className="footer-brand">
+          <img src="/logo-dark.svg" alt="MEDVOXA" />
+          <p>{t("blurb")}</p>
+          <div className="footer-status"><span />{t("status")}</div>
+          <a href="mailto:hello@medvoxa.com">hello@medvoxa.com</a>
+        </div>
+        <div className="footer-groups">
+          {Object.entries(GROUPS).map(([name, links]) => (
+            <div key={name}>
+              <h4>{t(`groups.${name}`)}</h4>
+              {links.map(([key, href]) => ENGLISH_ONLY.includes(href)
+                ? <NextLink key={key} href={href} hrefLang="en">{t(`links.${key}`)}</NextLink>
+                : <Link key={key} href={href}>{t(`links.${key}`)}</Link>)}
+            </div>
+          ))}
+        </div>
+      </div>
+      <div className="m-container footer-bottom">
+        <span>© {new Date().getFullYear()} MEDVOXA. {t("rights")}</span>
+        <span>{t("cpt")}</span>
+      </div>
+    </footer>
+  );
+}

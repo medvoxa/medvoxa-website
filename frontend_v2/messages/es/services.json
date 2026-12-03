@@ -1,0 +1,63 @@
+{
+  "eyebrow": "Servicios administrados de RCM",
+  "h1a": "Un ciclo de ingresos",
+  "h1b": "controlado operativamente.",
+  "lead": "MEDVOXA combina experiencia en facturación con flujos de trabajo estructurados para que cada etapa del ciclo de ingresos tenga un responsable claro, una ruta de decisión y un resultado medible.",
+  "full": {
+    "eyebrow": "Cobertura de ciclo completo",
+    "title": "Seis servicios. Un solo flujo de trabajo con responsables.",
+    "text": "Use toda la capa operativa o concéntrese en las áreas que más fricción generan en su consultorio."
+  },
+  "items": [
+    {
+      "t": "Captura de cargos y codificación médica",
+      "d": "Los ingresos correctos comienzan en el punto de atención. Capture los servicios facturables, valide la codificación CPT y CIE-10, y revise modificadores, lugar de servicio y documentación antes de armar las reclamaciones."
+    },
+    {
+      "t": "Depuración de reclamaciones y envío electrónico",
+      "d": "Detecte errores antes de que se conviertan en rechazos o denegaciones de los pagadores, con validación estructurada, verificaciones específicas por pagador y presentación electrónica controlada."
+    },
+    {
+      "t": "Gestión de denegaciones y apelaciones",
+      "d": "Categorice cada denegación, priorice la acción oportuna, prepare apelaciones con la documentación de respaldo y devuelva las causas raíz a los flujos de trabajo previos."
+    },
+    {
+      "t": "Aplicación de pagos y conciliación",
+      "d": "Procese la información de ERA y EOB, verifique los ajustes contractuales, identifique pagos insuficientes y concilie el reembolso esperado con el recibido."
+    },
+    {
+      "t": "Facturación a pacientes y cobros de pago directo",
+      "d": "Mantenga flujos profesionales de facturación a pacientes, con saldos claros, seguimiento y visibilidad de las cuentas por cobrar de pago directo."
+    },
+    {
+      "t": "Analítica e informes",
+      "d": "Convierta la actividad de facturación en visibilidad operativa sobre el estado de las reclamaciones, el desempeño de los pagadores, las denegaciones, los pagos, la antigüedad de saldos y el seguimiento."
+    }
+  ],
+  "how": {
+    "eyebrow": "Cómo trabajamos",
+    "title": "Gobernanza antes del envío. Disciplina después del pago.",
+    "steps": [
+      {
+        "t": "Preparar",
+        "d": "Los cargos y la documentación se normalizan antes de armar la reclamación."
+      },
+      {
+        "t": "Gobernar",
+        "d": "Se aplican reglas, requisitos de los pagadores y verificaciones estructurales."
+      },
+      {
+        "t": "Actuar",
+        "d": "Las reclamaciones, denegaciones y cuentas por cobrar se dirigen a listas de trabajo con responsables."
+      },
+      {
+        "t": "Conciliar",
+        "d": "Los pagos y resultados se vinculan con la reclamación de origen."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Vea dónde puede mejorar su ciclo de ingresos.",
+    "text": "Cuéntenos dónde falla la facturación y adaptaremos la conversación a su consultorio, su especialidad y su combinación de pagadores."
+  }
+}

@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import { useLocale, useTranslations } from "next-intl";
 
 // SAMPLE DATA ONLY. These figures are illustrative and are not MEDVOXA customer results.
 const RANGES = {
@@ -8,12 +9,6 @@ const RANGES = {
   "90D": { rev: 7.12, den: 7.2, col: 5.31, ar: 428, bars: [28, 39, 47, 58, 66, 79, 95], ready: 3710, work: 238, posted: 1184 },
 } as const;
 type K = keyof typeof RANGES;
-const FEED = [
-  "Claim validated — ready to submit",
-  "Denial categorized — routed to a work queue",
-  "Remittance posted — reconciled to the claim",
-  "Possible underpayment — flagged for review",
-];
 
 function useTween(target: number, run: boolean, reduced: boolean) {
   const [v, setV] = useState(0);
@@ -36,6 +31,9 @@ function useTween(target: number, run: boolean, reduced: boolean) {
 }
 
 export default function LiveDashboard() {
+  const t = useTranslations("common.dashboard");
+  const locale = useLocale();
+  const FEED = [0, 1, 2, 3].map((i) => t(`feed.${i}`));
   const root = useRef<HTMLDivElement>(null);
   const [seen, setSeen] = useState(false);
   const [reduced, setReduced] = useState(false);
@@ -54,35 +52,36 @@ export default function LiveDashboard() {
   }, []);
   useEffect(() => {
     if (reduced) return;
-    const id = window.setInterval(() => setFeed((i) => (i + 1) % FEED.length), 3200);
+    const id = window.setInterval(() => setFeed((i) => (i + 1) % 4), 3200);
     return () => window.clearInterval(id);
   }, [reduced]);
 
   const rev = useTween(d.rev, seen, reduced), den = useTween(d.den, seen, reduced), col = useTween(d.col, seen, reduced);
   const ar = useTween(d.ar, seen, reduced), ready = useTween(d.ready, seen, reduced), work = useTween(d.work, seen, reduced), posted = useTween(d.posted, seen, reduced);
-  const n = (x: number) => Math.round(x).toLocaleString("en-US");
+  const n = (x: number) => Math.round(x).toLocaleString(locale === "es" ? "es-US" : "en-US");
+  const dec = (x: number, d: number) => x.toLocaleString(locale === "es" ? "es-US" : "en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
 
   return (
     <div className="ld" ref={root}>
       <div className="ld-head">
         <span className="ld-brand">MEDVOXA</span>
-        <span className="ld-sample"><i />Sample data · illustrative</span>
+        <span className="ld-sample"><i />{t("sample")}</span>
       </div>
       <div className="ld-top">
-        <div><small>Revenue overview</small><strong>${rev.toFixed(2)}M</strong></div>
-        <div className="ld-tabs" role="tablist" aria-label="Sample date range">
+        <div><small>{t("overview")}</small><strong>${dec(rev, 2)}M</strong></div>
+        <div className="ld-tabs" role="tablist" aria-label={t("range")}>
           {(Object.keys(RANGES) as K[]).map((k) => (
             <button key={k} role="tab" aria-selected={k === range} className={k === range ? "on" : ""} onClick={() => setRange(k)}>{k}</button>
           ))}
         </div>
       </div>
       <div className="ld-kpis">
-        <div><b>{den.toFixed(1)}%</b><small>Denial rate</small></div>
-        <div><b>${col.toFixed(2)}M</b><small>Collections</small></div>
-        <div><b>${n(ar)}K</b><small>A/R outstanding</small></div>
+        <div><b>{dec(den, 1)}%</b><small>{t("denialRate")}</small></div>
+        <div><b>${dec(col, 2)}M</b><small>{t("collections")}</small></div>
+        <div><b>${n(ar)}K</b><small>{t("ar")}</small></div>
       </div>
       <div className="ld-chart">
-        <div className="ld-cl">Collections trend</div>
+        <div className="ld-cl">{t("trend")}</div>
         <div className="ld-bars">
           {d.bars.map((h, i) => (
             <span key={i} style={{ height: seen ? `${h}%` : "4%", transitionDelay: `${i * 60}ms` }} />
@@ -90,9 +89,9 @@ export default function LiveDashboard() {
         </div>
       </div>
       <div className="ld-rows">
-        <span><b />Claims ready <strong>{n(ready)}</strong></span>
-        <span><b />Denials in work <strong>{n(work)}</strong></span>
-        <span><b />Payments posted <strong>{n(posted)}</strong></span>
+        <span><b />{t("ready")} <strong>{n(ready)}</strong></span>
+        <span><b />{t("inWork")} <strong>{n(work)}</strong></span>
+        <span><b />{t("posted")} <strong>{n(posted)}</strong></span>
       </div>
       <div className="ld-feed" aria-hidden="true">
         {FEED.map((t, i) => <span key={t} className={i === feed ? "on" : ""}>{t}</span>)}

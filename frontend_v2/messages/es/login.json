@@ -1,0 +1,66 @@
+{
+  "promises": [
+    "Detenga las denegaciones antes de enviar la reclamación.",
+    "Vea cada pago y cada denegación en un solo lugar.",
+    "Rastree cada cambio en cada reclamación."
+  ],
+  "chips": [
+    [
+      "Verificando la reclamación…",
+      "Limpia, lista para enviar"
+    ],
+    [
+      "Enviando al pagador…",
+      "Aceptada por el pagador"
+    ],
+    [
+      "Leyendo la remesa…",
+      "Pago aplicado"
+    ],
+    [
+      "Analizando el riesgo de denegación…",
+      "Denegación evitada antes del envío"
+    ]
+  ],
+  "steps": [
+    [
+      "Capturar",
+      "Hoja de cargos leída"
+    ],
+    [
+      "Verificar",
+      "Reglas aplicadas"
+    ],
+    [
+      "Enviar",
+      "Solo reclamaciones limpias"
+    ],
+    [
+      "Cobrar",
+      "Pagos aplicados"
+    ]
+  ],
+  "welcome": "Bienvenido de nuevo",
+  "morning": "Buenos días",
+  "afternoon": "Buenas tardes",
+  "evening": "Buenas noches",
+  "h1a": "Envíe reclamaciones que",
+  "h1b": "se paguen a la primera.",
+  "sub": "Inicie sesión para continuar a su espacio de trabajo.",
+  "email": "Correo electrónico",
+  "emailPh": "usted@consultorio.com",
+  "password": "Contraseña",
+  "passwordPh": "Su contraseña",
+  "show": "Mostrar contraseña",
+  "hide": "Ocultar contraseña",
+  "caps": "Bloq Mayús está activado.",
+  "error": "El inicio de sesión no está disponible en este sitio web. Los consultorios inician sesión mediante el enlace seguro a la aplicación MEDVOXA que se entrega durante la incorporación.",
+  "signIn": "Iniciar sesión",
+  "signedIn": "Sesión iniciada",
+  "signingIn": "Iniciando sesión…",
+  "help": "El acceso se otorga a los consultorios incorporados.",
+  "demo": "Solicitar una demostración",
+  "stepsLabel": "Cómo avanza una reclamación en MEDVOXA",
+  "back": "← Volver a medvoxa.com",
+  "rights": "Todos los derechos reservados."
+}

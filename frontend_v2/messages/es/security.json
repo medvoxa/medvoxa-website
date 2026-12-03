@@ -1,0 +1,55 @@
+{
+  "eyebrow": "Seguridad y privacidad",
+  "h1a": "Los datos de los pacientes merecen",
+  "h1b": "cuidado desde el diseño.",
+  "lead": "MEDVOXA se está construyendo para entornos de salud regulados, con la privacidad, el control de acceso, la auditabilidad y el manejo seguro de datos presentes en toda la plataforma.",
+  "found": {
+    "eyebrow": "Fundamentos de seguridad",
+    "title": "Controles integrados en el modelo operativo.",
+    "items": [
+      {
+        "t": "Lo mínimo necesario",
+        "d": "Diseñe el acceso y el manejo de datos en torno a la información que requiere cada tarea."
+      },
+      {
+        "t": "Acceso basado en roles",
+        "d": "Separe las responsabilidades operativas con rutas de acceso controladas."
+      },
+      {
+        "t": "Visibilidad de auditoría",
+        "d": "Mantenga un historial rastreable de la actividad operativa y de las decisiones."
+      },
+      {
+        "t": "Transmisión segura",
+        "d": "Proteja los datos en tránsito y en las integraciones entre sistemas."
+      },
+      {
+        "t": "Controles para el personal",
+        "d": "Respalde la capacitación, la gobernanza de accesos y la responsabilidad operativa."
+      },
+      {
+        "t": "Diligencia con proveedores",
+        "d": "Evalúe los servicios de terceros como parte de la postura general de seguridad."
+      }
+    ]
+  },
+  "posture": {
+    "eyebrow": "Postura actual",
+    "title": "Construido teniendo en cuenta los requisitos de cumplimiento.",
+    "text": "La plataforma está en desarrollo activo. Los controles de seguridad y las salvaguardas operativas se desarrollan como parte del ciclo de vida del producto, y se buscarán las evaluaciones externas y certificaciones adecuadas a medida que la plataforma se acerque a una implementación de producción más amplia.",
+    "tag": "ÁREAS DE SEGURIDAD",
+    "scope": "Incluido",
+    "areas": [
+      "Control de acceso",
+      "Registro de auditoría",
+      "Seguridad de la transmisión",
+      "Manejo de datos",
+      "Respuesta a incidentes",
+      "Revisión de terceros"
+    ]
+  },
+  "cta": {
+    "title": "¿Tiene una pregunta sobre seguridad?",
+    "text": "Comuníquese con MEDVOXA si tiene preguntas sobre el manejo de datos, las integraciones o nuestro enfoque de seguridad."
+  }
+}

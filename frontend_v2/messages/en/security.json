@@ -1,0 +1,55 @@
+{
+  "eyebrow": "Security & privacy",
+  "h1a": "Patient data deserves",
+  "h1b": "care by design.",
+  "lead": "MEDVOXA is being built for regulated healthcare environments with privacy, access control, auditability and secure data handling considered throughout the platform.",
+  "found": {
+    "eyebrow": "Security foundations",
+    "title": "Controls built into the operating model.",
+    "items": [
+      {
+        "t": "Minimum necessary",
+        "d": "Design access and data handling around the information required for the task."
+      },
+      {
+        "t": "Role-based access",
+        "d": "Separate operational responsibilities with controlled access paths."
+      },
+      {
+        "t": "Audit visibility",
+        "d": "Maintain traceable operational activity and decision history."
+      },
+      {
+        "t": "Secure transmission",
+        "d": "Protect data in transit and across system integrations."
+      },
+      {
+        "t": "Staff controls",
+        "d": "Support training, access governance and operational accountability."
+      },
+      {
+        "t": "Vendor diligence",
+        "d": "Evaluate third-party services as part of the broader security posture."
+      }
+    ]
+  },
+  "posture": {
+    "eyebrow": "Current posture",
+    "title": "Built with compliance requirements in mind.",
+    "text": "The platform is in active development. Security controls and operational safeguards are being developed as part of the product lifecycle, with appropriate external assessments and certifications pursued as the platform approaches broader production deployment.",
+    "tag": "SECURITY AREAS",
+    "scope": "In scope",
+    "areas": [
+      "Access control",
+      "Audit logging",
+      "Transmission security",
+      "Data handling",
+      "Incident response",
+      "Third-party review"
+    ]
+  },
+  "cta": {
+    "title": "Have a security question?",
+    "text": "Contact MEDVOXA for questions about data handling, integrations or our security approach."
+  }
+}

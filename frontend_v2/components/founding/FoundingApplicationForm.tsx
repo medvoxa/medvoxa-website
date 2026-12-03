@@ -1,10 +1,12 @@
 "use client";
 
 import { useState } from "react";
+import { useTranslations } from "next-intl";
 
 type Status = "idle" | "sending" | "success" | "error";
 
 export default function FoundingApplicationForm() {
+  const t = useTranslations("forms.founding");
   const [status, setStatus] = useState<Status>("idle");
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
@@ -121,7 +123,7 @@ export default function FoundingApplicationForm() {
             margin: "0 0 8px",
           }}
         >
-          Application submitted successfully.
+          {t("okTitle")}
         </h3>
 
         <p
@@ -132,9 +134,7 @@ export default function FoundingApplicationForm() {
             margin: 0,
           }}
         >
-          Thank you for your interest in the MEDVOXA Founding Practice
-          Program. A member of our team will review your application and
-          respond within one business day.
+          {t("okText")}
         </p>
 
         <button
@@ -145,7 +145,7 @@ export default function FoundingApplicationForm() {
             marginTop: 18,
           }}
         >
-          Submit another application
+          {t("again")}
         </button>
       </div>
     );
@@ -158,7 +158,7 @@ export default function FoundingApplicationForm() {
     >
       <input
         name="practice_name"
-        placeholder="Practice Name"
+        placeholder={t("practice")}
         required
         className="founding-input"
         disabled={status === "sending"}
@@ -166,7 +166,7 @@ export default function FoundingApplicationForm() {
 
       <input
         name="specialty"
-        placeholder="Primary Specialty"
+        placeholder={t("specialty")}
         required
         className="founding-input"
         disabled={status === "sending"}
@@ -174,7 +174,7 @@ export default function FoundingApplicationForm() {
 
       <input
         name="locations"
-        placeholder="Number of Locations"
+        placeholder={t("locations")}
         required
         className="founding-input"
         disabled={status === "sending"}
@@ -183,7 +183,7 @@ export default function FoundingApplicationForm() {
       <input
         name="email"
         type="email"
-        placeholder="Work Email"
+        placeholder={t("email")}
         required
         className="founding-input"
         disabled={status === "sending"}
@@ -191,7 +191,7 @@ export default function FoundingApplicationForm() {
 
       <textarea
         name="notes"
-        placeholder="Briefly describe your current billing challenges"
+        placeholder={t("notes")}
         rows={3}
         required
         className="founding-input"
@@ -200,8 +200,7 @@ export default function FoundingApplicationForm() {
 
       {status === "error" && (
         <p className="founding-error">
-          Submission failed. Please try again or contact us directly at
-          hello@medvoxa.com.
+          {t("error")}
         </p>
       )}
 
@@ -212,9 +211,7 @@ export default function FoundingApplicationForm() {
           status === "sending" ? "is-loading" : "is-ready"
         }`}
       >
-        {status === "sending"
-          ? "Submitting..."
-          : "Submit Application"}
+        {status === "sending" ? t("submitting") : t("submit")}
       </button>
     </form>
   );

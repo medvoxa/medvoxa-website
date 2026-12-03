@@ -1,4 +1,5 @@
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import LiveDashboard from "@/components/site/LiveDashboard";
 
 export function Badge({ children, tone = "neutral" }: { children: React.ReactNode; tone?: "neutral" | "red" | "green" | "blue" }) {
@@ -34,6 +35,7 @@ export function MiniDashboard() {
   return <LiveDashboard />;
 }
 
-export function CTASection({ title, text, href = "/contact", label = "Request a Demo" }: { title: string; text: string; href?: string; label?: string }) {
-  return <section className="m-cta"><div className="m-container m-cta-inner"><div><Eyebrow>{"Start with the revenue cycle"}</Eyebrow><h2>{title}</h2><p>{text}</p></div><Link href={href} className="m-btn m-btn-red">{label} <span>→</span></Link></div></section>;
+export function CTASection({ title, text, href = "/contact", label }: { title: string; text: string; href?: string; label?: string }) {
+  const t = useTranslations("common.shared");
+  return <section className="m-cta"><div className="m-container m-cta-inner"><div><Eyebrow>{t("ctaEyebrow")}</Eyebrow><h2>{title}</h2><p>{text}</p></div><Link href={href} className="m-btn m-btn-red">{label ?? t("requestDemo")} <span>→</span></Link></div></section>;
 }

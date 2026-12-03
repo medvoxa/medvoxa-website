@@ -1,0 +1,63 @@
+{
+  "eyebrow": "Managed RCM services",
+  "h1a": "A revenue cycle that is",
+  "h1b": "operationally controlled.",
+  "lead": "MEDVOXA combines billing expertise with structured workflows so every stage of the revenue cycle has a clear owner, decision path and measurable outcome.",
+  "full": {
+    "eyebrow": "Full-cycle coverage",
+    "title": "Six services. One accountable workflow.",
+    "text": "Use the complete operating layer or focus on the areas creating the most friction for your practice."
+  },
+  "items": [
+    {
+      "t": "Charge Capture & Medical Coding",
+      "d": "Accurate revenue starts at the point of care. Capture billable services, validate CPT and ICD-10 coding, and review modifiers, POS and documentation before claims are assembled."
+    },
+    {
+      "t": "Claim Scrubbing & Electronic Submission",
+      "d": "Catch errors before they become payer rejections or denials with structured validation, payer-specific edits and controlled electronic filing."
+    },
+    {
+      "t": "Denial Management & Appeals",
+      "d": "Categorize every denial, prioritize timely action, prepare appeals with supporting documentation and feed root causes back into upstream workflows."
+    },
+    {
+      "t": "Payment Posting & Reconciliation",
+      "d": "Process ERA and EOB information, verify contractual adjustments, identify underpayments and reconcile expected versus actual reimbursement."
+    },
+    {
+      "t": "Patient Billing & Self-Pay Collections",
+      "d": "Maintain professional patient billing workflows with clear balances, follow-up and visibility into self-pay A/R."
+    },
+    {
+      "t": "Analytics & Reporting",
+      "d": "Turn billing activity into operating visibility across claim status, payer performance, denials, payments, aging and follow-up."
+    }
+  ],
+  "how": {
+    "eyebrow": "How we work",
+    "title": "Governance before submission. Discipline after payment.",
+    "steps": [
+      {
+        "t": "Prepare",
+        "d": "Charges and documentation are normalized before claim assembly."
+      },
+      {
+        "t": "Govern",
+        "d": "Rules, payer requirements and structural checks are applied."
+      },
+      {
+        "t": "Act",
+        "d": "Claims, denials and A/R are routed to accountable worklists."
+      },
+      {
+        "t": "Reconcile",
+        "d": "Payments and outcomes are connected back to the source claim."
+      }
+    ]
+  },
+  "cta": {
+    "title": "See where your revenue cycle can improve.",
+    "text": "Tell us where billing is breaking down and we'll map the conversation to your practice, specialty and payer mix."
+  }
+}

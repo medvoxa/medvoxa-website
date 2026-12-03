@@ -1,0 +1,27 @@
+{
+  "eyebrow": "Get in touch",
+  "h1a": "Let's talk about",
+  "h1b": "your billing.",
+  "lead": "Whether you're dealing with denials, slow collections or disconnected billing workflows, we'll start with a straightforward conversation about your practice.",
+  "next": "What happens next",
+  "steps": [
+    "We respond within one business day",
+    "A brief call to understand your current billing",
+    "A tailored discussion based on your practice and payer mix"
+  ],
+  "email": "Prefer email?",
+  "cards": [
+    {
+      "t": "Platform Demo",
+      "d": "See structured claim governance and workflow visibility in context."
+    },
+    {
+      "t": "Billing Assessment",
+      "d": "Discuss where your current revenue cycle is creating friction."
+    },
+    {
+      "t": "Custom Pricing",
+      "d": "Explore an engagement shaped around your size, specialty and payer mix."
+    }
+  ]
+}
