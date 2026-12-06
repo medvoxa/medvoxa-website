@@ -29,8 +29,8 @@ export default function LanguageSelector({ onNavigate }: { onNavigate?: () => vo
 
   return (
     <div className="lang-select" ref={ref}>
-      <button type="button" className="lang-btn" aria-expanded={open} aria-haspopup="true" aria-label={`${t("label")}: ${t("current")}`} onClick={() => setOpen(!open)}>
-        <span>{locale.toUpperCase()}</span><ChevronDown size={14} aria-hidden="true" />
+      <button type="button" className="lang-btn" aria-expanded={open} aria-haspopup="true" aria-label={`${t("label")}: ${OPTIONS.find((o) => o.code === locale)?.label ?? "English"}`} onClick={() => setOpen(!open)}>
+        <span lang={locale}>{OPTIONS.find((o) => o.code === locale)?.label ?? "English"}</span><ChevronDown size={14} aria-hidden="true" />
       </button>
       {open && (
         <ul className="lang-menu">
