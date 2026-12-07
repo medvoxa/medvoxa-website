@@ -167,6 +167,67 @@
     "cta": {
       "title": "Explore un flujo de RCM basado en la automatización.",
       "text": "Comience por las partes de su ciclo de ingresos que consumen más tiempo operativo repetitivo."
+    },
+    "article": {
+      "sections": [
+        {
+          "h": "¿Qué es la automatización de RCM?",
+          "p": [
+            "La automatización de RCM utiliza software para realizar pasos repetibles del ciclo de ingresos, como preparar reclamaciones, verificarlas frente a las reglas de codificación y de los pagadores, enrutar el trabajo y dar seguimiento al estado de los pagos, de modo que el personal dedique su tiempo a las excepciones que requieren criterio.",
+            "El RCM automatizado no reemplaza la experiencia en facturación. Elimina el trabajo manual repetitivo y hace visibles los problemas antes, cuando es más barato corregirlos."
+          ]
+        },
+        {
+          "h": "Pasos del ciclo de ingresos que se pueden automatizar",
+          "ul": [
+            "Preparación de reclamaciones a partir de datos normalizados del encuentro y de la hoja de cargos.",
+            "Validación y depuración de reclamaciones antes del envío.",
+            "Enrutamiento de denegaciones y excepciones de pago a la cola de trabajo correcta.",
+            "Aplicación y conciliación de pagos frente a la reclamación original.",
+            "Seguimiento del estado y de las reclamaciones con antigüedad."
+          ]
+        },
+        {
+          "h": "Lo que debe seguir en manos de personas",
+          "p": [
+            "Las consultas clínicas y de documentación, las excepciones inusuales de los pagadores y la estrategia de apelación siguen necesitando a una persona con experiencia. Una buena automatización envía estos casos al revisor adecuado con el contexto necesario, de modo que nunca queden ocultos dentro de un paso automatizado."
+          ]
+        },
+        {
+          "h": "Cómo empezar con la automatización del RCM",
+          "p": [
+            "Comience con las partes de su ciclo de ingresos que consumen más tiempo repetitivo, mida el resultado y mantenga las excepciones visibles para quienes responden por los resultados."
+          ],
+          "links": [
+            [
+              "Depuración y validación de reclamaciones",
+              "/claim-scrubbing"
+            ],
+            [
+              "Gestión de denegaciones",
+              "/denial-management"
+            ]
+          ]
+        }
+      ],
+      "faqs": [
+        [
+          "¿Qué es el RCM automatizado?",
+          "El RCM automatizado es la gestión del ciclo de ingresos en la que el software se encarga de pasos repetibles, como la preparación y validación de reclamaciones, el enrutamiento y la conciliación de pagos, mientras las personas atienden las excepciones y las decisiones."
+        ],
+        [
+          "¿La automatización del RCM reemplaza a los facturadores médicos?",
+          "No. La automatización asume el trabajo repetitivo basado en reglas. Los facturadores y codificadores siguen revisando las excepciones, trabajando las denegaciones complejas y tomando las decisiones de criterio que el software no debe tomar solo."
+        ],
+        [
+          "¿Qué tareas del RCM conviene automatizar primero?",
+          "Normalmente se empieza por las tareas de alto volumen basadas en reglas, como la validación de reclamaciones antes del envío, la consulta del estado de las reclamaciones y la conciliación de pagos con las reclamaciones."
+        ],
+        [
+          "¿La automatización cambia las obligaciones de HIPAA?",
+          "No. Cualquier sistema que maneje información médica protegida debe cumplir los mismos requisitos de HIPAA, incluido un acuerdo de asociado comercial cuando corresponda. Pregunte a cualquier proveedor cómo los cumple."
+        ]
+      ]
     }
   }
 }

@@ -167,6 +167,67 @@
     "cta": {
       "title": "Explore an automation-first RCM workflow.",
       "text": "Start with the parts of your revenue cycle that consume the most repetitive operational time."
+    },
+    "article": {
+      "sections": [
+        {
+          "h": "What is RCM automation?",
+          "p": [
+            "RCM automation uses software to carry out repeatable revenue cycle steps, such as assembling claims, checking them against coding and payer rules, routing work and tracking payment status, so that staff spend their time on the exceptions that need judgment.",
+            "Automated RCM does not replace billing expertise. It removes repetitive manual work and makes problems visible earlier, when they are cheaper to fix."
+          ]
+        },
+        {
+          "h": "Revenue cycle steps that can be automated",
+          "ul": [
+            "Claim preparation from normalized encounter and superbill data.",
+            "Claim validation and scrubbing before submission.",
+            "Routing denials and payment exceptions to the right work queue.",
+            "Payment posting and reconciliation against the original claim.",
+            "Status tracking and follow-up on aging claims."
+          ]
+        },
+        {
+          "h": "What should stay with people",
+          "p": [
+            "Clinical and documentation questions, unusual payer exceptions and appeal strategy still need an experienced person. Good automation sends these cases to the right reviewer with the context they need, so they are never hidden inside an automated step."
+          ]
+        },
+        {
+          "h": "How to start with automation in RCM",
+          "p": [
+            "Begin with the parts of your revenue cycle that consume the most repetitive time, measure the result, and keep exceptions visible to the people accountable for outcomes."
+          ],
+          "links": [
+            [
+              "Claim scrubbing and validation",
+              "/claim-scrubbing"
+            ],
+            [
+              "Denial management",
+              "/denial-management"
+            ]
+          ]
+        }
+      ],
+      "faqs": [
+        [
+          "What is automated RCM?",
+          "Automated RCM is revenue cycle management in which software handles repeatable steps such as claim preparation, validation, routing and payment matching, while people handle exceptions and decisions."
+        ],
+        [
+          "Does RCM automation replace medical billers?",
+          "No. Automation takes over repetitive, rule-based work. Billers and coders still review exceptions, work complex denials and make judgment calls that software should not make alone."
+        ],
+        [
+          "Which RCM tasks are best to automate first?",
+          "High-volume, rule-based tasks are the usual starting point, such as claim validation before submission, claim status checks and matching payments to claims."
+        ],
+        [
+          "Does automation change HIPAA obligations?",
+          "No. Any system that handles protected health information must meet the same HIPAA requirements, including a business associate agreement where one applies. Ask any vendor how they handle them."
+        ]
+      ]
     }
   }
 }
