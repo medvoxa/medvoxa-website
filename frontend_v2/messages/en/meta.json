@@ -1,19 +1,19 @@
 {
   "careers_flexible-work": {
-    "title": "Flexible Work & Additional Income",
-    "description": "MEDVOXA supports qualified professionals seeking flexible opportunities to earn additional income while respecting existing employment, confidentiality, and professional obligations."
+    "title": "Flexible Work for Medical Billing Professionals",
+    "description": "Qualified billing and revenue cycle professionals can earn additional income with MEDVOXA while respecting existing employment and confidentiality duties."
   },
   "careers": {
-    "title": "Careers",
-    "description": "Join the MEDVOXA team building structured revenue-cycle technology for healthcare."
+    "title": "Careers — Join Our RCM and Medical Billing Team",
+    "description": "Join MEDVOXA and help build structured revenue cycle technology and operations for healthcare practices. Explore careers in medical billing and RCM."
   },
   "claim-scrubbing": {
     "title": "Claim Scrubbing and Claim Validation",
     "description": "Claim scrubbing checks coding, coverage and payer rules before submission so fewer claims are rejected or denied. See how MEDVOXA validates claims."
   },
   "company": {
-    "title": "Company",
-    "description": "MEDVOXA is building a more structured operating model for healthcare revenue cycle management."
+    "title": "About MEDVOXA — Revenue Cycle Management Company",
+    "description": "Meet MEDVOXA: a healthcare revenue cycle management company with 12 years of billing industry experience, serving independent practices and specialty groups."
   },
   "contact": {
     "title": "Contact Us — Request a Demo",
@@ -28,8 +28,8 @@
     "description": "Join MEDVOXA as a founding practice and help shape the future of healthcare revenue-cycle operations."
   },
   "hipaa-and-medical-billing": {
-    "title": "HIPAA and Medical Billing: What to Expect from a Billing Partner",
-    "description": "How HIPAA applies to medical billing: business associate agreements, Security Rule safeguards, minimum necessary and breach notification, plus questions to ask a billing partner."
+    "title": "HIPAA and Medical Billing: What to Expect",
+    "description": "How HIPAA applies to medical billing: business associate agreements, Security Rule safeguards and breach notification, plus questions for a billing partner."
   },
   "login": {
     "title": "Sign in",
@@ -44,40 +44,40 @@
     "description": "MEDVOXA provides revenue cycle management for independent practices and specialty groups: claim scrubbing, denial management and payment reconciliation."
   },
   "pricing": {
-    "title": "Pricing",
-    "description": "Flexible revenue-cycle engagement options designed around practice size, specialty and operational needs."
+    "title": "Medical Billing and RCM Pricing for Practices",
+    "description": "Flexible revenue cycle management engagement options based on practice size, specialty and billing volume. Request a quote for your practice."
   },
   "providers": {
-    "title": "For Providers",
-    "description": "Revenue-cycle operations designed around the needs of independent physician practices and specialty providers."
+    "title": "RCM for Physician Practices and Specialty Providers",
+    "description": "Revenue cycle operations built around independent physician practices and specialty providers: claim scrubbing, denials, payments and reporting."
   },
   "rcm-for-independent-practices": {
     "title": "Revenue Cycle Management for Independent Practices",
     "description": "Revenue cycle management for independent physician practices and specialty groups: billing, claims, denials, payments and reporting in one governed workflow."
   },
   "security": {
-    "title": "Security",
-    "description": "MEDVOXA's security approach for healthcare revenue-cycle workflows and protected health information."
+    "title": "Security for Healthcare Billing and PHI Workflows",
+    "description": "How MEDVOXA approaches security and privacy for healthcare billing workflows that involve protected health information. Learn about our approach."
   },
   "services": {
     "title": "Services — Full-Cycle Revenue Cycle Management",
     "description": "End-to-end revenue cycle services from charge capture through payment reconciliation, denial management and A/R."
   },
   "solutions_intelligent-claims": {
-    "title": "Intelligent Claims",
-    "description": "Structured claim intelligence for accurate preparation, validation and submission readiness."
+    "title": "Intelligent Claims — Prepare and Validate Claims",
+    "description": "Structured claim intelligence that prepares, validates and checks claims for submission readiness before they reach the payer."
   },
   "solutions": {
     "title": "Solutions — RCM Platform for Healthcare Practices",
     "description": "Structured claim governance, denial resolution and revenue visibility for physician practices and specialty groups."
   },
   "solutions_rcm-automation": {
-    "title": "RCM Automation",
-    "description": "Intelligent automation for repeatable healthcare revenue-cycle workflows, with controls for exceptions and human review."
+    "title": "RCM Automation Software for Medical Practices",
+    "description": "RCM automation for repeatable revenue cycle workflows such as claim validation and payment reconciliation, with controls for exceptions and human review."
   },
   "specialties": {
-    "title": "Specialties",
-    "description": "Specialty-aware revenue cycle workflows for physician practices and healthcare organizations."
+    "title": "Specialty Medical Billing and RCM Workflows",
+    "description": "Specialty-aware revenue cycle workflows for physician practices and specialty groups, from charge capture and coding review to denials and payments."
   },
   "site": {
     "title": "MEDVOXA | Healthcare Revenue Cycle Management for Practices",
