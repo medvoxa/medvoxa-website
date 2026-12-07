@@ -26,7 +26,7 @@ export default function Company() {
         <div className="m-workflow-copy"><div className="m-eyebrow"><span />{t("model.eyebrow")}</div><h2>{t("model.title")}</h2><p>{t("model.text")}</p></div>
         <div className="m-workflow-panel"><div className="m-card" style={{ padding: 24, width: "100%" }}>
           <div className="m-card-top"><span>{t("model.tag")}</span></div>
-          <div className="workflow-list" style={{ gridTemplateColumns: "1fr" }}>{R("model.items").map((x) => <div key={x[0]}><b>{x[0]}</b><span>{x[1]}</span></div>)}</div>
+          <div className="workflow-list on-light" style={{ gridTemplateColumns: "1fr" }}>{R("model.items").map((x) => <div key={x[0]}><b>{x[0]}</b><span>{x[1]}</span></div>)}</div>
         </div></div>
       </div></section>
       <CTASection title={t("cta.title")} text={t("cta.text")} />

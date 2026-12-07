@@ -24,7 +24,7 @@ export default function Footer() {
         <div className="footer-groups">
           {Object.entries(GROUPS).map(([name, links]) => (
             <div key={name}>
-              <h4>{t(`groups.${name}`)}</h4>
+              <h3>{t(`groups.${name}`)}</h3>
               {links.map(([key, href]) => ENGLISH_ONLY.includes(href)
                 ? <NextLink key={key} href={href} hrefLang="en">{t(`links.${key}`)}</NextLink>
                 : <Link key={key} href={href}>{t(`links.${key}`)}</Link>)}

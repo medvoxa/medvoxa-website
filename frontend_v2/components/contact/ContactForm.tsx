@@ -178,6 +178,7 @@ export default function ContactForm() {
         <label className="form-label">{t("inquiry")}</label>
         <select
           name="subject"
+          aria-label={t("inquiry")}
           style={{ ...inputStyle("subject"), cursor: "pointer" }}
           defaultValue=""
         >
