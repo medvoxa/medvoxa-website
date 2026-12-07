@@ -497,5 +497,244 @@
         "/privacy"
       ]
     ]
+  },
+  "rcm-for-specialty-practices": {
+    "eyebrow": "Specialty practices",
+    "title": "Revenue cycle management for specialty",
+    "accent": "practices",
+    "description": "Specialty billing is not one size fits all. Coding rules, payer policies and documentation needs differ by specialty, and so does the revenue cycle.",
+    "sections": [
+      {
+        "h": "Why specialty billing is different",
+        "p": [
+          "Each specialty has its own procedure codes, modifier patterns, prior authorization rules and payer edits. A workflow built for primary care often misses the details that decide payment in cardiology, orthopedics, dermatology, behavioral health, radiology and other specialties."
+        ]
+      },
+      {
+        "h": "Where specialty practices lose revenue",
+        "ul": [
+          "Missing or incorrect modifiers on encounters with several procedures.",
+          "Prior authorization and referral gaps found only after the service.",
+          "Documentation that does not support the procedure or level of service billed.",
+          "Payer-specific bundling and medical necessity edits.",
+          "Slow follow-up on underpaid and denied claims."
+        ]
+      },
+      {
+        "h": "What a specialty-aware workflow includes",
+        "ul": [
+          "Charge capture and coding review that understands the specialty's common procedures.",
+          "Pre-submission validation against payer and coding edits.",
+          "Denial categorization, so recurring causes are fixed at the source.",
+          "Payment posting that compares each payment with the expected amount.",
+          "Reporting by provider, payer and denial reason."
+        ]
+      },
+      {
+        "h": "Specialty knowledge and human review",
+        "p": [
+          "Rules handle repeatable checks. Complex cases, such as unusual procedures or documentation questions, go to billers who know the specialty instead of being sent blindly."
+        ],
+        "links": [
+          [
+            "Specialties we support",
+            "/specialties"
+          ],
+          [
+            "Claim scrubbing and validation",
+            "/claim-scrubbing"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "Does revenue cycle management differ by specialty?",
+        "Yes. Coding, modifiers, authorization rules and common denial reasons vary by specialty, so a good workflow is configured around how your specialty actually bills."
+      ],
+      [
+        "Can one billing partner support several specialties in a group?",
+        "Yes, when the workflow can be set up by specialty and by provider so each service line follows its own coding and payer rules."
+      ],
+      [
+        "What should a specialty practice ask a billing partner?",
+        "Ask how they handle your specialty's modifiers, prior authorizations, denial patterns and reporting, and who reviews the exceptions."
+      ]
+    ],
+    "related": [
+      [
+        "Specialties",
+        "Specialty-aware revenue cycle workflows.",
+        "/specialties"
+      ],
+      [
+        "Revenue cycle for independent practices",
+        "Billing, claims, denials and payments in one workflow.",
+        "/rcm-for-independent-practices"
+      ],
+      [
+        "Denial management",
+        "Work denials by deadline and fix root causes.",
+        "/denial-management"
+      ]
+    ]
+  },
+  "payment-posting-and-reconciliation": {
+    "eyebrow": "Payment posting",
+    "title": "Payment posting and reconciliation that ties every dollar to the",
+    "accent": "claim",
+    "description": "Posting a payment is only the start. Reconciliation checks that what the payer paid matches what the claim and the contract expected.",
+    "sections": [
+      {
+        "h": "What payment posting is",
+        "p": [
+          "Payment posting records payments and adjustments from payers and patients against the correct claim and service line. It uses the remittance advice, either the electronic remittance (ERA, the 835 file) or a paper explanation of benefits (EOB)."
+        ]
+      },
+      {
+        "h": "What reconciliation adds",
+        "p": [
+          "Reconciliation compares each payment with the amount expected, and compares bank deposits with posted payments. It surfaces underpayments, unapplied cash, takebacks and denials hidden inside a payment."
+        ]
+      },
+      {
+        "h": "What to look for in remittances",
+        "ul": [
+          "Claim adjustment reason codes (CARC) and remittance advice remark codes (RARC) that explain each adjustment.",
+          "Contractual adjustments versus true denials.",
+          "Patient responsibility amounts such as deductible, copay and coinsurance.",
+          "Overpayments and recoupments."
+        ]
+      },
+      {
+        "h": "Why accurate posting matters",
+        "p": [
+          "Posting errors distort A/R reports, hide underpayments and send patients the wrong balances. Accurate posting gives a reliable view of revenue and a clean list of what needs follow-up."
+        ],
+        "links": [
+          [
+            "Accounts receivable follow-up",
+            "/accounts-receivable-follow-up"
+          ],
+          [
+            "Denial management",
+            "/denial-management"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "What is an ERA?",
+        "An ERA, or electronic remittance advice, is the electronic 835 file in which a payer explains how it paid a batch of claims, including adjustments and denials."
+      ],
+      [
+        "What is the difference between payment posting and reconciliation?",
+        "Posting records what was paid. Reconciliation checks that the payment matches what was expected and that deposits match what was posted."
+      ],
+      [
+        "What is an underpayment?",
+        "An underpayment is a payment lower than the amount expected under the contract or fee schedule, often without any denial code to flag it."
+      ]
+    ],
+    "related": [
+      [
+        "Accounts receivable follow-up",
+        "Move unpaid and aging claims to resolution.",
+        "/accounts-receivable-follow-up"
+      ],
+      [
+        "Denial management",
+        "Work denials by deadline and fix root causes.",
+        "/denial-management"
+      ],
+      [
+        "Services",
+        "See every stage of the revenue cycle we handle.",
+        "/services"
+      ]
+    ]
+  },
+  "accounts-receivable-follow-up": {
+    "eyebrow": "A/R follow-up",
+    "title": "Accounts receivable follow-up that keeps unpaid claims",
+    "accent": "moving",
+    "description": "Aging claims rarely pay on their own. Structured follow-up finds the cause, contacts the payer and records the result.",
+    "sections": [
+      {
+        "h": "What A/R follow-up is",
+        "p": [
+          "Accounts receivable (A/R) follow-up is the work of tracking claims that were submitted but not fully paid, finding out why, and taking the next step with the payer or the patient."
+        ]
+      },
+      {
+        "h": "Typical reasons claims stall",
+        "ul": [
+          "The claim was rejected or never received by the payer.",
+          "The payer is reviewing the claim or has requested records.",
+          "The claim was denied and is waiting for correction or appeal.",
+          "The payment was lower than expected.",
+          "Coordination of benefits issues, such as a secondary insurance that has not been billed.",
+          "A patient balance that has not been billed."
+        ]
+      },
+      {
+        "h": "A structured follow-up process",
+        "ul": [
+          "Prioritize claims by age, amount and filing deadline.",
+          "Check claim status with the payer through the electronic status response (277), the payer portal or a call.",
+          "Record each contact: date, representative, reference number, outcome and next action.",
+          "Correct or appeal before timely filing and appeal deadlines pass.",
+          "Feed denial reasons back to the front end so the same errors do not repeat."
+        ]
+      },
+      {
+        "h": "Reading A/R aging",
+        "p": [
+          "A/R is usually reported in aging buckets, such as 0 to 30, 31 to 60, 61 to 90 and over 90 days. Older buckets are harder to collect, so they deserve attention early."
+        ],
+        "links": [
+          [
+            "Payment posting and reconciliation",
+            "/payment-posting-and-reconciliation"
+          ],
+          [
+            "Denial management",
+            "/denial-management"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "What does A/R days mean?",
+        "A/R days estimates how long it takes on average to collect payment. It is commonly calculated by dividing total outstanding A/R by average daily charges."
+      ],
+      [
+        "How often should aging claims be worked?",
+        "There is no single rule, but many practices review claims on a regular schedule and prioritize by age, amount and filing deadline."
+      ],
+      [
+        "What is timely filing?",
+        "Timely filing is the deadline a payer sets for submitting a claim or an appeal. Missing it can mean losing payment, and the limits vary by payer and contract."
+      ]
+    ],
+    "related": [
+      [
+        "Payment posting and reconciliation",
+        "Tie every payment to the claim it belongs to.",
+        "/payment-posting-and-reconciliation"
+      ],
+      [
+        "Denial management",
+        "Work denials by deadline and fix root causes.",
+        "/denial-management"
+      ],
+      [
+        "Claim scrubbing",
+        "Validate claims before they leave the practice.",
+        "/claim-scrubbing"
+      ]
+    ]
   }
 }

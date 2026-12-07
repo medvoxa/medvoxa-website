@@ -83,5 +83,17 @@
     "title": "MEDVOXA | Healthcare Revenue Cycle Management for Practices",
     "description": "MEDVOXA combines structured claim governance and revenue-cycle operations for independent practices and specialty groups.",
     "ogAlt": "MEDVOXA revenue cycle management"
+  },
+  "rcm-for-specialty-practices": {
+    "title": "RCM for Specialty Practices — Billing by Specialty",
+    "description": "Revenue cycle management for specialty practices: specialty-aware coding review, claim validation, denial management and payment reconciliation."
+  },
+  "payment-posting-and-reconciliation": {
+    "title": "Payment Posting and Reconciliation for Practices",
+    "description": "How payment posting and reconciliation work: ERA and EOB posting, underpayments, adjustment codes and tying every payment to its claim."
+  },
+  "accounts-receivable-follow-up": {
+    "title": "A/R Follow-Up for Medical Practices",
+    "description": "Accounts receivable follow-up for medical practices: why claims stall, a structured follow-up process, A/R aging and timely filing deadlines."
   }
 }

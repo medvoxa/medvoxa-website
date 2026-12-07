@@ -497,5 +497,244 @@
         "/privacy"
       ]
     ]
+  },
+  "rcm-for-specialty-practices": {
+    "eyebrow": "Consultorios de especialidad",
+    "title": "Gestión del ciclo de ingresos para consultorios de",
+    "accent": "especialidad",
+    "description": "La facturación de especialidades no es igual para todos. Las reglas de codificación, las políticas de los pagadores y las necesidades de documentación varían según la especialidad, y también el ciclo de ingresos.",
+    "sections": [
+      {
+        "h": "Por qué la facturación de especialidades es diferente",
+        "p": [
+          "Cada especialidad tiene sus propios códigos de procedimiento, patrones de modificadores, reglas de autorización previa y validaciones de los pagadores. Un flujo diseñado para atención primaria suele pasar por alto los detalles que deciden el pago en cardiología, ortopedia, dermatología, salud conductual, radiología y otras especialidades."
+        ]
+      },
+      {
+        "h": "Dónde pierden ingresos los consultorios de especialidad",
+        "ul": [
+          "Modificadores faltantes o incorrectos en encuentros con varios procedimientos.",
+          "Falta de autorizaciones previas y de referidos que se descubre solo después del servicio.",
+          "Documentación que no respalda el procedimiento o el nivel de servicio facturado.",
+          "Reglas de agrupación y de necesidad médica específicas de cada pagador.",
+          "Seguimiento lento de las reclamaciones con pago insuficiente o denegadas."
+        ]
+      },
+      {
+        "h": "Qué incluye un flujo adaptado a la especialidad",
+        "ul": [
+          "Captura de cargos y revisión de codificación que conoce los procedimientos habituales de la especialidad.",
+          "Validación previa al envío frente a las reglas de codificación y de los pagadores.",
+          "Clasificación de las denegaciones, para corregir las causas recurrentes en su origen.",
+          "Aplicación de pagos que compara cada pago con el monto esperado.",
+          "Informes por proveedor, pagador y motivo de denegación."
+        ]
+      },
+      {
+        "h": "Conocimiento de la especialidad y revisión humana",
+        "p": [
+          "Las reglas se encargan de las verificaciones repetibles. Los casos complejos, como los procedimientos inusuales o las dudas de documentación, pasan a facturadores que conocen la especialidad, en lugar de enviarse a ciegas."
+        ],
+        "links": [
+          [
+            "Especialidades que atendemos",
+            "/specialties"
+          ],
+          [
+            "Depuración y validación de reclamaciones",
+            "/claim-scrubbing"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "¿La gestión del ciclo de ingresos cambia según la especialidad?",
+        "Sí. La codificación, los modificadores, las reglas de autorización y los motivos habituales de denegación varían según la especialidad, por lo que un buen flujo se configura según la forma en que su especialidad factura realmente."
+      ],
+      [
+        "¿Un mismo socio de facturación puede atender varias especialidades de un grupo?",
+        "Sí, siempre que el flujo se pueda configurar por especialidad y por proveedor, de modo que cada línea de servicio siga sus propias reglas de codificación y de pagadores."
+      ],
+      [
+        "¿Qué debe preguntar un consultorio de especialidad a un socio de facturación?",
+        "Pregunte cómo manejan los modificadores, las autorizaciones previas, los patrones de denegación y los informes de su especialidad, y quién revisa las excepciones."
+      ]
+    ],
+    "related": [
+      [
+        "Especialidades",
+        "Flujos del ciclo de ingresos adaptados a cada especialidad.",
+        "/specialties"
+      ],
+      [
+        "Ciclo de ingresos para consultorios independientes",
+        "Facturación, reclamaciones, denegaciones y pagos en un solo flujo.",
+        "/rcm-for-independent-practices"
+      ],
+      [
+        "Gestión de denegaciones",
+        "Trabaje las denegaciones según su plazo y corrija las causas raíz.",
+        "/denial-management"
+      ]
+    ]
+  },
+  "payment-posting-and-reconciliation": {
+    "eyebrow": "Aplicación de pagos",
+    "title": "Aplicación y conciliación de pagos que vincula cada dólar con la",
+    "accent": "reclamación",
+    "description": "Aplicar un pago es solo el comienzo. La conciliación verifica que lo que pagó el pagador coincida con lo que esperaban la reclamación y el contrato.",
+    "sections": [
+      {
+        "h": "Qué es la aplicación de pagos",
+        "p": [
+          "La aplicación de pagos registra los pagos y ajustes de los pagadores y de los pacientes contra la reclamación y la línea de servicio correctas. Se basa en el aviso de remesa, ya sea la remesa electrónica (ERA, el archivo 835) o una explicación de beneficios (EOB) en papel."
+        ]
+      },
+      {
+        "h": "Qué aporta la conciliación",
+        "p": [
+          "La conciliación compara cada pago con el monto esperado y compara los depósitos bancarios con los pagos aplicados. Permite detectar pagos insuficientes, efectivo sin aplicar, reversiones y denegaciones ocultas dentro de un pago."
+        ]
+      },
+      {
+        "h": "Qué revisar en las remesas",
+        "ul": [
+          "Los códigos de motivo de ajuste de reclamaciones (CARC) y los códigos de comentario del aviso de remesa (RARC) que explican cada ajuste.",
+          "Ajustes contractuales frente a denegaciones reales.",
+          "Montos de responsabilidad del paciente, como deducible, copago y coseguro.",
+          "Pagos en exceso y recuperaciones."
+        ]
+      },
+      {
+        "h": "Por qué importa aplicar los pagos con exactitud",
+        "p": [
+          "Los errores de aplicación distorsionan los informes de cuentas por cobrar, ocultan pagos insuficientes y envían saldos incorrectos a los pacientes. Una aplicación exacta ofrece una visión confiable de los ingresos y una lista clara de lo que requiere seguimiento."
+        ],
+        "links": [
+          [
+            "Seguimiento de cuentas por cobrar",
+            "/accounts-receivable-follow-up"
+          ],
+          [
+            "Gestión de denegaciones",
+            "/denial-management"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "¿Qué es una ERA?",
+        "Una ERA, o remesa electrónica, es el archivo electrónico 835 en el que un pagador explica cómo pagó un lote de reclamaciones, incluidos los ajustes y las denegaciones."
+      ],
+      [
+        "¿Cuál es la diferencia entre la aplicación y la conciliación de pagos?",
+        "La aplicación registra lo que se pagó. La conciliación verifica que el pago coincida con lo esperado y que los depósitos coincidan con lo aplicado."
+      ],
+      [
+        "¿Qué es un pago insuficiente?",
+        "Es un pago menor que el monto esperado según el contrato o la tabla de tarifas, a menudo sin ningún código de denegación que lo señale."
+      ]
+    ],
+    "related": [
+      [
+        "Seguimiento de cuentas por cobrar",
+        "Lleve a resolución las reclamaciones impagas y con antigüedad.",
+        "/accounts-receivable-follow-up"
+      ],
+      [
+        "Gestión de denegaciones",
+        "Trabaje las denegaciones según su plazo y corrija las causas raíz.",
+        "/denial-management"
+      ],
+      [
+        "Servicios",
+        "Conozca cada etapa del ciclo de ingresos que atendemos.",
+        "/services"
+      ]
+    ]
+  },
+  "accounts-receivable-follow-up": {
+    "eyebrow": "Seguimiento de cuentas por cobrar",
+    "title": "Seguimiento de cuentas por cobrar que mantiene en movimiento las reclamaciones",
+    "accent": "impagas",
+    "description": "Las reclamaciones con antigüedad rara vez se pagan solas. Un seguimiento estructurado identifica la causa, contacta al pagador y registra el resultado.",
+    "sections": [
+      {
+        "h": "Qué es el seguimiento de cuentas por cobrar",
+        "p": [
+          "El seguimiento de cuentas por cobrar (A/R) es el trabajo de dar seguimiento a las reclamaciones que se enviaron pero no se pagaron por completo, averiguar el motivo y dar el siguiente paso con el pagador o con el paciente."
+        ]
+      },
+      {
+        "h": "Motivos habituales por los que se estancan las reclamaciones",
+        "ul": [
+          "El pagador rechazó la reclamación o nunca la recibió.",
+          "El pagador está revisando la reclamación o solicitó registros.",
+          "La reclamación fue denegada y espera corrección o apelación.",
+          "El pago fue menor de lo esperado.",
+          "Problemas de coordinación de beneficios, como un seguro secundario al que aún no se ha facturado.",
+          "Un saldo del paciente que aún no se ha facturado."
+        ]
+      },
+      {
+        "h": "Un proceso de seguimiento estructurado",
+        "ul": [
+          "Priorice las reclamaciones según su antigüedad, monto y fecha límite de presentación.",
+          "Consulte el estado de la reclamación con el pagador mediante la respuesta electrónica de estado (277), el portal del pagador o una llamada.",
+          "Registre cada contacto: fecha, representante, número de referencia, resultado y siguiente acción.",
+          "Corrija o apele antes de que venzan los plazos de presentación oportuna y de apelación.",
+          "Devuelva los motivos de denegación al inicio del proceso para que los mismos errores no se repitan."
+        ]
+      },
+      {
+        "h": "Cómo leer la antigüedad de las cuentas por cobrar",
+        "p": [
+          "Las cuentas por cobrar suelen reportarse en tramos de antigüedad, como 0 a 30, 31 a 60, 61 a 90 y más de 90 días. Los tramos más antiguos son más difíciles de cobrar, por lo que merecen atención temprana."
+        ],
+        "links": [
+          [
+            "Aplicación y conciliación de pagos",
+            "/payment-posting-and-reconciliation"
+          ],
+          [
+            "Gestión de denegaciones",
+            "/denial-management"
+          ]
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "¿Qué significan los días de cuentas por cobrar?",
+        "Los días de cuentas por cobrar estiman cuánto tarda en promedio en cobrarse un pago. Suelen calcularse dividiendo el total de cuentas por cobrar pendientes entre los cargos diarios promedio."
+      ],
+      [
+        "¿Con qué frecuencia se deben trabajar las reclamaciones con antigüedad?",
+        "No hay una regla única, pero muchos consultorios revisan las reclamaciones con una frecuencia regular y las priorizan según su antigüedad, monto y fecha límite de presentación."
+      ],
+      [
+        "¿Qué es la presentación oportuna?",
+        "Es el plazo que fija un pagador para presentar una reclamación o una apelación. Si no se cumple, se puede perder el pago, y los límites varían según el pagador y el contrato."
+      ]
+    ],
+    "related": [
+      [
+        "Aplicación y conciliación de pagos",
+        "Vincule cada pago con la reclamación que le corresponde.",
+        "/payment-posting-and-reconciliation"
+      ],
+      [
+        "Gestión de denegaciones",
+        "Trabaje las denegaciones según su plazo y corrija las causas raíz.",
+        "/denial-management"
+      ],
+      [
+        "Depuración de reclamaciones",
+        "Valide las reclamaciones antes de que salgan del consultorio.",
+        "/claim-scrubbing"
+      ]
+    ]
   }
 }

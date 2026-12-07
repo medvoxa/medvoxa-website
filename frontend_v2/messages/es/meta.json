@@ -83,5 +83,17 @@
     "title": "MEDVOXA | Gestión del ciclo de ingresos en salud para consultorios",
     "description": "MEDVOXA combina gobernanza estructurada de reclamaciones y operaciones del ciclo de ingresos para consultorios independientes y grupos de especialidades.",
     "ogAlt": "Gestión del ciclo de ingresos de MEDVOXA"
+  },
+  "rcm-for-specialty-practices": {
+    "title": "RCM para consultorios de especialidad",
+    "description": "Gestión del ciclo de ingresos para consultorios de especialidad: revisión de codificación, validación de reclamaciones, gestión de denegaciones y conciliación de pagos."
+  },
+  "payment-posting-and-reconciliation": {
+    "title": "Aplicación y conciliación de pagos médicos",
+    "description": "Cómo funcionan la aplicación y la conciliación de pagos: ERA y EOB, pagos insuficientes, códigos de ajuste y vinculación de cada pago con su reclamación."
+  },
+  "accounts-receivable-follow-up": {
+    "title": "Seguimiento de cuentas por cobrar médicas",
+    "description": "Seguimiento de cuentas por cobrar para consultorios médicos: por qué se estancan las reclamaciones, un proceso estructurado, antigüedad y plazos de presentación oportuna."
   }
 }

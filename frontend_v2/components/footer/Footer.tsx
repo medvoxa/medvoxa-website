@@ -3,8 +3,8 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 
 const GROUPS = {
-  services: [["rcmServices", "/services"], ["medicalBilling", "/medical-billing-services"], ["denialManagement", "/denial-management"], ["claimScrubbing", "/claim-scrubbing"]],
-  solutions: [["forPractices", "/rcm-for-independent-practices"], ["forSpecialty", "/solutions"], ["rcmAutomation", "/solutions/rcm-automation"], ["intelligentClaims", "/solutions/intelligent-claims"]],
+  services: [["rcmServices", "/services"], ["medicalBilling", "/medical-billing-services"], ["denialManagement", "/denial-management"], ["claimScrubbing", "/claim-scrubbing"], ["paymentPosting", "/payment-posting-and-reconciliation"], ["arFollowUp", "/accounts-receivable-follow-up"]],
+  solutions: [["forPractices", "/rcm-for-independent-practices"], ["forSpecialty", "/solutions"], ["rcmAutomation", "/solutions/rcm-automation"], ["intelligentClaims", "/solutions/intelligent-claims"], ["specialtyPractices", "/rcm-for-specialty-practices"]],
   company: [["about", "/company"], ["providers", "/providers"], ["pricing", "/pricing"], ["careers", "/careers"], ["contact", "/contact"]],
   resources: [["security", "/security"], ["specialties", "/specialties"], ["hipaa", "/hipaa-and-medical-billing"], ["founding", "/founding"], ["privacy", "/privacy"], ["terms", "/terms"]],
 } as const;

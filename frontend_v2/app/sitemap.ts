@@ -8,7 +8,8 @@ const PUBLIC_ROUTES = [
   "/solutions/intelligent-claims", "/solutions/rcm-automation", "/specialties",
   "/founding", "/contact", "/security", "/careers", "/careers/flexible-work",
   "/medical-billing-services", "/denial-management", "/claim-scrubbing",
-  "/rcm-for-independent-practices", "/hipaa-and-medical-billing", "/privacy", "/terms",
+  "/rcm-for-independent-practices", "/hipaa-and-medical-billing",
+  "/rcm-for-specialty-practices", "/payment-posting-and-reconciliation", "/accounts-receivable-follow-up", "/privacy", "/terms",
 ] as const;
 
 // English-only pages have no Spanish equivalent and no hreflang alternates.
